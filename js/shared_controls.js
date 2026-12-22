@@ -374,7 +374,7 @@ $(".move-selector").change(function () {
 	var moveName = $(this).val();
 	var move = moves[moveName] || moves['(No Move)'];
 	var moveGroupObj = $(this).parent();
-	moveGroupObj.children(".move-bp").val(moveName === 'Present' ? 40 : move.bp);
+	moveGroupObj.children(".move-bp").val(moveName === 'Present' ? 80 : move.bp);
 	var m = moveName.match(HIDDEN_POWER_REGEX);
 	if (m) {
 		var pokeObj = $(this).closest(".poke-info");
@@ -512,6 +512,7 @@ $(".set-selector").change(function () {
 	$('.trainer-pok-list-opposing').html(trpok_html)
 	var pokemonName = fullSetName.substring(0, fullSetName.indexOf(" ("));
 	var setName = fullSetName.substring(fullSetName.indexOf("(") + 1, fullSetName.lastIndexOf(")"));
+	if (typeof renderTrainerSequence === "function") renderTrainerSequence(setName);
 	var pokemon = pokedex[pokemonName];
 	if (pokemon) {
 		var pokeObj = $(this).closest(".poke-info");
@@ -1358,18 +1359,22 @@ function loadDefaultLists() {
 			if ($("#randoms").prop("checked")) {
 				return object.pokemon;
 			} else {
-				return object.set ? ("&nbsp;&nbsp;&nbsp;" + object.set) : ("<b>" + object.text + "</b>");
+				return object.set ? ("&nbsp;&nbsp;&nbsp;" + object.pokemon + " (" + object.set + ")") : ("<b>" + object.text + "</b>");
 			}
 		},
 		query: function (query) {
 			var pageSize = 30;
 			var results = [];
+			var searchTerms = String(query.term || "").toUpperCase().split(" ").filter(function (term) { return !!term; });
 			var options = getSetOptions();
 			for (var i = 0; i < options.length; i++) {
 				var option = options[i];
 				var pokeName = option.pokemon.toUpperCase();
-				if (!query.term || query.term.toUpperCase().split(" ").every(function (term) {
-					return pokeName.indexOf(term) === 0 || pokeName.indexOf("-" + term) >= 0 || pokeName.indexOf(" " + term) >= 0;
+				var trainerName = option.set ? option.set.toUpperCase() : "";
+				if (searchTerms.every(function (term) {
+					return [pokeName, trainerName].some(function (field) {
+						return field.indexOf(term) === 0 || field.indexOf("-" + term) >= 0 || field.indexOf(" " + term) >= 0;
+					});
 				})) {
 					if ($("#randoms").prop("checked")) {
 						if (option.id) results.push(option);
@@ -1481,6 +1486,78 @@ function get_trainer_poks(trainer_name) {
 		}
 	}
 	return matches
+}
+
+function getTrainerPartyByName(trainerName) {
+	var party = [];
+	for (const [pokemonName, sets] of Object.entries(SETDEX_SV)) {
+		for (const [setName, set] of Object.entries(sets)) {
+			if (trainerNamesMatch(trainerName, setName)) {
+				party.push({
+					pokemon: pokemonName,
+					index: set.index,
+					fullSetName: pokemonName + " (" + setName + ")"
+				});
+				break;
+			}
+		}
+	}
+	return party.sort(function (a, b) { return a.index - b.index; });
+}
+
+function renderTrainerSequence() {
+	var sequence = document.getElementById("trainer-sequence");
+	var list = document.getElementById("trainer-sequence-list");
+	var typeLabel = document.getElementById("trainer-sequence-type");
+	if (!sequence || !list || !typeLabel) return;
+	var currentSetId = String($("input.opposing").val() || "").trim();
+	var currentTrainer = currentSetId ? currentSetId.substring(currentSetId.indexOf("(") + 1, currentSetId.lastIndexOf(")")) : "";
+	var gauntlet = getGauntletForTrainer(currentTrainer);
+	list.innerHTML = "";
+	if (!gauntlet) {
+		sequence.hidden = true;
+		typeLabel.hidden = true;
+		return;
+	}
+	typeLabel.textContent = gauntlet.name;
+	typeLabel.title = gauntlet.name;
+	typeLabel.hidden = false;
+	sequence.hidden = false;
+	gauntlet.trainers.forEach(function (name) {
+		var row = document.createElement("div");
+		var party = getTrainerPartyByName(name);
+		var isCurrent = name === currentTrainer;
+		row.className = "trainer-sequence-row" + (isCurrent ? " is-current" : "");
+		row.setAttribute("role", "listitem");
+		row.setAttribute("tabindex", "0");
+		row.setAttribute("data-trainer-label", name);
+		row.setAttribute("aria-label", name + "; click to select this fight");
+		if (isCurrent) row.setAttribute("aria-current", "true");
+		party.forEach(function (member) {
+			var image = document.createElement("img");
+			image.className = "trainer-pok right-side trainer-sequence-pok";
+			image.src = getSrcImgPokemon({ name: member.pokemon });
+			image.setAttribute("data-id", member.fullSetName);
+			image.setAttribute("data-species", member.pokemon);
+			image.alt = member.pokemon;
+			image.title = "[" + member.index + "]" + member.fullSetName;
+			image.draggable = false;
+			image.loading = "lazy";
+			row.appendChild(image);
+		});
+		var selectFight = function (event) {
+			if (event.target && event.target.classList.contains("trainer-sequence-pok")) return;
+			if (party.length) selectTrainer(party[0].index);
+		};
+		row.addEventListener("click", selectFight);
+		row.addEventListener("keydown", function (event) {
+			if (event.key === "Enter" || event.key === " ") {
+				event.preventDefault();
+				if (party.length) selectTrainer(party[0].index);
+			}
+		});
+		list.appendChild(row);
+	});
 }
 
 function topPokemonIcon(fullname, node) {

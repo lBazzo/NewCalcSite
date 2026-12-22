@@ -541,8 +541,11 @@ function calculateBasePowerSMSSSV(gen, attacker, defender, move, field, hasAteAb
             desc.moveBP = basePower;
             break;
         case 'Stored Power':
-        case 'Power Trip':
             basePower = 20 + 20 * (0, util_2.countBoosts)(gen, attacker.boosts);
+            desc.moveBP = basePower;
+            break;
+        case 'Power Trip':
+            basePower = 60 + 20 * (0, util_2.countBoosts)(gen, attacker.boosts);
             desc.moveBP = basePower;
             break;
         case 'Acrobatics':
@@ -573,6 +576,10 @@ function calculateBasePowerSMSSSV(gen, attacker, defender, move, field, hasAteAb
             break;
         case 'Rising Voltage':
             basePower = move.bp * (((0, util_2.isGrounded)(defender, field) && field.hasTerrain('Electric')) ? 2 : 1);
+            desc.moveBP = basePower;
+            break;
+        case 'Psyblade':
+            basePower = move.bp * (((0, util_2.isGrounded)(defender, field) && field.hasTerrain('Electric')) ? 1.5 : 1);
             desc.moveBP = basePower;
             break;
         case 'Fling':
@@ -1033,7 +1040,8 @@ function calculateAtModsSMSSSV(gen, attacker, defender, move, field, desc) {
         (attacker.hasItem('Deep Sea Tooth') &&
             attacker.named('Clamperl') &&
             move.category === 'Special') ||
-        (attacker.hasItem('Light Ball') && attacker.name.includes('Pikachu') && !move.isZ)) {
+        (attacker.hasItem('Light Ball') && attacker.name.includes('Pikachu') && !move.isZ) ||
+        (attacker.hasItem('Light Ball') && attacker.named('Pachirisu'))) {
         atMods.push(8192);
         desc.attackerItem = attacker.item;
     }

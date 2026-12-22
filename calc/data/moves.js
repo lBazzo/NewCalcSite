@@ -127,7 +127,7 @@ var RBY = {
     'Stun Spore': { bp: 0, category: 'Status', type: 'Grass' },
     Submission: { bp: 80, type: 'Fighting', recoil: [1, 4] },
     Substitute: { bp: 0, category: 'Status', type: 'Normal' },
-    'Super Fang': { bp: 1, type: 'Normal' },
+    'Super Fang': { bp: 1, type: 'Dark' },
     Swift: { bp: 60, type: 'Normal' },
     'Take Down': { bp: 90, type: 'Normal', recoil: [1, 4] },
     Thrash: { bp: 90, type: 'Normal' },
@@ -256,8 +256,8 @@ var GSC_PATCH = {
     'Morning Sun': { bp: 0, category: 'Status', type: 'Normal' },
     Nightmare: { bp: 0, category: 'Status', type: 'Ghost' },
     Outrage: { bp: 90, type: 'Dragon' },
-    'Powder Snow': { bp: 40, type: 'Ice' },
-    Present: { bp: 0, type: 'Normal' },
+    'Powder Snow': { bp: 0, category: 'Status', type: 'Ice' },
+    Present: { bp: 80, type: 'Normal' },
     Protect: { bp: 0, category: 'Status', type: 'Normal', priority: 2 },
     'Psych Up': { bp: 0, category: 'Status', type: 'Normal' },
     Pursuit: { bp: 40, type: 'Dark' },
@@ -291,7 +291,7 @@ var GSC_PATCH = {
     'Cotton Spore': { bp: 0, category: 'Status', type: 'Grass' },
     'Extreme Speed': { bp: 80, type: 'Normal', priority: 1 },
     'Fury Cutter': { bp: 10, type: 'Bug' },
-    Magnitude: { bp: 0, type: 'Ground' },
+    Magnitude: { bp: 70, type: 'Ground' },
     'Milk Drink': { bp: 0, category: 'Status', type: 'Normal' },
     'Scary Face': { bp: 0, category: 'Status', type: 'Normal' },
     Charm: { bp: 0, category: 'Status', type: 'Normal' },
@@ -462,7 +462,7 @@ var ADV_PATCH = {
         makesContact: true
     },
     Assist: { bp: 0, category: 'Status', type: 'Normal' },
-    Astonish: { bp: 40, type: 'Ghost', makesContact: true },
+    Astonish: { bp: 40, type: 'Ghost', makesContact: true, priority: 3 },
     Block: { bp: 0, category: 'Status', type: 'Normal' },
     Bounce: { bp: 85, type: 'Flying', makesContact: true },
     'Bullet Seed': { bp: 10, type: 'Grass', multihit: [2, 5] },
@@ -766,7 +766,7 @@ var DPP_PATCH = {
     'Poison Sting': { category: 'Physical' },
     'Poison Tail': { category: 'Physical' },
     Pound: { category: 'Physical' },
-    'Powder Snow': { category: 'Special' },
+    'Powder Snow': { category: 'Status' },
     Present: { category: 'Physical' },
     Psybeam: { category: 'Special' },
     Psychic: { category: 'Special' },
@@ -2467,7 +2467,7 @@ var SM_PATCH = {
         zp: 195
     },
     'Floral Healing': { bp: 0, type: 'Fairy' },
-    'Freezy Frost': { bp: 90, type: 'Ice', category: 'Special', zp: 175 },
+    'Freezy Frost': { bp: 100, type: 'Ice', category: 'Special', zp: 175 },
     'Genesis Supernova': {
         bp: 185,
         type: 'Psychic',
@@ -2733,7 +2733,7 @@ var SM_PATCH = {
         zp: 175
     },
     'Power Trip': {
-        bp: 20,
+        bp: 60,
         type: 'Dark',
         makesContact: true,
         category: 'Physical',
@@ -4221,7 +4221,8 @@ var SV_PATCH = {
         type: 'Fire',
         category: 'Special',
         zp: 190,
-        maxPower: 140
+        maxPower: 140,
+        isPulse: true
     },
     'Axe Kick': {
         bp: 120,

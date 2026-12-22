@@ -76,7 +76,7 @@ function calculateRBYGSC(gen, attacker, defender, move, field) {
         desc.moveBP = move.bp;
     }
     else if (move.named('Present') && !move.bp) {
-        move.bp = 40;
+        move.bp = 80;
     }
     if (move.bp === 0) {
         return result;
