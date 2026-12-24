@@ -2717,7 +2717,7 @@ var SETDEX_SV = {
       ],
       "index": 553
     },
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt dd": {
       "level": "58",
       "ivs": {
         "hp": 0,
@@ -6233,7 +6233,7 @@ var SETDEX_SV = {
       ],
       "index": 1588
     },
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt dd": {
       "level": "58",
       "ivs": {
         "hp": 0,
@@ -27198,7 +27198,7 @@ var SETDEX_SV = {
       ],
       "index": 1237
     },
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt dd": {
       "level": "58",
       "ivs": {
         "hp": 0,
@@ -29064,7 +29064,7 @@ var SETDEX_SV = {
       "moves": [],
       "index": 1744
     },
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt dd": {
       "level": "58",
       "ivs": {
         "hp": 0,
@@ -32157,7 +32157,7 @@ var SETDEX_SV = {
       ],
       "index": 1517
     },
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt dd": {
       "level": "58",
       "ivs": {
         "hp": 0,
@@ -34596,7 +34596,25 @@ var SETDEX_SV = {
     }
   },
   "Koffing": {
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt d": {
+      "level": "12",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "teraType": null,
+      "status": null,
+      "moves": [],
+      "index": 1770
+    },
+    "Team Rocket Grunt ss": {
       "level": "30",
       "ivs": {
         "hp": 0,
@@ -34652,7 +34670,7 @@ var SETDEX_SV = {
     }
   },
   "Slowpoke": {
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt d": {
       "level": "13",
       "ivs": {
         "hp": 0,
@@ -34672,7 +34690,7 @@ var SETDEX_SV = {
     }
   },
   "Houndour": {
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt d": {
       "level": "15",
       "ivs": {
         "hp": 0,
@@ -34692,7 +34710,25 @@ var SETDEX_SV = {
     }
   },
   "Zubat": {
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt ddd": {
+      "level": "9",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "teraType": null,
+      "status": null,
+      "moves": [],
+      "index": 1778
+    },
+    "Team Rocket Grunt sss": {
       "level": "22",
       "ivs": {
         "hp": 0,
@@ -34712,7 +34748,7 @@ var SETDEX_SV = {
     }
   },
   "Ekans": {
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt ddd": {
       "level": "11",
       "ivs": {
         "hp": 0,
@@ -34732,7 +34768,7 @@ var SETDEX_SV = {
     }
   },
   "Golbat": {
-    "Team Rocket Grunt": {
+    "Team Rocket Grunt s": {
       "level": "36",
       "ivs": {
         "hp": 0,
