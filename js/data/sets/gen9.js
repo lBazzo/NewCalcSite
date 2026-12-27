@@ -150,7 +150,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1870
+      "index": 1866
     },
     "Hiker LEONARD": {
       "level": "23",
@@ -168,7 +168,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1872
+      "index": 1868
     }
   },
   "Sandshrew-Alola": {
@@ -327,7 +327,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1887
+      "index": 1883
     }
   },
   "Timburr": {
@@ -430,7 +430,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1785
+      "index": 1781
     }
   },
   "Skwovet": {
@@ -621,7 +621,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1863
+      "index": 1859
     },
     "Super Nerd NORTON": {
       "level": "30",
@@ -639,7 +639,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1867
+      "index": 1863
     }
   },
   "Flittle": {
@@ -720,7 +720,7 @@ var SETDEX_SV = {
         "U-turn",
         "Rock Smash"
       ],
-      "index": 1184
+      "index": 1180
     }
   },
   "Cutiefly": {
@@ -772,7 +772,7 @@ var SETDEX_SV = {
         "Screech",
         "Night Shade"
       ],
-      "index": 1216
+      "index": 1212
     },
     "Team Rocket Grunt Radio Tower #33": {
       "level": "85",
@@ -788,7 +788,7 @@ var SETDEX_SV = {
         "Screech",
         "Foul Play"
       ],
-      "index": 1388
+      "index": 1384
     }
   },
   "Togetic": {
@@ -821,7 +821,7 @@ var SETDEX_SV = {
         "Ominous Wind",
         "Roost"
       ],
-      "index": 1395
+      "index": 1391
     }
   },
   "Wattrel": {
@@ -1048,7 +1048,7 @@ var SETDEX_SV = {
         "Tailwind",
         "Destiny Bond"
       ],
-      "index": 1012
+      "index": 1008
     }
   },
   "Torkoal": {
@@ -1098,7 +1098,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Ancient Power"
       ],
-      "index": 1515
+      "index": 1511
     }
   },
   "Mightyena": {
@@ -1147,7 +1147,7 @@ var SETDEX_SV = {
         "Crunch",
         "Sucker Punch"
       ],
-      "index": 1524
+      "index": 1520
     }
   },
   "Pinsir": {
@@ -1181,7 +1181,7 @@ var SETDEX_SV = {
         "Headlong Rush",
         "Focus Punch"
       ],
-      "index": 1332
+      "index": 1328
     },
     "Cooltrainer Cybil": {
       "level": "90",
@@ -1197,7 +1197,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Stone Edge"
       ],
-      "index": 1494
+      "index": 1490
     },
     "Bug Catcher KEN": {
       "level": "62",
@@ -1215,7 +1215,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1790
+      "index": 1786
     }
   },
   "Smeargle": {
@@ -1249,7 +1249,7 @@ var SETDEX_SV = {
         "Population Bomb",
         "Salt Cure"
       ],
-      "index": 995
+      "index": 991
     }
   },
   "Kecleon": {
@@ -1322,7 +1322,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Foul Play"
       ],
-      "index": 968
+      "index": 964
     },
     "Cooltrainer Ryan": {
       "level": "84",
@@ -1338,7 +1338,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Shed Tail"
       ],
-      "index": 1191
+      "index": 1187
     }
   },
   "Gurdurr": {
@@ -1408,7 +1408,7 @@ var SETDEX_SV = {
         "Astral Barrage",
         "Light of Ruin"
       ],
-      "index": 1198
+      "index": 1194
     },
     "Sage GAKU": {
       "level": "40",
@@ -1426,7 +1426,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1924
+      "index": 1920
     },
     "Sage MASA": {
       "level": "40",
@@ -1444,7 +1444,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1927
+      "index": 1923
     },
     "Hex Maniac KOJI": {
       "level": "40",
@@ -1462,7 +1462,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1930
+      "index": 1926
     }
   },
   "Wimpod": {
@@ -1660,7 +1660,7 @@ var SETDEX_SV = {
       "moves": [
         "Transform"
       ],
-      "index": 998
+      "index": 994
     },
     "Team Rocket Grunt Radio Tower #30": {
       "level": "99",
@@ -1673,7 +1673,7 @@ var SETDEX_SV = {
       "moves": [
         "Transform"
       ],
-      "index": 1379
+      "index": 1375
     },
     "School Kid RICKY": {
       "level": "62",
@@ -1691,7 +1691,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1718
+      "index": 1714
     },
     "Super Nerd DAVE": {
       "level": "24",
@@ -1709,7 +1709,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1857
+      "index": 1853
     }
   },
   "Forretress": {
@@ -1771,7 +1771,7 @@ var SETDEX_SV = {
         "Explosion",
         "Gyro Ball"
       ],
-      "index": 906
+      "index": 902
     },
     "Dragon Tamer Paul": {
       "level": "88",
@@ -1787,7 +1787,7 @@ var SETDEX_SV = {
         "Explosion",
         "Gyro Ball"
       ],
-      "index": 1427
+      "index": 1423
     }
   },
   "Onix": {
@@ -1838,7 +1838,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1944
+      "index": 1940
     }
   },
   "Drakloak": {
@@ -2052,7 +2052,7 @@ var SETDEX_SV = {
         "Needle Arm",
         "Spore"
       ],
-      "index": 971
+      "index": 967
     }
   },
   "Vanillish": {
@@ -2104,7 +2104,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1938
+      "index": 1934
     }
   },
   "Swalot": {
@@ -2140,22 +2140,6 @@ var SETDEX_SV = {
       ],
       "index": 212
     },
-    "Hiker Devin": {
-      "level": "72",
-      "ivs": null,
-      "item": "Iapapa Berry",
-      "ability": "Gluttony",
-      "nature": "Timid",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Belch",
-        "Stockpile",
-        "Ice Beam",
-        "Body Press"
-      ],
-      "index": 858
-    },
     "Team Rocket Grunt Radio Tower #22": {
       "level": "82",
       "ivs": null,
@@ -2170,7 +2154,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Ice Beam"
       ],
-      "index": 1343
+      "index": 1339
     },
     "Elite Four KOGA": {
       "level": "67",
@@ -2193,7 +2177,7 @@ var SETDEX_SV = {
         "Amnesia",
         "Spit Up"
       ],
-      "index": 2006
+      "index": 2002
     }
   },
   "Kirlia": {
@@ -2263,7 +2247,7 @@ var SETDEX_SV = {
         "Solar Beam",
         "Draco Meteor"
       ],
-      "index": 1516
+      "index": 1512
     }
   },
   "Qwilfish-Hisui": {
@@ -2486,7 +2470,7 @@ var SETDEX_SV = {
         "Counter",
         "Baton Pass"
       ],
-      "index": 1031
+      "index": 1027
     }
   },
   "Cacturne": {
@@ -2520,7 +2504,7 @@ var SETDEX_SV = {
         "Spiky Shield",
         "Destiny Bond"
       ],
-      "index": 987
+      "index": 983
     },
     "Hiker Erik": {
       "level": "81",
@@ -2536,7 +2520,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Bullet Seed"
       ],
-      "index": 1162
+      "index": 1158
     }
   },
   "Illumise": {
@@ -2620,7 +2604,7 @@ var SETDEX_SV = {
         "Megahorn",
         "Sticky Web"
       ],
-      "index": 1492
+      "index": 1488
     },
     "Bug Catcher KEN": {
       "level": "60",
@@ -2638,7 +2622,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1789
+      "index": 1785
     }
   },
   "Voltorb-Hisui": {
@@ -2733,7 +2717,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1776
+      "index": 1772
     },
     "Psychic M RODNEY": {
       "level": "63",
@@ -2751,7 +2735,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1888
+      "index": 1884
     }
   },
   "Falinks": {
@@ -2801,7 +2785,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Iron Head"
       ],
-      "index": 1032
+      "index": 1028
     },
     "Cooltrainer Cosmo": {
       "level": "90",
@@ -2817,7 +2801,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Iron Head"
       ],
-      "index": 1464
+      "index": 1460
     }
   },
   "Sneasel": {
@@ -2851,7 +2835,7 @@ var SETDEX_SV = {
         "Ice Shard",
         "Aerial Ace"
       ],
-      "index": 1387
+      "index": 1383
     }
   },
   "Dragalge": {
@@ -2901,7 +2885,7 @@ var SETDEX_SV = {
         "Hydro Pump",
         "Whirlpool"
       ],
-      "index": 1240
+      "index": 1236
     },
     "Cooltrainer Doug": {
       "level": "90",
@@ -2917,7 +2901,7 @@ var SETDEX_SV = {
         "Tera Blast",
         "Acid Spray"
       ],
-      "index": 1453
+      "index": 1449
     }
   },
   "Quagsire": {
@@ -2951,7 +2935,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Aqua Tail"
       ],
-      "index": 1076
+      "index": 1072
     }
   },
   "Mantine": {
@@ -2987,22 +2971,6 @@ var SETDEX_SV = {
       ],
       "index": 462
     },
-    "Hiker Devin": {
-      "level": "71",
-      "ivs": null,
-      "item": "Wacan Berry",
-      "ability": "No Guard",
-      "nature": "Modest",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Scald",
-        "Air Slash",
-        "Blizzard",
-        "Roost"
-      ],
-      "index": 860
-    },
     "Cooltrainer Doug": {
       "level": "90",
       "ivs": null,
@@ -3017,7 +2985,7 @@ var SETDEX_SV = {
         "Hydro Pump",
         "Confuse Ray"
       ],
-      "index": 1448
+      "index": 1444
     },
     "Swimmer F NICOLE": {
       "level": "60",
@@ -3035,7 +3003,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1836
+      "index": 1832
     }
   },
   "Wailmer": {
@@ -3066,7 +3034,7 @@ var SETDEX_SV = {
         "Water Spout",
         "Ice Beam"
       ],
-      "index": 1074
+      "index": 1070
     }
   },
   "Roselia": {
@@ -3107,7 +3075,7 @@ var SETDEX_SV = {
         "Hidden Power Ghost",
         "Disarming Voice"
       ],
-      "index": 892
+      "index": 888
     }
   },
   "Lanturn": {
@@ -3173,7 +3141,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Confuse Ray"
       ],
-      "index": 868
+      "index": 864
     }
   },
   "Brionne": {
@@ -3238,7 +3206,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Crunch"
       ],
-      "index": 1375
+      "index": 1371
     }
   },
   "Dhelmise": {
@@ -3416,7 +3384,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1874
+      "index": 1870
     }
   },
   "Metang": {
@@ -3486,7 +3454,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1803
+      "index": 1799
     }
   },
   "Horsea": {
@@ -3520,7 +3488,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1814
+      "index": 1810
     },
     "Swimmer M TONY": {
       "level": "16",
@@ -3538,7 +3506,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1818
+      "index": 1814
     },
     "Swimmer M RICK": {
       "level": "16",
@@ -3556,7 +3524,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1821
+      "index": 1817
     },
     "Swimmer M JAMES": {
       "level": "16",
@@ -3574,7 +3542,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1825
+      "index": 1821
     },
     "Swimmer M LEWIS": {
       "level": "16",
@@ -3592,7 +3560,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1828
+      "index": 1824
     },
     "Swimmer F WENDY": {
       "level": "26",
@@ -3610,7 +3578,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1829
+      "index": 1825
     }
   },
   "Floatzel": {
@@ -3641,7 +3609,7 @@ var SETDEX_SV = {
         "Flip Turn",
         "Surging Strikes"
       ],
-      "index": 983
+      "index": 979
     },
     "Rocket Admin Ariana 2 Radio Tower": {
       "level": "85",
@@ -3657,7 +3625,7 @@ var SETDEX_SV = {
         "Triple Axel",
         "Dual Chop"
       ],
-      "index": 1404
+      "index": 1400
     }
   },
   "Golisopod": {
@@ -3713,7 +3681,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Jet Punch"
       ],
-      "index": 1179
+      "index": 1175
     },
     "Team Rocket Grunt Radio Tower #19": {
       "level": "83",
@@ -3729,7 +3697,7 @@ var SETDEX_SV = {
         "Leech Life",
         "Sucker Punch"
       ],
-      "index": 1328
+      "index": 1324
     },
     "Elite Four Bugsy Elite Four": {
       "level": null,
@@ -3745,7 +3713,7 @@ var SETDEX_SV = {
         "Leech Life",
         "Spikes"
       ],
-      "index": 1668
+      "index": 1664
     }
   },
   "Abomasnow": {
@@ -3811,7 +3779,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Hard Press"
       ],
-      "index": 1331
+      "index": 1327
     },
     "Cooltrainer Richard": {
       "level": "94",
@@ -3827,7 +3795,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Earthquake"
       ],
-      "index": 1591
+      "index": 1587
     }
   },
   "Togekiss": {
@@ -3893,7 +3861,7 @@ var SETDEX_SV = {
         "Fire Blast",
         "Thunder Wave"
       ],
-      "index": 1165
+      "index": 1161
     }
   },
   "Relicanth": {
@@ -3934,7 +3902,7 @@ var SETDEX_SV = {
         "Curse",
         "Thunderbolt"
       ],
-      "index": 1966
+      "index": 1962
     }
   },
   "Starmie": {
@@ -3968,7 +3936,7 @@ var SETDEX_SV = {
         "Scald",
         "Freezing Glare"
       ],
-      "index": 903
+      "index": 899
     },
     "Firebreather Josh": {
       "level": "78",
@@ -3984,7 +3952,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Nature Power"
       ],
-      "index": 1098
+      "index": 1094
     },
     "Cooltrainer Ryan": {
       "level": "82",
@@ -4000,7 +3968,7 @@ var SETDEX_SV = {
         "Scald",
         "Extrasensory"
       ],
-      "index": 1190
+      "index": 1186
     },
     "Cooltrainer CAROL": {
       "level": "61",
@@ -4018,7 +3986,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1748
+      "index": 1744
     },
     "Swimmer M TONY": {
       "level": "18",
@@ -4036,7 +4004,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1817
+      "index": 1813
     },
     "Swimmer M RICK": {
       "level": "18",
@@ -4054,7 +4022,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1820
+      "index": 1816
     },
     "Swimmer M JAMES": {
       "level": "18",
@@ -4072,7 +4040,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1824
+      "index": 1820
     },
     "Swimmer M LEWIS": {
       "level": "18",
@@ -4090,7 +4058,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1827
+      "index": 1823
     },
     "Swimmer F LORI": {
       "level": "62",
@@ -4108,7 +4076,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1839
+      "index": 1835
     }
   },
   "Sableye": {
@@ -4158,7 +4126,7 @@ var SETDEX_SV = {
         "Hex",
         "Knock Off"
       ],
-      "index": 899
+      "index": 895
     },
     "Psychic M Zach": {
       "level": "83",
@@ -4174,7 +4142,7 @@ var SETDEX_SV = {
         "Shadow Claw",
         "Drain Punch"
       ],
-      "index": 1141
+      "index": 1137
     },
     "Team Rocket Grunt Radio Tower #16": {
       "level": "85",
@@ -4190,7 +4158,7 @@ var SETDEX_SV = {
         "Confuse Ray",
         "Parting Shot"
       ],
-      "index": 1308
+      "index": 1304
     }
   },
   "Gardevoir": {
@@ -4224,7 +4192,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Shadow Ball"
       ],
-      "index": 866
+      "index": 862
     },
     "Elite Four WILL": {
       "level": "66",
@@ -4247,7 +4215,7 @@ var SETDEX_SV = {
         "Moonblast",
         "Reflect"
       ],
-      "index": 1986
+      "index": 1982
     }
   },
   "Nosepass": {
@@ -4306,7 +4274,7 @@ var SETDEX_SV = {
         "Psychic",
         "Supersonic"
       ],
-      "index": 2008
+      "index": 2004
     }
   },
   "Tangrowth": {
@@ -4406,7 +4374,7 @@ var SETDEX_SV = {
         "Drill Run",
         "Confuse Ray"
       ],
-      "index": 1527
+      "index": 1523
     },
     "Fisherman Scott": {
       "level": "94",
@@ -4422,7 +4390,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Future Sight"
       ],
-      "index": 1571
+      "index": 1567
     },
     "Sailor STANLY": {
       "level": "54",
@@ -4440,7 +4408,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1850
+      "index": 1846
     },
     "Camper THOMAS": {
       "level": "42",
@@ -4458,7 +4426,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1903
+      "index": 1899
     },
     "Camper LEROY": {
       "level": "42",
@@ -4476,7 +4444,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1907
+      "index": 1903
     },
     "Camper DAVID": {
       "level": "42",
@@ -4494,7 +4462,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1911
+      "index": 1907
     },
     "Camper JOHN": {
       "level": "42",
@@ -4512,7 +4480,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1915
+      "index": 1911
     },
     "Palace Maven Spenser 1": {
       "level": "91",
@@ -4528,7 +4496,7 @@ var SETDEX_SV = {
         "Drill Run",
         "Confuse Ray"
       ],
-      "index": 2065
+      "index": 2061
     },
     "Palace Maven Spenser 2": {
       "level": "91",
@@ -4544,7 +4512,7 @@ var SETDEX_SV = {
         "Drill Run",
         "Confuse Ray"
       ],
-      "index": 2071
+      "index": 2067
     },
     "Palace Maven Spenser 3": {
       "level": "91",
@@ -4560,7 +4528,7 @@ var SETDEX_SV = {
         "Drill Run",
         "Confuse Ray"
       ],
-      "index": 2077
+      "index": 2073
     },
     "Palace Maven Spenser 4": {
       "level": "91",
@@ -4576,7 +4544,7 @@ var SETDEX_SV = {
         "Drill Run",
         "Confuse Ray"
       ],
-      "index": 2083
+      "index": 2079
     },
     "Palace Maven Spenser 5": {
       "level": "91",
@@ -4592,7 +4560,7 @@ var SETDEX_SV = {
         "Drill Run",
         "Confuse Ray"
       ],
-      "index": 2089
+      "index": 2085
     }
   },
   "Arbok": {
@@ -4642,7 +4610,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Glare"
       ],
-      "index": 1416
+      "index": 1412
     }
   },
   "Primeape": {
@@ -4691,7 +4659,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Endure"
       ],
-      "index": 1386
+      "index": 1382
     },
     "Camper TED": {
       "level": "40",
@@ -4709,7 +4677,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1898
+      "index": 1894
     }
   },
   "Skarmory": {
@@ -4766,7 +4734,7 @@ var SETDEX_SV = {
         "Hard Press",
         "U-turn"
       ],
-      "index": 1570
+      "index": 1566
     },
     "Leader JASMINE": {
       "level": "37",
@@ -4789,7 +4757,7 @@ var SETDEX_SV = {
         "Swagger",
         "Steel Wing"
       ],
-      "index": 1951
+      "index": 1947
     }
   },
   "Grimmsnarl": {
@@ -4839,7 +4807,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Low Sweep"
       ],
-      "index": 994
+      "index": 990
     },
     "Team Rocket Grunt Radio Tower #8": {
       "level": "81",
@@ -4855,7 +4823,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Dark Pulse"
       ],
-      "index": 1236
+      "index": 1232
     },
     "Rocket Admin Ariana 2 Radio Tower": {
       "level": "85",
@@ -4871,7 +4839,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Drain Punch"
       ],
-      "index": 1403
+      "index": 1399
     },
     "Cooltrainer Jake": {
       "level": "93",
@@ -4887,7 +4855,7 @@ var SETDEX_SV = {
         "Bulk Up",
         "Thunder Wave"
       ],
-      "index": 1603
+      "index": 1599
     }
   },
   "Claydol": {
@@ -4937,7 +4905,7 @@ var SETDEX_SV = {
         "Psychic",
         "Earth Power"
       ],
-      "index": 1186
+      "index": 1182
     },
     "Team Rocket Grunt Radio Tower #14": {
       "level": "82",
@@ -4953,7 +4921,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Ice Beam"
       ],
-      "index": 1270
+      "index": 1266
     }
   },
   "Vigoroth": {
@@ -5021,7 +4989,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Mirror Coat"
       ],
-      "index": 953
+      "index": 949
     },
     "Elite Four WILL": {
       "level": "67",
@@ -5044,7 +5012,7 @@ var SETDEX_SV = {
         "Snore",
         "Rest"
       ],
-      "index": 1989
+      "index": 1985
     }
   },
   "Toxtricity": {
@@ -5078,7 +5046,7 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "Trailblaze"
       ],
-      "index": 1115
+      "index": 1111
     }
   },
   "Tauros-Paldea-Aqua": {
@@ -5169,7 +5137,7 @@ var SETDEX_SV = {
         "Foul Play",
         "Recover"
       ],
-      "index": 1144
+      "index": 1140
     }
   },
   "Klinklang": {
@@ -5287,7 +5255,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Substitute"
       ],
-      "index": 1037
+      "index": 1033
     },
     "Cooltrainer Kelly": {
       "level": "80",
@@ -5303,7 +5271,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Giga Drain"
       ],
-      "index": 1177
+      "index": 1173
     },
     "Rocket Admin Proton 2 Radio Tower": {
       "level": "85",
@@ -5319,7 +5287,7 @@ var SETDEX_SV = {
         "Hypnosis",
         "Substitute"
       ],
-      "index": 1397
+      "index": 1393
     },
     "Elite Four Koga Elite Four": {
       "level": null,
@@ -5342,7 +5310,7 @@ var SETDEX_SV = {
         "Hidden Power Ground",
         "Hypnosis"
       ],
-      "index": 1676
+      "index": 1672
     }
   },
   "Tinkaton": {
@@ -5392,7 +5360,7 @@ var SETDEX_SV = {
         "Ice Hammer",
         "Wood Hammer"
       ],
-      "index": 1500
+      "index": 1496
     },
     "Cooltrainer Lola": {
       "level": "94",
@@ -5408,7 +5376,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Bulldoze"
       ],
-      "index": 1585
+      "index": 1581
     }
   },
   "Flareon": {
@@ -5474,7 +5442,7 @@ var SETDEX_SV = {
         "Extreme Speed",
         "Trailblaze"
       ],
-      "index": 1046
+      "index": 1042
     },
     "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "85",
@@ -5490,7 +5458,7 @@ var SETDEX_SV = {
         "Stomping Tantrum",
         "Extreme Speed"
       ],
-      "index": 1297
+      "index": 1293
     },
     "Cooltrainer SEAN": {
       "level": "60",
@@ -5508,7 +5476,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1733
+      "index": 1729
     },
     "Cooltrainer GWEN": {
       "level": "23",
@@ -5526,7 +5494,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1740
+      "index": 1736
     },
     "Sage GAKU": {
       "level": "40",
@@ -5544,7 +5512,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1925
+      "index": 1921
     }
   },
   "Morpeko": {
@@ -5601,7 +5569,7 @@ var SETDEX_SV = {
         "Crunch",
         "Parting Shot"
       ],
-      "index": 992
+      "index": 988
     }
   },
   "Lumineon": {
@@ -5651,7 +5619,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Dazzling Gleam"
       ],
-      "index": 1008
+      "index": 1004
     }
   },
   "Espeon": {
@@ -5749,7 +5717,7 @@ var SETDEX_SV = {
         "Light Screen",
         "Reflect"
       ],
-      "index": 1011
+      "index": 1007
     },
     "Cooltrainer Kelly": {
       "level": "80",
@@ -5765,7 +5733,7 @@ var SETDEX_SV = {
         "Signal Beam",
         "Power Gem"
       ],
-      "index": 1172
+      "index": 1168
     },
     "Leader SABRINA": {
       "level": "65",
@@ -5788,7 +5756,7 @@ var SETDEX_SV = {
         "Future Sight",
         "Power Gem"
       ],
-      "index": 1972
+      "index": 1968
     },
     "Pkmn Trainer 1 RED": {
       "level": "80",
@@ -5811,7 +5779,7 @@ var SETDEX_SV = {
         "Hidden Power",
         "Morning Sun"
       ],
-      "index": 2060
+      "index": 2056
     }
   },
   "Greninja": {
@@ -5909,7 +5877,7 @@ var SETDEX_SV = {
         "Dark Pulse",
         "Ice Beam"
       ],
-      "index": 911
+      "index": 907
     },
     "Cooltrainer Ryan": {
       "level": "81",
@@ -5925,7 +5893,7 @@ var SETDEX_SV = {
         "Water Pulse",
         "Dark Pulse"
       ],
-      "index": 1193
+      "index": 1189
     },
     "Cooltrainer Jacobi": {
       "level": "94",
@@ -5941,7 +5909,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Gunk Shot"
       ],
-      "index": 1620
+      "index": 1616
     },
     "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
@@ -5957,7 +5925,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Sludge Wave"
       ],
-      "index": 1645
+      "index": 1641
     },
     "Elite Four Koga Elite Four": {
       "level": null,
@@ -5973,7 +5941,7 @@ var SETDEX_SV = {
         "U-turn",
         "Taunt"
       ],
-      "index": 1675
+      "index": 1671
     }
   },
   "Rotom-Mow": {
@@ -6030,7 +5998,7 @@ var SETDEX_SV = {
         "Foul Play",
         "Hidden Power Ice"
       ],
-      "index": 1631
+      "index": 1627
     }
   },
   "Marowak-Alola": {
@@ -6087,7 +6055,7 @@ var SETDEX_SV = {
         "Shadow Claw",
         "Low Kick"
       ],
-      "index": 870
+      "index": 866
     },
     "Psychic M Herman": {
       "level": "76",
@@ -6103,7 +6071,7 @@ var SETDEX_SV = {
         "Temper Flare",
         "Stomping Tantrum"
       ],
-      "index": 965
+      "index": 961
     }
   },
   "Crobat": {
@@ -6192,7 +6160,7 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "U-turn"
       ],
-      "index": 1005
+      "index": 1001
     },
     "Team Rocket Grunt Radio Tower #5": {
       "level": "80",
@@ -6208,7 +6176,7 @@ var SETDEX_SV = {
         "Cross Poison",
         "U-turn"
       ],
-      "index": 1222
+      "index": 1218
     },
     "Cooltrainer Mike": {
       "level": "92",
@@ -6231,7 +6199,7 @@ var SETDEX_SV = {
         "Giga Drain",
         "Hidden Power Ground"
       ],
-      "index": 1588
+      "index": 1584
     },
     "Team Rocket Grunt dd": {
       "level": "58",
@@ -6249,7 +6217,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1773
+      "index": 1769
     },
     "Elite Four KOGA": {
       "level": "68",
@@ -6272,7 +6240,7 @@ var SETDEX_SV = {
         "Toxic",
         "Confuse Ray"
       ],
-      "index": 2009
+      "index": 2005
     },
     "Rival Silver": {
       "level": "68",
@@ -6295,7 +6263,7 @@ var SETDEX_SV = {
         "Confuse Ray",
         "Fly"
       ],
-      "index": 2050
+      "index": 2046
     }
   },
   "Lycanroc-Midnight": {
@@ -6427,7 +6395,7 @@ var SETDEX_SV = {
         "Drain Punch",
         "Thunder Punch"
       ],
-      "index": 1599
+      "index": 1595
     },
     "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
@@ -6443,7 +6411,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Stone Edge"
       ],
-      "index": 1651
+      "index": 1647
     }
   },
   "Rotom-Heat": {
@@ -6500,7 +6468,7 @@ var SETDEX_SV = {
         "Hidden Power Ice",
         "Will-O-Wisp"
       ],
-      "index": 1105
+      "index": 1101
     }
   },
   "Jellicent": {
@@ -6568,7 +6536,7 @@ var SETDEX_SV = {
         "Heat Wave",
         "Shadow Ball"
       ],
-      "index": 1145
+      "index": 1141
     }
   },
   "Delphox": {
@@ -6634,7 +6602,7 @@ var SETDEX_SV = {
         "Shadow Ball",
         "Hypnosis"
       ],
-      "index": 1557
+      "index": 1553
     },
     "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
@@ -6650,7 +6618,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Hypnosis"
       ],
-      "index": 1657
+      "index": 1653
     }
   },
   "Rotom-Wash": {
@@ -6700,7 +6668,7 @@ var SETDEX_SV = {
         "Volt Switch",
         "Will-O-Wisp"
       ],
-      "index": 1698
+      "index": 1694
     }
   },
   "Trevenant": {
@@ -6775,7 +6743,7 @@ var SETDEX_SV = {
         "Double-Edge",
         "Tailwind"
       ],
-      "index": 1149
+      "index": 1145
     },
     "Elite Four KAREN": {
       "level": "68",
@@ -6798,7 +6766,7 @@ var SETDEX_SV = {
         "Swagger",
         "Psych Up"
       ],
-      "index": 2001
+      "index": 1997
     }
   },
   "Magmar": {
@@ -6848,7 +6816,7 @@ var SETDEX_SV = {
         "Thunder",
         "Dynamic Punch"
       ],
-      "index": 1390
+      "index": 1386
     },
     "Juggler FRITZ": {
       "level": "54",
@@ -6866,7 +6834,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1879
+      "index": 1875
     }
   },
   "Sceptile": {
@@ -6923,7 +6891,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Dragon Pulse"
       ],
-      "index": 895
+      "index": 891
     },
     "Cooltrainer Doug": {
       "level": "90",
@@ -6939,7 +6907,7 @@ var SETDEX_SV = {
         "Swords Dance",
         "Dragon Claw"
       ],
-      "index": 1452
+      "index": 1448
     },
     "Champion Lance Champion": {
       "level": null,
@@ -6955,7 +6923,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Shed Tail"
       ],
-      "index": 1711
+      "index": 1707
     }
   },
   "Mr. Mime": {
@@ -7023,7 +6991,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1861
+      "index": 1857
     }
   },
   "Hitmonlee": {
@@ -7091,7 +7059,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1881
+      "index": 1877
     }
   },
   "Throh": {
@@ -7141,7 +7109,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Poison Jab"
       ],
-      "index": 1608
+      "index": 1604
     }
   },
   "Bellibolt": {
@@ -7191,7 +7159,7 @@ var SETDEX_SV = {
         "Soak",
         "Slack Off"
       ],
-      "index": 948
+      "index": 944
     },
     "Super Nerd Stephen": {
       "level": "79",
@@ -7207,7 +7175,7 @@ var SETDEX_SV = {
         "Acid Spray",
         "Mud Shot"
       ],
-      "index": 1110
+      "index": 1106
     }
   },
   "Mawile": {
@@ -7275,7 +7243,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Aqua Jet"
       ],
-      "index": 938
+      "index": 934
     },
     "Leader Wake": {
       "level": "95",
@@ -7291,7 +7259,7 @@ var SETDEX_SV = {
         "X-Scissor",
         "Liquidation"
       ],
-      "index": 1538
+      "index": 1534
     }
   },
   "Glalie": {
@@ -7373,11 +7341,11 @@ var SETDEX_SV = {
         "Earthquake",
         "Explosion"
       ],
-      "index": 1615
+      "index": 1611
     }
   },
   "Wormadam-Trash": {
-    "Cooltrainer Kim": {
+    "Cooltrainer Kimmy": {
       "level": "40",
       "ivs": null,
       "item": "Occa Berry",
@@ -7395,7 +7363,7 @@ var SETDEX_SV = {
     }
   },
   "Golem": {
-    "Cooltrainer Kim": {
+    "Cooltrainer Kimmy": {
       "level": "37",
       "ivs": null,
       "item": "Covert Cloak",
@@ -7441,7 +7409,7 @@ var SETDEX_SV = {
         "Fire Punch",
         "Stealth Rock"
       ],
-      "index": 1124
+      "index": 1120
     },
     "Leader BROCK": {
       "level": "66",
@@ -7464,11 +7432,11 @@ var SETDEX_SV = {
         "Body Slam",
         "Earthquake"
       ],
-      "index": 1962
+      "index": 1958
     }
   },
   "Ledian": {
-    "Cooltrainer Kim": {
+    "Cooltrainer Kimmy": {
       "level": "40",
       "ivs": null,
       "item": "Blunder Policy",
@@ -7516,11 +7484,11 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1715
+      "index": 1711
     }
   },
   "Alcremie": {
-    "Cooltrainer Kim": {
+    "Cooltrainer Kimmy": {
       "level": "38",
       "ivs": null,
       "item": "Weakness Policy",
@@ -7550,7 +7518,7 @@ var SETDEX_SV = {
         "Alluring Voice",
         "Stored Power"
       ],
-      "index": 1000
+      "index": 996
     },
     "Team Rocket Grunt Radio Tower #28": {
       "level": "82",
@@ -7566,11 +7534,11 @@ var SETDEX_SV = {
         "Moonblast",
         "Psychic"
       ],
-      "index": 1370
+      "index": 1366
     }
   },
   "Simisear": {
-    "Cooltrainer Kim": {
+    "Cooltrainer Kimmy": {
       "level": "38",
       "ivs": null,
       "item": "Power Herb",
@@ -7602,7 +7570,7 @@ var SETDEX_SV = {
     }
   },
   "Shelgon": {
-    "Cooltrainer Kim": {
+    "Cooltrainer Kimmy": {
       "level": "40",
       "ivs": null,
       "item": "Eviolite",
@@ -7639,7 +7607,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Dragon Breath"
       ],
-      "index": 1959
+      "index": 1955
     }
   },
   "Cradily": {
@@ -7678,7 +7646,7 @@ var SETDEX_SV = {
     "Hiker Devin": {
       "level": "72",
       "ivs": null,
-      "item": "Chople Berry",
+      "item": "Focus Sash",
       "ability": "Solid Rock",
       "nature": "Timid",
       "teraType": null,
@@ -7773,7 +7741,7 @@ var SETDEX_SV = {
         "Explosion",
         "Gunk Shot"
       ],
-      "index": 907
+      "index": 903
     },
     "Lass Laura": {
       "level": "75",
@@ -7789,7 +7757,7 @@ var SETDEX_SV = {
         "Crunch",
         "Swords Dance"
       ],
-      "index": 1079
+      "index": 1075
     },
     "Swimmer M MATHEW": {
       "level": "26",
@@ -7807,7 +7775,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1804
+      "index": 1800
     },
     "Sailor STANLY": {
       "level": "53",
@@ -7825,7 +7793,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1848
+      "index": 1844
     }
   },
   "Basculin": {
@@ -7906,7 +7874,7 @@ var SETDEX_SV = {
         "Low Kick",
         "Explosion"
       ],
-      "index": 902
+      "index": 898
     },
     "Team Rocket Grunt Radio Tower #23": {
       "level": "80",
@@ -7922,7 +7890,7 @@ var SETDEX_SV = {
         "Fire Blast",
         "Explosion"
       ],
-      "index": 1350
+      "index": 1346
     }
   },
   "Wigglytuff": {
@@ -7972,7 +7940,7 @@ var SETDEX_SV = {
         "Misty Explosion",
         "Explosion"
       ],
-      "index": 974
+      "index": 970
     },
     "Pokefan Dudley": {
       "level": "77",
@@ -7988,7 +7956,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Spit Up"
       ],
-      "index": 1053
+      "index": 1049
     },
     "Rocket Admin Petrel 2 Radio Tower": {
       "level": "85",
@@ -8003,7 +7971,7 @@ var SETDEX_SV = {
         "Explosion",
         "Revival Blessing"
       ],
-      "index": 1282
+      "index": 1278
     },
     "Expert SHIRLEY": {
       "level": "63",
@@ -8021,7 +7989,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1786
+      "index": 1782
     }
   },
   "Octillery": {
@@ -8055,7 +8023,7 @@ var SETDEX_SV = {
         "Rock Blast",
         "Twin Beam"
       ],
-      "index": 977
+      "index": 973
     },
     "Leader Kanto Lt.Surge": {
       "level": "80",
@@ -8071,7 +8039,7 @@ var SETDEX_SV = {
         "Fire Blast",
         "Nature Power"
       ],
-      "index": 1120
+      "index": 1116
     },
     "Rival Silver": {
       "level": "68",
@@ -8094,7 +8062,7 @@ var SETDEX_SV = {
         "Psybeam",
         "Hyper Beam"
       ],
-      "index": 2038
+      "index": 2034
     }
   },
   "Emolga": {
@@ -8180,7 +8148,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Dragon Tail"
       ],
-      "index": 1225
+      "index": 1221
     },
     "Lass Iris": {
       "level": "90",
@@ -8196,7 +8164,7 @@ var SETDEX_SV = {
         "Poison Jab",
         "Rock Tomb"
       ],
-      "index": 1434
+      "index": 1430
     },
     "Super Nerd Markus": {
       "level": "90",
@@ -8212,7 +8180,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Spiky Shield"
       ],
-      "index": 1482
+      "index": 1478
     }
   },
   "Dugtrio": {
@@ -8294,7 +8262,7 @@ var SETDEX_SV = {
         "Aerial Ace",
         "Final Gambit"
       ],
-      "index": 1562
+      "index": 1558
     },
     "Cooltrainer Richard": {
       "level": "93",
@@ -8310,7 +8278,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Iron Head"
       ],
-      "index": 1593
+      "index": 1589
     },
     "Camper JERRY": {
       "level": "60",
@@ -8328,7 +8296,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1916
+      "index": 1912
     }
   },
   "Centiskorch": {
@@ -8378,7 +8346,7 @@ var SETDEX_SV = {
         "Skitter Smack",
         "Knock Off"
       ],
-      "index": 1204
+      "index": 1200
     }
   },
   "Cinccino": {
@@ -8443,7 +8411,7 @@ var SETDEX_SV = {
         "Night Slash",
         "Flail"
       ],
-      "index": 1525
+      "index": 1521
     }
   },
   "Miltank": {
@@ -8493,7 +8461,7 @@ var SETDEX_SV = {
         "Body Slam",
         "Earthquake"
       ],
-      "index": 1156
+      "index": 1152
     },
     "Team Rocket Grunt Radio Tower #24": {
       "level": "81",
@@ -8509,7 +8477,7 @@ var SETDEX_SV = {
         "Stealth Rock",
         "Milk Drink"
       ],
-      "index": 1353
+      "index": 1349
     }
   },
   "Sylveon": {
@@ -8566,7 +8534,7 @@ var SETDEX_SV = {
         "Mystical Fire",
         "Hidden Power Ground"
       ],
-      "index": 919
+      "index": 915
     },
     "Factory Head Thorton Version B": {
       "level": "75",
@@ -8589,7 +8557,7 @@ var SETDEX_SV = {
         "Mystical Fire",
         "Hidden Power Ground"
       ],
-      "index": 925
+      "index": 921
     },
     "Factory Head Thorton Version C": {
       "level": "75",
@@ -8612,7 +8580,7 @@ var SETDEX_SV = {
         "Mystical Fire",
         "Hidden Power Ground"
       ],
-      "index": 931
+      "index": 927
     },
     "Team Rocket Grunt Radio Tower #24": {
       "level": "80",
@@ -8626,7 +8594,7 @@ var SETDEX_SV = {
         "Echoed Voice",
         "Heal Bell"
       ],
-      "index": 1356
+      "index": 1352
     },
     "Cooltrainer Jonah": {
       "level": "90",
@@ -8642,7 +8610,7 @@ var SETDEX_SV = {
         "Torch Song",
         "Baton Pass"
       ],
-      "index": 1469
+      "index": 1465
     }
   },
   "Donphan": {
@@ -8692,7 +8660,7 @@ var SETDEX_SV = {
         "Smack Down",
         "Scary Face"
       ],
-      "index": 1033
+      "index": 1029
     },
     "Camper JERRY": {
       "level": "60",
@@ -8710,7 +8678,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1918
+      "index": 1914
     },
     "Twins MEG&PEG": {
       "level": "54",
@@ -8728,7 +8696,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1943
+      "index": 1939
     }
   },
   "Poliwrath": {
@@ -8794,7 +8762,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Wicked Blow"
       ],
-      "index": 1054
+      "index": 1050
     },
     "Team Rocket Grunt Radio Tower #1": {
       "level": "82",
@@ -8810,7 +8778,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Whirlpool"
       ],
-      "index": 1207
+      "index": 1203
     },
     "Sailor KENNETH": {
       "level": "58",
@@ -8828,7 +8796,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1846
+      "index": 1842
     },
     "Elite Four BRUNO": {
       "level": "68",
@@ -8851,7 +8819,7 @@ var SETDEX_SV = {
         "Hydro Pump",
         "Psychic"
       ],
-      "index": 1993
+      "index": 1989
     }
   },
   "Pidgeot": {
@@ -8891,7 +8859,7 @@ var SETDEX_SV = {
         "Raging Fury",
         "Thrash"
       ],
-      "index": 1471
+      "index": 1467
     },
     "Leader BLUE": {
       "level": "68",
@@ -8914,7 +8882,7 @@ var SETDEX_SV = {
         "Air Slash",
         "Feather Dance"
       ],
-      "index": 1975
+      "index": 1971
     }
   },
   "Snorlax": {
@@ -8955,7 +8923,7 @@ var SETDEX_SV = {
         "Body Slam",
         "Earthquake"
       ],
-      "index": 2056
+      "index": 2052
     }
   },
   "Azumarill": {
@@ -8989,7 +8957,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Ice Punch"
       ],
-      "index": 949
+      "index": 945
     },
     "Sailor Lyle": {
       "level": "77",
@@ -9005,7 +8973,7 @@ var SETDEX_SV = {
         "Liquidation",
         "Aqua Jet"
       ],
-      "index": 1060
+      "index": 1056
     },
     "Hiker Parry": {
       "level": "80",
@@ -9021,7 +8989,7 @@ var SETDEX_SV = {
         "Liquidation",
         "Aqua Jet"
       ],
-      "index": 1188
+      "index": 1184
     },
     "Cooltrainer Beth": {
       "level": "93",
@@ -9037,7 +9005,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Play Rough"
       ],
-      "index": 1597
+      "index": 1593
     },
     "Swimmer M CAMERON": {
       "level": "64",
@@ -9055,7 +9023,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1822
+      "index": 1818
     }
   },
   "Kleavor": {
@@ -9089,7 +9057,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Close Combat"
       ],
-      "index": 898
+      "index": 894
     },
     "Elite Four Bugsy Elite Four": {
       "level": null,
@@ -9105,7 +9073,7 @@ var SETDEX_SV = {
         "Lunge",
         "Earthquake"
       ],
-      "index": 1671
+      "index": 1667
     },
     "Leader BROCK": {
       "level": "66",
@@ -9128,7 +9096,7 @@ var SETDEX_SV = {
         "Twineedle",
         "Agility"
       ],
-      "index": 1967
+      "index": 1963
     }
   },
   "Purugly": {
@@ -9178,7 +9146,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Hypnosis"
       ],
-      "index": 1333
+      "index": 1329
     },
     "Cooltrainer Dubu": {
       "level": "90",
@@ -9191,7 +9159,7 @@ var SETDEX_SV = {
       "moves": [
         "Assist"
       ],
-      "index": 1521
+      "index": 1517
     }
   },
   "Jynx": {
@@ -9241,7 +9209,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Energy Ball"
       ],
-      "index": 1004
+      "index": 1000
     },
     "Beauty CASSIE": {
       "level": "62",
@@ -9259,7 +9227,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1755
+      "index": 1751
     },
     "Swimmer F LISA": {
       "level": "28",
@@ -9277,7 +9245,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1831
+      "index": 1827
     },
     "Leader SABRINA": {
       "level": "64",
@@ -9300,7 +9268,7 @@ var SETDEX_SV = {
         "Lovely Kiss",
         "Bubble Beam"
       ],
-      "index": 1969
+      "index": 1965
     },
     "Elite Four WILL": {
       "level": "67",
@@ -9323,7 +9291,7 @@ var SETDEX_SV = {
         "Perish Song",
         "Sing"
       ],
-      "index": 1987
+      "index": 1983
     }
   },
   "Cyclizar": {
@@ -9389,7 +9357,7 @@ var SETDEX_SV = {
         "Collision Course",
         "Electro Drift"
       ],
-      "index": 960
+      "index": 956
     },
     "Super Nerd Markus": {
       "level": "90",
@@ -9405,7 +9373,7 @@ var SETDEX_SV = {
         "Overheat",
         "Retaliate"
       ],
-      "index": 1481
+      "index": 1477
     },
     "Cooltrainer Megan": {
       "level": "92",
@@ -9421,7 +9389,7 @@ var SETDEX_SV = {
         "Iron Head",
         "Shed Tail"
       ],
-      "index": 1544
+      "index": 1540
     }
   },
   "Whimsicott": {
@@ -9455,7 +9423,7 @@ var SETDEX_SV = {
         "Moonblast",
         "Hurricane"
       ],
-      "index": 1029
+      "index": 1025
     },
     "Team Rocket Grunt Radio Tower #15": {
       "level": "81",
@@ -9471,7 +9439,7 @@ var SETDEX_SV = {
         "Stun Spore",
         "Leaf Storm"
       ],
-      "index": 1275
+      "index": 1271
     }
   },
   "Chandelure": {
@@ -9521,7 +9489,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Psychic"
       ],
-      "index": 1354
+      "index": 1350
     },
     "Elite Four Karen Elite Four": {
       "level": null,
@@ -9537,7 +9505,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Power Gem"
       ],
-      "index": 1701
+      "index": 1697
     }
   },
   "Ursaluna": {
@@ -9618,7 +9586,7 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "Final Gambit"
       ],
-      "index": 896
+      "index": 892
     },
     "Pokefan Carter": {
       "level": "78",
@@ -9634,7 +9602,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Substitute"
       ],
-      "index": 958
+      "index": 954
     },
     "Cooltrainer Ryan": {
       "level": "82",
@@ -9650,7 +9618,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Thunderbolt"
       ],
-      "index": 1192
+      "index": 1188
     },
     "Team Rocket Grunt Radio Tower #10": {
       "level": "85",
@@ -9663,7 +9631,7 @@ var SETDEX_SV = {
       "moves": [
         "Final Gambit"
       ],
-      "index": 1246
+      "index": 1242
     },
     "Team Rocket Grunt Radio Tower #21": {
       "level": "81",
@@ -9679,7 +9647,7 @@ var SETDEX_SV = {
         "Night Daze",
         "Energy Ball"
       ],
-      "index": 1341
+      "index": 1337
     }
   },
   "Lapras": {
@@ -9729,7 +9697,7 @@ var SETDEX_SV = {
         "Freeze-Dry",
         "Water Pulse"
       ],
-      "index": 1286
+      "index": 1282
     },
     "Lass Iris": {
       "level": "90",
@@ -9745,7 +9713,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Thunderbolt"
       ],
-      "index": 1432
+      "index": 1428
     },
     "Swimmer F NICOLE": {
       "level": "63",
@@ -9763,7 +9731,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1837
+      "index": 1833
     }
   },
   "Coalossal": {
@@ -9797,7 +9765,7 @@ var SETDEX_SV = {
         "Solar Beam",
         "Stone Edge"
       ],
-      "index": 1090
+      "index": 1086
     }
   },
   "Victreebel": {
@@ -9870,7 +9838,7 @@ var SETDEX_SV = {
         "Acid Spray",
         "Sleep Powder"
       ],
-      "index": 1611
+      "index": 1607
     },
     "Sage GAKU": {
       "level": "40",
@@ -9888,7 +9856,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1926
+      "index": 1922
     },
     "Sage MASA": {
       "level": "40",
@@ -9906,7 +9874,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1929
+      "index": 1925
     },
     "Hex Maniac KOJI": {
       "level": "40",
@@ -9924,7 +9892,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1932
+      "index": 1928
     },
     "Rival Silver": {
       "level": "68",
@@ -9947,7 +9915,7 @@ var SETDEX_SV = {
         "Sleep Powder",
         "Growth"
       ],
-      "index": 2051
+      "index": 2047
     }
   },
   "Magcargo": {
@@ -9997,7 +9965,7 @@ var SETDEX_SV = {
         "Solar Beam",
         "Stealth Rock"
       ],
-      "index": 1095
+      "index": 1091
     }
   },
   "Dracovish": {
@@ -10031,7 +9999,7 @@ var SETDEX_SV = {
         "Ice Fang",
         "Stone Edge"
       ],
-      "index": 941
+      "index": 937
     },
     "Team Rocket Grunt Radio Tower #17": {
       "level": "81",
@@ -10047,7 +10015,7 @@ var SETDEX_SV = {
         "Sleep Talk",
         "Rest"
       ],
-      "index": 1317
+      "index": 1313
     },
     "Gentleman Drayden": {
       "level": "90",
@@ -10060,7 +10028,7 @@ var SETDEX_SV = {
       "moves": [
         "Fishious Rend"
       ],
-      "index": 1437
+      "index": 1433
     },
     "Super Nerd Markus": {
       "level": "90",
@@ -10076,7 +10044,7 @@ var SETDEX_SV = {
         "Ice Fang",
         "Endure"
       ],
-      "index": 1485
+      "index": 1481
     }
   },
   "Altaria": {
@@ -10126,7 +10094,7 @@ var SETDEX_SV = {
         "Cotton Guard",
         "Roost"
       ],
-      "index": 961
+      "index": 957
     },
     "Cooltrainer Fran": {
       "level": "88",
@@ -10142,7 +10110,7 @@ var SETDEX_SV = {
         "Moonblast",
         "Fire Blast"
       ],
-      "index": 1417
+      "index": 1413
     },
     "Dragon Tamer Darin & Cooltrainer Cara": {
       "level": "90",
@@ -10158,7 +10126,7 @@ var SETDEX_SV = {
         "Hurricane",
         "Endure"
       ],
-      "index": 1489
+      "index": 1485
     },
     "Champion LANCE": {
       "level": "70",
@@ -10181,7 +10149,7 @@ var SETDEX_SV = {
         "Safeguard",
         "Sky Attack"
       ],
-      "index": 2015
+      "index": 2011
     }
   },
   "Arctozolt": {
@@ -10313,7 +10281,7 @@ var SETDEX_SV = {
         "Shadow Force",
         "Play Rough"
       ],
-      "index": 1368
+      "index": 1364
     }
   },
   "Glaceon": {
@@ -10347,7 +10315,7 @@ var SETDEX_SV = {
         "Mud Shot",
         "Acid Armor"
       ],
-      "index": 1028
+      "index": 1024
     },
     "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "85",
@@ -10363,7 +10331,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Baby-Doll Eyes"
       ],
-      "index": 1303
+      "index": 1299
     }
   },
   "Decidueye-Hisui": {
@@ -10413,7 +10381,7 @@ var SETDEX_SV = {
         "Triple Arrows",
         "Sucker Punch"
       ],
-      "index": 915
+      "index": 911
     },
     "Elite Four Bruno Elite Four": {
       "level": null,
@@ -10429,7 +10397,7 @@ var SETDEX_SV = {
         "Brave Bird",
         "Tailwind"
       ],
-      "index": 1686
+      "index": 1682
     }
   },
   "Lunatone": {
@@ -10479,7 +10447,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Cosmic Power"
       ],
-      "index": 891
+      "index": 887
     },
     "Fisherman Edgar & Gentleman Wilton": {
       "level": "82",
@@ -10495,7 +10463,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Hypnosis"
       ],
-      "index": 1151
+      "index": 1147
     }
   },
   "Kingler": {
@@ -10529,7 +10497,7 @@ var SETDEX_SV = {
         "Ice Hammer",
         "Hammer Arm"
       ],
-      "index": 1272
+      "index": 1268
     },
     "Sailor GARRETT": {
       "level": "64",
@@ -10547,7 +10515,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1843
+      "index": 1839
     }
   },
   "Scovillain": {
@@ -10597,7 +10565,7 @@ var SETDEX_SV = {
         "Stomping Tantrum",
         "Growth"
       ],
-      "index": 1096
+      "index": 1092
     },
     "Team Rocket Grunt Radio Tower #3 & Team Rocket Grunt Radio Tower #4": {
       "level": "80",
@@ -10613,7 +10581,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Zen Headbutt"
       ],
-      "index": 1214
+      "index": 1210
     }
   },
   "Heatmor": {
@@ -10680,7 +10648,7 @@ var SETDEX_SV = {
       "moves": [
         "Fire Lash"
       ],
-      "index": 990
+      "index": 986
     },
     "Leader Kanto Blaine": {
       "level": "80",
@@ -10696,7 +10664,7 @@ var SETDEX_SV = {
         "Solar Beam",
         "Earth Power"
       ],
-      "index": 1127
+      "index": 1123
     },
     "Team Rocket Grunt Radio Tower #28": {
       "level": "81",
@@ -10712,7 +10680,7 @@ var SETDEX_SV = {
         "Thunder Punch",
         "Substitute"
       ],
-      "index": 1371
+      "index": 1367
     }
   },
   "Malamar": {
@@ -10880,7 +10848,7 @@ var SETDEX_SV = {
         "Double-Edge",
         "Ice Fang"
       ],
-      "index": 984
+      "index": 980
     },
     "Cooltrainer Shego": {
       "level": "90",
@@ -10894,7 +10862,7 @@ var SETDEX_SV = {
         "Jaw Lock",
         "Play Rough"
       ],
-      "index": 1505
+      "index": 1501
     }
   },
   "Bronzong": {
@@ -10935,7 +10903,7 @@ var SETDEX_SV = {
         "Gyro Ball",
         "Zen Headbutt"
       ],
-      "index": 969
+      "index": 965
     }
   },
   "Gumshoos": {
@@ -11003,7 +10971,7 @@ var SETDEX_SV = {
         "Body Slam",
         "Sucker Punch"
       ],
-      "index": 1015
+      "index": 1011
     },
     "Team Rocket Grunt Radio Tower #17": {
       "level": "84",
@@ -11019,7 +10987,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Low Kick"
       ],
-      "index": 1315
+      "index": 1311
     }
   },
   "Wormadam": {
@@ -11053,7 +11021,7 @@ var SETDEX_SV = {
         "Bug Buzz",
         "Sucker Punch"
       ],
-      "index": 1073
+      "index": 1069
     },
     "Team Rocket Grunt Radio Tower #9": {
       "level": "84",
@@ -11069,7 +11037,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Swagger"
       ],
-      "index": 1241
+      "index": 1237
     }
   },
   "Kabutops": {
@@ -11135,7 +11103,7 @@ var SETDEX_SV = {
         "Aqua Jet",
         "Superpower"
       ],
-      "index": 894
+      "index": 890
     },
     "Leader BROCK": {
       "level": "66",
@@ -11158,7 +11126,7 @@ var SETDEX_SV = {
         "Cut",
         "Swords Dance"
       ],
-      "index": 1964
+      "index": 1960
     }
   },
   "Gliscor": {
@@ -11224,7 +11192,7 @@ var SETDEX_SV = {
         "Earthquake",
         "U-turn"
       ],
-      "index": 1454
+      "index": 1450
     },
     "Elite Four Koga Elite Four": {
       "level": null,
@@ -11240,7 +11208,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Earthquake"
       ],
-      "index": 1674
+      "index": 1670
     }
   },
   "Clefable": {
@@ -11290,7 +11258,7 @@ var SETDEX_SV = {
         "Meteor Beam",
         "Fire Blast"
       ],
-      "index": 975
+      "index": 971
     }
   },
   "Houndstone": {
@@ -11381,7 +11349,7 @@ var SETDEX_SV = {
         "Flash Cannon",
         "Power Gem"
       ],
-      "index": 1133
+      "index": 1129
     }
   },
   "Leavanny": {
@@ -11465,7 +11433,7 @@ var SETDEX_SV = {
         "Avalanche",
         "Amnesia"
       ],
-      "index": 1061
+      "index": 1057
     },
     "Picnicker Debra": {
       "level": "90",
@@ -11481,7 +11449,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Curse"
       ],
-      "index": 1498
+      "index": 1494
     },
     "Swimmer M PATON": {
       "level": "26",
@@ -11499,7 +11467,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1809
+      "index": 1805
     }
   },
   "Masquerain": {
@@ -11533,7 +11501,7 @@ var SETDEX_SV = {
         "Air Slash",
         "Blizzard"
       ],
-      "index": 1064
+      "index": 1060
     }
   },
   "Lycanroc": {
@@ -11599,7 +11567,7 @@ var SETDEX_SV = {
         "Power-Up Punch",
         "Stealth Rock"
       ],
-      "index": 1415
+      "index": 1411
     },
     "Pokemaniac Miller": {
       "level": "90",
@@ -11615,7 +11583,7 @@ var SETDEX_SV = {
         "Iron Head",
         "Body Press"
       ],
-      "index": 1479
+      "index": 1475
     },
     "Elite Four Will Elite Four": {
       "level": null,
@@ -11631,7 +11599,7 @@ var SETDEX_SV = {
         "Iron Head",
         "Swords Dance"
       ],
-      "index": 1662
+      "index": 1658
     }
   },
   "Stunfisk": {
@@ -11665,7 +11633,7 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "Magnet Rise"
       ],
-      "index": 1099
+      "index": 1095
     }
   },
   "Musharna": {
@@ -11699,7 +11667,7 @@ var SETDEX_SV = {
         "Moonlight",
         "Moonblast"
       ],
-      "index": 1038
+      "index": 1034
     },
     "Team Rocket Grunt Radio Tower #16": {
       "level": "83",
@@ -11715,7 +11683,7 @@ var SETDEX_SV = {
         "Moonlight",
         "Hypnosis"
       ],
-      "index": 1307
+      "index": 1303
     }
   },
   "Bisharp": {
@@ -11749,7 +11717,7 @@ var SETDEX_SV = {
         "Headbutt",
         "Stealth Rock"
       ],
-      "index": 884
+      "index": 880
     }
   },
   "Flygon": {
@@ -11815,7 +11783,7 @@ var SETDEX_SV = {
         "Superpower",
         "First Impression"
       ],
-      "index": 1050
+      "index": 1046
     },
     "Super Nerd Stephen": {
       "level": "76",
@@ -11831,7 +11799,7 @@ var SETDEX_SV = {
         "Thunder Punch",
         "Boomburst"
       ],
-      "index": 1106
+      "index": 1102
     },
     "Team Rocket Grunt Radio Tower #13": {
       "level": "82",
@@ -11847,7 +11815,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "U-turn"
       ],
-      "index": 1261
+      "index": 1257
     },
     "Team Rocket Grunt Radio Tower #27": {
       "level": "81",
@@ -11863,7 +11831,7 @@ var SETDEX_SV = {
         "Protect",
         "U-turn"
       ],
-      "index": 1366
+      "index": 1362
     },
     "Dragon Tamer Cody": {
       "level": "87",
@@ -11879,7 +11847,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Iron Tail"
       ],
-      "index": 1422
+      "index": 1418
     },
     "Cooltrainer Jonah": {
       "level": "90",
@@ -11895,7 +11863,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Scale Shot"
       ],
-      "index": 1473
+      "index": 1469
     },
     "Hex Maniac Rebecca": {
       "level": "94",
@@ -11911,7 +11879,7 @@ var SETDEX_SV = {
         "Dragon Claw",
         "Fire Punch"
       ],
-      "index": 1640
+      "index": 1636
     }
   },
   "Ninetales-Alola": {
@@ -11977,7 +11945,7 @@ var SETDEX_SV = {
         "Extrasensory",
         "Confuse Ray"
       ],
-      "index": 947
+      "index": 943
     },
     "Cooltrainer Megan": {
       "level": "94",
@@ -11991,7 +11959,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Tri Attack"
       ],
-      "index": 1545
+      "index": 1541
     }
   },
   "Politoed": {
@@ -12057,7 +12025,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Hypnosis"
       ],
-      "index": 1357
+      "index": 1353
     }
   },
   "Ninetales": {
@@ -12107,7 +12075,7 @@ var SETDEX_SV = {
         "Confuse Ray",
         "Memento"
       ],
-      "index": 943
+      "index": 939
     },
     "Cooltrainer CAROL": {
       "level": "60",
@@ -12125,7 +12093,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1749
+      "index": 1745
     }
   },
   "Castform": {
@@ -12239,7 +12207,7 @@ var SETDEX_SV = {
         "Brave Bird",
         "Double-Edge"
       ],
-      "index": 985
+      "index": 981
     },
     "Pike Queen Lucy": {
       "level": "85",
@@ -12255,7 +12223,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Iron Head"
       ],
-      "index": 1287
+      "index": 1283
     },
     "Picnicker Debra": {
       "level": "90",
@@ -12271,7 +12239,7 @@ var SETDEX_SV = {
         "Dual Wingbeat",
         "Fire Fang"
       ],
-      "index": 1497
+      "index": 1493
     },
     "Cooltrainer Richard": {
       "level": "92",
@@ -12287,7 +12255,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Fire Fang"
       ],
-      "index": 1594
+      "index": 1590
     },
     "Leader BROCK": {
       "level": "66",
@@ -12310,7 +12278,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Fire Blast"
       ],
-      "index": 1963
+      "index": 1959
     },
     "Champion LANCE": {
       "level": "69",
@@ -12333,7 +12301,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Iron Tail"
       ],
-      "index": 2014
+      "index": 2010
     }
   },
   "Reuniclus": {
@@ -12417,7 +12385,7 @@ var SETDEX_SV = {
         "Air Slash",
         "Scorching Sands"
       ],
-      "index": 914
+      "index": 910
     },
     "Cooltrainer Fran": {
       "level": "87",
@@ -12433,7 +12401,7 @@ var SETDEX_SV = {
         "Dragon Pulse",
         "Earth Power"
       ],
-      "index": 1418
+      "index": 1414
     },
     "Cooltrainer Cosmo": {
       "level": "90",
@@ -12449,7 +12417,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Endure"
       ],
-      "index": 1467
+      "index": 1463
     },
     "Champion LANCE": {
       "level": "68",
@@ -12472,7 +12440,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Swords Dance"
       ],
-      "index": 2013
+      "index": 2009
     },
     "Pkmn Trainer 1 RED": {
       "level": "77",
@@ -12495,7 +12463,7 @@ var SETDEX_SV = {
         "Outrage",
         "Steel Wing"
       ],
-      "index": 2057
+      "index": 2053
     }
   },
   "Heliolisk": {
@@ -12545,7 +12513,7 @@ var SETDEX_SV = {
         "Hyper Beam",
         "Solar Beam"
       ],
-      "index": 945
+      "index": 941
     },
     "Super Nerd Pat & Cooltrainer Kevin": {
       "level": "77",
@@ -12561,7 +12529,7 @@ var SETDEX_SV = {
         "Hydro Steam",
         "Solar Beam"
       ],
-      "index": 1087
+      "index": 1083
     }
   },
   "Excadrill": {
@@ -12595,7 +12563,7 @@ var SETDEX_SV = {
         "Iron Head",
         "X-Scissor"
       ],
-      "index": 1117
+      "index": 1113
     },
     "Team Rocket Grunt Radio Tower #30": {
       "level": "80",
@@ -12611,7 +12579,7 @@ var SETDEX_SV = {
         "Rapid Spin",
         "Swords Dance"
       ],
-      "index": 1380
+      "index": 1376
     },
     "Palace Maven Spenser 6": {
       "level": "88",
@@ -12627,7 +12595,7 @@ var SETDEX_SV = {
         "Rapid Spin",
         "Double-Edge"
       ],
-      "index": 1529
+      "index": 1525
     },
     "Palace Maven Spenser 1": {
       "level": "88",
@@ -12643,7 +12611,7 @@ var SETDEX_SV = {
         "Rapid Spin",
         "Double-Edge"
       ],
-      "index": 2067
+      "index": 2063
     },
     "Palace Maven Spenser 2": {
       "level": "88",
@@ -12659,7 +12627,7 @@ var SETDEX_SV = {
         "Rapid Spin",
         "Double-Edge"
       ],
-      "index": 2073
+      "index": 2069
     },
     "Palace Maven Spenser 3": {
       "level": "88",
@@ -12675,7 +12643,7 @@ var SETDEX_SV = {
         "Rapid Spin",
         "Double-Edge"
       ],
-      "index": 2079
+      "index": 2075
     },
     "Palace Maven Spenser 4": {
       "level": "88",
@@ -12691,7 +12659,7 @@ var SETDEX_SV = {
         "Rapid Spin",
         "Double-Edge"
       ],
-      "index": 2085
+      "index": 2081
     },
     "Palace Maven Spenser 5": {
       "level": "88",
@@ -12707,7 +12675,7 @@ var SETDEX_SV = {
         "Rapid Spin",
         "Double-Edge"
       ],
-      "index": 2091
+      "index": 2087
     }
   },
   "Cryogonal": {
@@ -12757,7 +12725,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Freeze-Dry"
       ],
-      "index": 1058
+      "index": 1054
     },
     "Team Rocket Grunt Radio Tower #27": {
       "level": "83",
@@ -12773,7 +12741,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Recover"
       ],
-      "index": 1363
+      "index": 1359
     }
   },
   "Weezing-Galar": {
@@ -12823,7 +12791,7 @@ var SETDEX_SV = {
         "Overheat",
         "Destiny Bond"
       ],
-      "index": 959
+      "index": 955
     },
     "Team Rocket Grunt Radio Tower #6": {
       "level": "80",
@@ -12839,7 +12807,7 @@ var SETDEX_SV = {
         "Fire Blast",
         "Thunder"
       ],
-      "index": 1230
+      "index": 1226
     },
     "Super Nerd Markus": {
       "level": "90",
@@ -12855,7 +12823,7 @@ var SETDEX_SV = {
         "Misty Explosion",
         "Fire Blast"
       ],
-      "index": 1480
+      "index": 1476
     }
   },
   "Carvanha": {
@@ -12907,7 +12875,7 @@ var SETDEX_SV = {
         "Darkest Lariat",
         "Close Combat"
       ],
-      "index": 1083
+      "index": 1079
     }
   },
   "Dragapult": {
@@ -12957,7 +12925,7 @@ var SETDEX_SV = {
         "Double Team",
         "Dragon Darts"
       ],
-      "index": 1143
+      "index": 1139
     },
     "Rocket Admin Ariana 2 Radio Tower": {
       "level": "85",
@@ -12973,7 +12941,7 @@ var SETDEX_SV = {
         "Flash Cannon",
         "Flamethrower"
       ],
-      "index": 1402
+      "index": 1398
     },
     "Cooltrainer Jonah": {
       "level": "90",
@@ -12989,7 +12957,7 @@ var SETDEX_SV = {
         "Shadow Ball",
         "Flash Cannon"
       ],
-      "index": 1468
+      "index": 1464
     },
     "Twins Lea&Pia": {
       "level": "90",
@@ -13003,7 +12971,7 @@ var SETDEX_SV = {
         "Dragon Darts",
         "U-turn"
       ],
-      "index": 1506
+      "index": 1502
     }
   },
   "Wailord": {
@@ -13053,7 +13021,7 @@ var SETDEX_SV = {
         "Slack Off",
         "Follow Me"
       ],
-      "index": 1170
+      "index": 1166
     },
     "Team Rocket Grunt Radio Tower #21": {
       "level": "80",
@@ -13069,7 +13037,7 @@ var SETDEX_SV = {
         "Double-Edge",
         "Swagger"
       ],
-      "index": 1342
+      "index": 1338
     }
   },
   "Hippowdon": {
@@ -13103,7 +13071,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Endure"
       ],
-      "index": 939
+      "index": 935
     },
     "Team Rocket Grunt Radio Tower #23": {
       "level": "81",
@@ -13119,7 +13087,7 @@ var SETDEX_SV = {
         "Ice Fang",
         "Slack Off"
       ],
-      "index": 1351
+      "index": 1347
     },
     "Elite Four Giovanni Elite Four": {
       "level": null,
@@ -13135,7 +13103,7 @@ var SETDEX_SV = {
         "Stealth Rock",
         "Substitute"
       ],
-      "index": 1679
+      "index": 1675
     }
   },
   "Carnivine": {
@@ -13169,7 +13137,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Sleep Powder"
       ],
-      "index": 1010
+      "index": 1006
     }
   },
   "Liepard": {
@@ -13203,7 +13171,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Sucker Punch"
       ],
-      "index": 1075
+      "index": 1071
     },
     "Pike Queen Lucy": {
       "level": "85",
@@ -13219,7 +13187,7 @@ var SETDEX_SV = {
         "Gunk Shot",
         "Play Rough"
       ],
-      "index": 1283
+      "index": 1279
     }
   },
   "Froslass": {
@@ -13269,7 +13237,7 @@ var SETDEX_SV = {
         "Freeze-Dry",
         "Shadow Ball"
       ],
-      "index": 979
+      "index": 975
     },
     "Team Rocket Grunt Radio Tower #23": {
       "level": "79",
@@ -13285,7 +13253,7 @@ var SETDEX_SV = {
         "Destiny Bond",
         "Confuse Ray"
       ],
-      "index": 1349
+      "index": 1345
     },
     "Hex Maniac Rebecca": {
       "level": "94",
@@ -13301,7 +13269,7 @@ var SETDEX_SV = {
         "Will-O-Wisp",
         "Confuse Ray"
       ],
-      "index": 1639
+      "index": 1635
     }
   },
   "Flapple": {
@@ -13351,7 +13319,7 @@ var SETDEX_SV = {
         "Pounce",
         "Dragon Dance"
       ],
-      "index": 993
+      "index": 989
     },
     "Team Rocket Grunt Radio Tower #29": {
       "level": "81",
@@ -13367,7 +13335,7 @@ var SETDEX_SV = {
         "Grav Apple",
         "Dragon Rush"
       ],
-      "index": 1376
+      "index": 1372
     }
   },
   "Lucario": {
@@ -13433,7 +13401,7 @@ var SETDEX_SV = {
         "Arm Thrust",
         "Bullet Punch"
       ],
-      "index": 978
+      "index": 974
     },
     "Hiker Corey": {
       "level": "75",
@@ -13447,7 +13415,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Steel Beam"
       ],
-      "index": 1059
+      "index": 1055
     },
     "Cooltrainer Ed": {
       "level": "90",
@@ -13463,7 +13431,7 @@ var SETDEX_SV = {
         "Trailblaze",
         "Dark Pulse"
       ],
-      "index": 1455
+      "index": 1451
     },
     "Elite Four Jasmine Elite Four": {
       "level": null,
@@ -13479,7 +13447,7 @@ var SETDEX_SV = {
         "Crunch",
         "Trailblaze"
       ],
-      "index": 1691
+      "index": 1687
     }
   },
   "Cinderace": {
@@ -13529,7 +13497,7 @@ var SETDEX_SV = {
         "High Jump Kick",
         "Swords Dance"
       ],
-      "index": 1092
+      "index": 1088
     },
     "Fisherman Edgar & Gentleman Wilton": {
       "level": "81",
@@ -13545,7 +13513,7 @@ var SETDEX_SV = {
         "Gunk Shot",
         "Coaching"
       ],
-      "index": 1153
+      "index": 1149
     },
     "Cooltrainer Ryan": {
       "level": "80",
@@ -13561,7 +13529,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Captivate"
       ],
-      "index": 1194
+      "index": 1190
     },
     "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "85",
@@ -13577,7 +13545,7 @@ var SETDEX_SV = {
         "High Jump Kick",
         "Swords Dance"
       ],
-      "index": 1305
+      "index": 1301
     },
     "Cooltrainer Doug": {
       "level": "90",
@@ -13593,7 +13561,7 @@ var SETDEX_SV = {
         "Iron Head",
         "U-turn"
       ],
-      "index": 1450
+      "index": 1446
     }
   },
   "Raichu-Alola": {
@@ -13627,7 +13595,7 @@ var SETDEX_SV = {
         "Psychic",
         "Fake Out"
       ],
-      "index": 1112
+      "index": 1108
     },
     "Hiker Michael & Lass Doris": {
       "level": "81",
@@ -13643,7 +13611,7 @@ var SETDEX_SV = {
         "Stored Power",
         "Dazzling Gleam"
       ],
-      "index": 1167
+      "index": 1163
     }
   },
   "Overqwil": {
@@ -13706,7 +13674,7 @@ var SETDEX_SV = {
         "Pursuit",
         "Explosion"
       ],
-      "index": 1212
+      "index": 1208
     }
   },
   "Electrode-Hisui": {
@@ -13747,7 +13715,7 @@ var SETDEX_SV = {
         "Chloroblast",
         "Foul Play"
       ],
-      "index": 1277
+      "index": 1273
     },
     "Cooltrainer Wanda": {
       "level": "90",
@@ -13763,7 +13731,7 @@ var SETDEX_SV = {
         "Thunder Wave",
         "Explosion"
       ],
-      "index": 1460
+      "index": 1456
     }
   },
   "Alakazam": {
@@ -13813,7 +13781,7 @@ var SETDEX_SV = {
         "Signal Beam",
         "Dazzling Gleam"
       ],
-      "index": 1136
+      "index": 1132
     },
     "Potter Potter": {
       "level": "85",
@@ -13829,7 +13797,7 @@ var SETDEX_SV = {
         "Dark Pulse",
         "Energy Ball"
       ],
-      "index": 1200
+      "index": 1196
     },
     "Dragon Tamer Paul": {
       "level": "87",
@@ -13845,7 +13813,7 @@ var SETDEX_SV = {
         "Dazzling Gleam",
         "Focus Blast"
       ],
-      "index": 1426
+      "index": 1422
     },
     "Leader SABRINA": {
       "level": "66",
@@ -13868,7 +13836,7 @@ var SETDEX_SV = {
         "Recover",
         "Thunder Punch"
       ],
-      "index": 1973
+      "index": 1969
     },
     "Leader BLUE": {
       "level": "68",
@@ -13891,7 +13859,7 @@ var SETDEX_SV = {
         "Psychic",
         "Shadow Ball"
       ],
-      "index": 1981
+      "index": 1977
     }
   },
   "Mimikyu": {
@@ -13932,7 +13900,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Drain Punch"
       ],
-      "index": 1346
+      "index": 1342
     },
     "Psychic M Gilbert": {
       "level": "93",
@@ -13948,7 +13916,7 @@ var SETDEX_SV = {
         "Shadow Sneak",
         "Drain Punch"
       ],
-      "index": 1558
+      "index": 1554
     }
   },
   "Crawdaunt": {
@@ -13982,7 +13950,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Dragon Dance"
       ],
-      "index": 1040
+      "index": 1036
     }
   },
   "Gengar": {
@@ -14071,7 +14039,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Dazzling Gleam"
       ],
-      "index": 1049
+      "index": 1045
     },
     "Cooltrainer Kelly": {
       "level": "80",
@@ -14087,7 +14055,7 @@ var SETDEX_SV = {
         "Thunder",
         "Sludge Bomb"
       ],
-      "index": 1175
+      "index": 1171
     },
     "Team Rocket Grunt Radio Tower #2": {
       "level": "81",
@@ -14103,7 +14071,7 @@ var SETDEX_SV = {
         "Venoshock",
         "Hex"
       ],
-      "index": 1211
+      "index": 1207
     },
     "Rocket Admin Petrel 2 Radio Tower": {
       "level": "85",
@@ -14119,7 +14087,7 @@ var SETDEX_SV = {
         "Hex",
         "Sludge Bomb"
       ],
-      "index": 1280
+      "index": 1276
     }
   },
   "Rillaboom": {
@@ -14169,7 +14137,7 @@ var SETDEX_SV = {
         "Knock Off",
         "U-turn"
       ],
-      "index": 951
+      "index": 947
     },
     "Team Rocket Grunt Radio Tower #28": {
       "level": "80",
@@ -14185,7 +14153,7 @@ var SETDEX_SV = {
         "Drain Punch",
         "Counter"
       ],
-      "index": 1374
+      "index": 1370
     }
   },
   "Florges": {
@@ -14219,7 +14187,7 @@ var SETDEX_SV = {
         "Psychic Noise",
         "Floral Healing"
       ],
-      "index": 1097
+      "index": 1093
     },
     "Team Rocket Grunt Radio Tower #17": {
       "level": "82",
@@ -14233,7 +14201,7 @@ var SETDEX_SV = {
         "Fleur Cannon",
         "Misty Explosion"
       ],
-      "index": 1314
+      "index": 1310
     }
   },
   "Gogoat": {
@@ -14301,7 +14269,7 @@ var SETDEX_SV = {
         "High Horsepower",
         "Rock Slide"
       ],
-      "index": 912
+      "index": 908
     }
   },
   "Typhlosion": {
@@ -14351,7 +14319,7 @@ var SETDEX_SV = {
         "Extrasensory",
         "Wild Charge"
       ],
-      "index": 913
+      "index": 909
     },
     "Super Nerd Pat & Cooltrainer Kevin": {
       "level": "77",
@@ -14367,7 +14335,7 @@ var SETDEX_SV = {
         "Solar Beam",
         "Focus Blast"
       ],
-      "index": 1085
+      "index": 1081
     },
     "Cooltrainer Kim P": {
       "level": "90",
@@ -14383,7 +14351,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Earthquake"
       ],
-      "index": 1503
+      "index": 1499
     },
     "Rival Silver": {
       "level": "68",
@@ -14406,7 +14374,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Thunder Punch"
       ],
-      "index": 2040
+      "index": 2036
     }
   },
   "Zebstrika": {
@@ -14458,7 +14426,7 @@ var SETDEX_SV = {
         "Bulldoze",
         "Thunder Wave"
       ],
-      "index": 1130
+      "index": 1126
     },
     "Cooltrainer Cybil": {
       "level": "90",
@@ -14474,7 +14442,7 @@ var SETDEX_SV = {
         "Bulldoze",
         "Thief"
       ],
-      "index": 1493
+      "index": 1489
     }
   },
   "Whiscash": {
@@ -14524,7 +14492,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Future Sight"
       ],
-      "index": 886
+      "index": 882
     },
     "Bug Catcher Bill": {
       "level": "78",
@@ -14540,7 +14508,7 @@ var SETDEX_SV = {
         "Stealth Rock",
         "Flip Turn"
       ],
-      "index": 1063
+      "index": 1059
     }
   },
   "Lilligant-Hisui": {
@@ -14603,7 +14571,7 @@ var SETDEX_SV = {
         "Solar Blade",
         "Swords Dance"
       ],
-      "index": 1624
+      "index": 1620
     }
   },
   "Darmanitan": {
@@ -14653,7 +14621,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Iron Head"
       ],
-      "index": 1030
+      "index": 1026
     },
     "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
@@ -14669,7 +14637,7 @@ var SETDEX_SV = {
         "Earthquake",
         "U-turn"
       ],
-      "index": 1652
+      "index": 1648
     }
   },
   "Sudowoodo": {
@@ -14703,7 +14671,7 @@ var SETDEX_SV = {
         "Double-Edge",
         "Sucker Punch"
       ],
-      "index": 1330
+      "index": 1326
     }
   },
   "Roserade": {
@@ -14767,7 +14735,7 @@ var SETDEX_SV = {
         "Draining Kiss",
         "Hidden Power Rock"
       ],
-      "index": 1066
+      "index": 1062
     },
     "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
@@ -14783,7 +14751,7 @@ var SETDEX_SV = {
         "Extrasensory",
         "Grass Whistle"
       ],
-      "index": 1646
+      "index": 1642
     }
   },
   "Serperior": {
@@ -14860,7 +14828,7 @@ var SETDEX_SV = {
         "Giga Drain",
         "Sleep Powder"
       ],
-      "index": 873
+      "index": 869
     },
     "Bug Catcher ROB": {
       "level": "62",
@@ -14878,7 +14846,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1788
+      "index": 1784
     }
   },
   "Brambleghast": {
@@ -14930,7 +14898,7 @@ var SETDEX_SV = {
         "Terrain Pulse",
         "Roost"
       ],
-      "index": 957
+      "index": 953
     },
     "Team Rocket Grunt Radio Tower #17": {
       "level": "84",
@@ -14946,7 +14914,7 @@ var SETDEX_SV = {
         "Body Slam",
         "Pursuit"
       ],
-      "index": 1318
+      "index": 1314
     },
     "Leader CLAIR": {
       "level": "63",
@@ -14969,7 +14937,7 @@ var SETDEX_SV = {
         "Poison Jab",
         "Skull Bash"
       ],
-      "index": 1958
+      "index": 1954
     }
   },
   "Shiftry": {
@@ -15019,7 +14987,7 @@ var SETDEX_SV = {
         "X-Scissor",
         "Knock Off"
       ],
-      "index": 876
+      "index": 872
     },
     "Super Nerd Pat & Cooltrainer Kevin": {
       "level": "77",
@@ -15035,7 +15003,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Heat Wave"
       ],
-      "index": 1086
+      "index": 1082
     },
     "Rocket Admin Petrel 2 Radio Tower": {
       "level": "85",
@@ -15051,7 +15019,7 @@ var SETDEX_SV = {
         "Pursuit",
         "Rock Tomb"
       ],
-      "index": 1281
+      "index": 1277
     }
   },
   "Rotom-Fan": {
@@ -15117,7 +15085,7 @@ var SETDEX_SV = {
         "Meteor Mash",
         "Bullet Punch"
       ],
-      "index": 962
+      "index": 958
     },
     "Lass Iris": {
       "level": "90",
@@ -15133,7 +15101,7 @@ var SETDEX_SV = {
         "Reversal",
         "Autotomize"
       ],
-      "index": 1435
+      "index": 1431
     }
   },
   "Sunflora": {
@@ -15206,7 +15174,7 @@ var SETDEX_SV = {
         "Cotton Guard",
         "Floral Healing"
       ],
-      "index": 940
+      "index": 936
     },
     "Team Rocket Grunt Radio Tower #25": {
       "level": "83",
@@ -15222,7 +15190,7 @@ var SETDEX_SV = {
         "Magma Storm",
         "Earth Power"
       ],
-      "index": 1359
+      "index": 1355
     }
   },
   "Exeggutor": {
@@ -15288,7 +15256,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Hypnosis"
       ],
-      "index": 1266
+      "index": 1262
     },
     "School Kid NATE": {
       "level": "62",
@@ -15306,7 +15274,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1716
+      "index": 1712
     },
     "Leader BLUE": {
       "level": "68",
@@ -15329,7 +15297,7 @@ var SETDEX_SV = {
         "Psychic",
         "Giga Drain"
       ],
-      "index": 1983
+      "index": 1979
     },
     "Elite Four WILL": {
       "level": "67",
@@ -15352,7 +15320,7 @@ var SETDEX_SV = {
         "Dream Eater",
         "Soft Boiled"
       ],
-      "index": 1988
+      "index": 1984
     }
   },
   "Solrock": {
@@ -15402,7 +15370,7 @@ var SETDEX_SV = {
         "Flare Blitz",
         "Explosion"
       ],
-      "index": 1148
+      "index": 1144
     }
   },
   "Bellossom": {
@@ -15488,7 +15456,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Calm Mind"
       ],
-      "index": 1449
+      "index": 1445
     },
     "Gentleman Gregory": {
       "level": "93",
@@ -15504,7 +15472,7 @@ var SETDEX_SV = {
         "Moonblast",
         "Calm Mind"
       ],
-      "index": 1623
+      "index": 1619
     }
   },
   "Tapu Bulu": {
@@ -15579,7 +15547,7 @@ var SETDEX_SV = {
         "Bug Buzz",
         "Hidden Power Fire"
       ],
-      "index": 1325
+      "index": 1321
     },
     "Team Rocket Grunt Radio Tower #30": {
       "level": "85",
@@ -15595,7 +15563,7 @@ var SETDEX_SV = {
         "Dark Pulse",
         "Nuzzle"
       ],
-      "index": 1378
+      "index": 1374
     }
   },
   "Glimmora": {
@@ -15629,7 +15597,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Earth Power"
       ],
-      "index": 1036
+      "index": 1032
     },
     "Cooltrainer Megan": {
       "level": "93",
@@ -15645,7 +15613,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Dazzling Gleam"
       ],
-      "index": 1543
+      "index": 1539
     },
     "Elite Four Koga Elite Four": {
       "level": null,
@@ -15661,7 +15629,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Dazzling Gleam"
       ],
-      "index": 1673
+      "index": 1669
     }
   },
   "Celebi": {
@@ -15729,7 +15697,7 @@ var SETDEX_SV = {
         "Terrain Pulse",
         "Shell Smash"
       ],
-      "index": 1134
+      "index": 1130
     }
   },
   "Meowscarada": {
@@ -15763,7 +15731,7 @@ var SETDEX_SV = {
         "Trop Kick",
         "Knock Off"
       ],
-      "index": 1195
+      "index": 1191
     },
     "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "85",
@@ -15779,7 +15747,7 @@ var SETDEX_SV = {
         "Triple Axel",
         "Play Rough"
       ],
-      "index": 1299
+      "index": 1295
     },
     "Team Rocket Grunt Radio Tower #22": {
       "level": "80",
@@ -15795,7 +15763,7 @@ var SETDEX_SV = {
         "Triple Axel",
         "Thunder Punch"
       ],
-      "index": 1344
+      "index": 1340
     },
     "Elite Four Karen Elite Four": {
       "level": null,
@@ -15811,7 +15779,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Triple Axel"
       ],
-      "index": 1697
+      "index": 1693
     }
   },
   "Furret": {
@@ -15861,7 +15829,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Double-Edge"
       ],
-      "index": 1358
+      "index": 1354
     },
     "Beauty BRENDA": {
       "level": "16",
@@ -15879,7 +15847,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1753
+      "index": 1749
     },
     "Sailor JEFF": {
       "level": "58",
@@ -15897,7 +15865,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1842
+      "index": 1838
     },
     "Twins ANN&ANNE": {
       "level": "18",
@@ -15915,7 +15883,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1941
+      "index": 1937
     }
   },
   "Cramorant": {
@@ -15967,7 +15935,7 @@ var SETDEX_SV = {
         "Hydro Pump",
         "Dragon Pulse"
       ],
-      "index": 1421
+      "index": 1417
     },
     "Palace Maven Spenser 6": {
       "level": "87",
@@ -15983,7 +15951,7 @@ var SETDEX_SV = {
         "Roost",
         "Tailwind"
       ],
-      "index": 1528
+      "index": 1524
     },
     "Cooltrainer Jacobi": {
       "level": "94",
@@ -15999,7 +15967,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Earthquake"
       ],
-      "index": 1618
+      "index": 1614
     },
     "Champion LANCE": {
       "level": "69",
@@ -16022,7 +15990,7 @@ var SETDEX_SV = {
         "Double Edge",
         "Thunderbolt"
       ],
-      "index": 2010
+      "index": 2006
     },
     "Palace Maven Spenser 1": {
       "level": "87",
@@ -16038,7 +16006,7 @@ var SETDEX_SV = {
         "Roost",
         "Tailwind"
       ],
-      "index": 2066
+      "index": 2062
     },
     "Palace Maven Spenser 2": {
       "level": "87",
@@ -16054,7 +16022,7 @@ var SETDEX_SV = {
         "Roost",
         "Tailwind"
       ],
-      "index": 2072
+      "index": 2068
     },
     "Palace Maven Spenser 3": {
       "level": "87",
@@ -16070,7 +16038,7 @@ var SETDEX_SV = {
         "Roost",
         "Tailwind"
       ],
-      "index": 2078
+      "index": 2074
     },
     "Palace Maven Spenser 4": {
       "level": "87",
@@ -16086,7 +16054,7 @@ var SETDEX_SV = {
         "Roost",
         "Tailwind"
       ],
-      "index": 2084
+      "index": 2080
     },
     "Palace Maven Spenser 5": {
       "level": "87",
@@ -16102,7 +16070,7 @@ var SETDEX_SV = {
         "Roost",
         "Tailwind"
       ],
-      "index": 2090
+      "index": 2086
     }
   },
   "Corviknight": {
@@ -16152,7 +16120,7 @@ var SETDEX_SV = {
         "Brave Bird",
         "Iron Head"
       ],
-      "index": 1578
+      "index": 1574
     }
   },
   "Milotic": {
@@ -16247,7 +16215,7 @@ var SETDEX_SV = {
       "moves": [
         "U-turn"
       ],
-      "index": 1044
+      "index": 1040
     }
   },
   "Aurorus": {
@@ -16281,7 +16249,7 @@ var SETDEX_SV = {
         "Thunder",
         "Thunder Wave"
       ],
-      "index": 1414
+      "index": 1410
     },
     "Cooltrainer Blake": {
       "level": "94",
@@ -16297,7 +16265,7 @@ var SETDEX_SV = {
         "Hyper Voice",
         "Earth Power"
       ],
-      "index": 1567
+      "index": 1563
     }
   },
   "Misdreavus": {
@@ -16331,7 +16299,7 @@ var SETDEX_SV = {
         "Thunder Wave",
         "Destiny Bond"
       ],
-      "index": 1394
+      "index": 1390
     }
   },
   "Lokix": {
@@ -16364,7 +16332,7 @@ var SETDEX_SV = {
         "Axe Kick",
         "U-turn"
       ],
-      "index": 1158
+      "index": 1154
     },
     "Cooltrainer Beth": {
       "level": "94",
@@ -16380,7 +16348,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Knock Off"
       ],
-      "index": 1598
+      "index": 1594
     }
   },
   "Carbink": {
@@ -16411,7 +16379,7 @@ var SETDEX_SV = {
       "moves": [
         "Rollout"
       ],
-      "index": 862
+      "index": 858
     }
   },
   "Beedrill": {
@@ -16445,7 +16413,7 @@ var SETDEX_SV = {
         "Poison Jab",
         "U-turn"
       ],
-      "index": 1208
+      "index": 1204
     },
     "Bug Catcher ROB": {
       "level": "62",
@@ -16463,7 +16431,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1787
+      "index": 1783
     }
   },
   "Clamperl": {
@@ -16515,7 +16483,7 @@ var SETDEX_SV = {
         "Expanding Force",
         "Dazzling Gleam"
       ],
-      "index": 867
+      "index": 863
     },
     "Cooltrainer Dubu": {
       "level": "90",
@@ -16531,7 +16499,7 @@ var SETDEX_SV = {
         "Reflect",
         "Light Screen"
       ],
-      "index": 1519
+      "index": 1515
     }
   },
   "Amoonguss": {
@@ -16572,7 +16540,7 @@ var SETDEX_SV = {
         "Sappy Seed",
         "Sludge Bomb"
       ],
-      "index": 1352
+      "index": 1348
     }
   },
   "Togedemaru": {
@@ -16622,7 +16590,7 @@ var SETDEX_SV = {
         "U-turn",
         "Reversal"
       ],
-      "index": 1107
+      "index": 1103
     }
   },
   "Gigalith": {
@@ -16656,7 +16624,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Stomping Tantrum"
       ],
-      "index": 942
+      "index": 938
     },
     "Dragon Tamer Paul": {
       "level": "87",
@@ -16672,7 +16640,7 @@ var SETDEX_SV = {
         "Superpower",
         "Heavy Slam"
       ],
-      "index": 1430
+      "index": 1426
     }
   },
   "Girafarig": {
@@ -16706,7 +16674,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Thunderbolt"
       ],
-      "index": 1391
+      "index": 1387
     },
     "Psychic M NATHAN": {
       "level": "26",
@@ -16724,7 +16692,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1886
+      "index": 1882
     }
   },
   "Mudsdale": {
@@ -16792,7 +16760,7 @@ var SETDEX_SV = {
         "Belch",
         "Tailwind"
       ],
-      "index": 1436
+      "index": 1432
     },
     "Dragon Tamer Darin & Cooltrainer Cara": {
       "level": "90",
@@ -16808,7 +16776,7 @@ var SETDEX_SV = {
         "Burn Up",
         "Tailwind"
       ],
-      "index": 1491
+      "index": 1487
     }
   },
   "Mienshao": {
@@ -16860,7 +16828,7 @@ var SETDEX_SV = {
         "Mud-Slap",
         "Shadow Ball"
       ],
-      "index": 1472
+      "index": 1468
     }
   },
   "Omastar": {
@@ -16910,7 +16878,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Ice Beam"
       ],
-      "index": 1017
+      "index": 1013
     },
     "Team Rocket Grunt Radio Tower #2": {
       "level": "83",
@@ -16926,7 +16894,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Hydro Pump"
       ],
-      "index": 1210
+      "index": 1206
     },
     "Leader BROCK": {
       "level": "66",
@@ -16949,7 +16917,7 @@ var SETDEX_SV = {
         "Surf",
         "Toxic"
       ],
-      "index": 1965
+      "index": 1961
     }
   },
   "Pangoro": {
@@ -16997,7 +16965,7 @@ var SETDEX_SV = {
         "Bulk Up",
         "Double Team"
       ],
-      "index": 1383
+      "index": 1379
     }
   },
   "Mr. Mime-Galar": {
@@ -17047,7 +17015,7 @@ var SETDEX_SV = {
         "Psychic",
         "Foul Play"
       ],
-      "index": 976
+      "index": 972
     }
   },
   "Frosmoth": {
@@ -17097,7 +17065,7 @@ var SETDEX_SV = {
         "Signal Beam",
         "Hurricane"
       ],
-      "index": 1540
+      "index": 1536
     }
   },
   "Staraptor": {
@@ -17131,7 +17099,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Final Gambit"
       ],
-      "index": 1235
+      "index": 1231
     },
     "Cooltrainer Jared": {
       "level": "94",
@@ -17147,7 +17115,7 @@ var SETDEX_SV = {
         "U-turn",
         "Final Gambit"
       ],
-      "index": 1636
+      "index": 1632
     }
   },
   "Pupitar": {
@@ -17199,7 +17167,7 @@ var SETDEX_SV = {
         "Trailblaze",
         "Rock Slide"
       ],
-      "index": 1327
+      "index": 1323
     }
   },
   "Hatterene": {
@@ -17240,7 +17208,7 @@ var SETDEX_SV = {
         "Moonblast",
         "Mystical Fire"
       ],
-      "index": 970
+      "index": 966
     },
     "Psychic M Zach": {
       "level": "82",
@@ -17256,7 +17224,7 @@ var SETDEX_SV = {
         "Moonblast",
         "Nuzzle"
       ],
-      "index": 1138
+      "index": 1134
     },
     "Team Rocket Grunt Radio Tower #12": {
       "level": "80",
@@ -17272,7 +17240,7 @@ var SETDEX_SV = {
         "Giga Drain",
         "Mystical Fire"
       ],
-      "index": 1256
+      "index": 1252
     }
   },
   "Espathra": {
@@ -17340,7 +17308,7 @@ var SETDEX_SV = {
         "Flamethrower",
         "U-turn"
       ],
-      "index": 1249
+      "index": 1245
     },
     "Cooltrainer Wanda": {
       "level": "90",
@@ -17356,7 +17324,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "U-turn"
       ],
-      "index": 1462
+      "index": 1458
     },
     "Elite Four Morty 2 Elite Four": {
       "level": null,
@@ -17372,7 +17340,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Sludge Bomb"
       ],
-      "index": 1705
+      "index": 1701
     }
   },
   "Ferrothorn": {
@@ -17406,7 +17374,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Iron Head"
       ],
-      "index": 1062
+      "index": 1058
     },
     "Team Rocket Grunt Radio Tower #2": {
       "level": "82",
@@ -17422,7 +17390,7 @@ var SETDEX_SV = {
         "Power Whip",
         "Iron Head"
       ],
-      "index": 1209
+      "index": 1205
     },
     "Team Rocket Grunt Radio Tower #14": {
       "level": "83",
@@ -17438,7 +17406,7 @@ var SETDEX_SV = {
         "Pin Missile",
         "Curse"
       ],
-      "index": 1268
+      "index": 1264
     }
   },
   "Rampardos": {
@@ -17488,7 +17456,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Rock Polish"
       ],
-      "index": 1355
+      "index": 1351
     }
   },
   "Dragonite": {
@@ -17522,7 +17490,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Roost"
       ],
-      "index": 893
+      "index": 889
     },
     "Cooltrainer Ed": {
       "level": "90",
@@ -17538,7 +17506,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Supersonic"
       ],
-      "index": 1459
+      "index": 1455
     },
     "Champion Lance Champion": {
       "level": null,
@@ -17554,7 +17522,7 @@ var SETDEX_SV = {
         "Extreme Speed",
         "Fire Lash"
       ],
-      "index": 1714
+      "index": 1710
     },
     "Leader CLAIR": {
       "level": "65",
@@ -17577,7 +17545,7 @@ var SETDEX_SV = {
         "Dragon Pulse",
         "Hyper Beam"
       ],
-      "index": 1960
+      "index": 1956
     },
     "Champion LANCE": {
       "level": "68",
@@ -17600,7 +17568,7 @@ var SETDEX_SV = {
         "Thunder",
         "Hyper Beam"
       ],
-      "index": 2011
+      "index": 2007
     }
   },
   "Salazzle": {
@@ -17657,7 +17625,7 @@ var SETDEX_SV = {
         "Sludge Wave",
         "Shed Tail"
       ],
-      "index": 973
+      "index": 969
     },
     "Team Rocket Grunt Radio Tower #27": {
       "level": "84",
@@ -17673,7 +17641,7 @@ var SETDEX_SV = {
         "Magma Storm",
         "U-turn"
       ],
-      "index": 1364
+      "index": 1360
     },
     "Cooltrainer Jake": {
       "level": "93",
@@ -17696,7 +17664,7 @@ var SETDEX_SV = {
         "Hidden Power Ground",
         "Endeavor"
       ],
-      "index": 1601
+      "index": 1597
     }
   },
   "Orthworm": {
@@ -17753,7 +17721,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Body Press"
       ],
-      "index": 1018
+      "index": 1014
     }
   },
   "Eelektross": {
@@ -17803,7 +17771,7 @@ var SETDEX_SV = {
         "Giga Drain",
         "Super Fang"
       ],
-      "index": 1104
+      "index": 1100
     },
     "Fisherman Edgar & Gentleman Wilton": {
       "level": "83",
@@ -17819,7 +17787,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Substitute"
       ],
-      "index": 1150
+      "index": 1146
     },
     "Elite Four Bugsy Elite Four": {
       "level": null,
@@ -17835,7 +17803,7 @@ var SETDEX_SV = {
         "Giga Drain",
         "Ice Beam"
       ],
-      "index": 1670
+      "index": 1666
     }
   },
   "Electrode": {
@@ -17886,7 +17854,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1747
+      "index": 1743
     }
   },
   "Scrafty": {
@@ -17936,7 +17904,7 @@ var SETDEX_SV = {
         "Triple Axel",
         "Iron Head"
       ],
-      "index": 966
+      "index": 962
     },
     "Hiker Parry": {
       "level": "80",
@@ -17952,7 +17920,7 @@ var SETDEX_SV = {
         "Head Smash",
         "Poison Jab"
       ],
-      "index": 1187
+      "index": 1183
     }
   },
   "Revavroom": {
@@ -18018,7 +17986,7 @@ var SETDEX_SV = {
         "Stomping Tantrum",
         "Shift Gear"
       ],
-      "index": 954
+      "index": 950
     },
     "Cooltrainer Allen": {
       "level": "80",
@@ -18034,7 +18002,7 @@ var SETDEX_SV = {
         "High Horsepower",
         "Zen Headbutt"
       ],
-      "index": 1159
+      "index": 1155
     }
   },
   "Oricorio": {
@@ -18115,7 +18083,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Hydro Pump"
       ],
-      "index": 1336
+      "index": 1332
     },
     "Dragon Tamer Darin & Cooltrainer Cara": {
       "level": "90",
@@ -18131,7 +18099,7 @@ var SETDEX_SV = {
         "Sludge Wave",
         "Protect"
       ],
-      "index": 1490
+      "index": 1486
     }
   },
   "Ampharos": {
@@ -18172,7 +18140,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Confuse Ray"
       ],
-      "index": 1604
+      "index": 1600
     }
   },
   "Spinda": {
@@ -18212,7 +18180,7 @@ var SETDEX_SV = {
         "Revelation Dance",
         "Rock Climb"
       ],
-      "index": 1276
+      "index": 1272
     }
   },
   "Graveler-Alola": {
@@ -18382,7 +18350,7 @@ var SETDEX_SV = {
         "Rock Tomb",
         "Bullet Punch"
       ],
-      "index": 1289
+      "index": 1285
     },
     "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "85",
@@ -18398,7 +18366,7 @@ var SETDEX_SV = {
         "Rock Tomb",
         "Bullet Punch"
       ],
-      "index": 1295
+      "index": 1291
     },
     "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "85",
@@ -18414,7 +18382,7 @@ var SETDEX_SV = {
         "Rock Tomb",
         "Bullet Punch"
       ],
-      "index": 1301
+      "index": 1297
     }
   },
   "Luvdisc": {
@@ -18482,7 +18450,7 @@ var SETDEX_SV = {
         "Iron Head",
         "Metal Burst"
       ],
-      "index": 1218
+      "index": 1214
     },
     "Elite Four Karen Elite Four": {
       "level": null,
@@ -18498,7 +18466,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Iron Head"
       ],
-      "index": 1702
+      "index": 1698
     }
   },
   "Ribombee": {
@@ -18532,7 +18500,7 @@ var SETDEX_SV = {
         "Bug Buzz",
         "Moonblast"
       ],
-      "index": 900
+      "index": 896
     },
     "Twins Amy&May": {
       "level": "78",
@@ -18548,7 +18516,7 @@ var SETDEX_SV = {
         "Tailwind",
         "Telekinesis"
       ],
-      "index": 1114
+      "index": 1110
     },
     "Cooltrainer Aimi": {
       "level": "90",
@@ -18564,7 +18532,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Tera Blast"
       ],
-      "index": 1514
+      "index": 1510
     },
     "Elite Four Bugsy Elite Four": {
       "level": null,
@@ -18580,7 +18548,7 @@ var SETDEX_SV = {
         "Bug Buzz",
         "U-turn"
       ],
-      "index": 1667
+      "index": 1663
     }
   },
   "Shiinotic": {
@@ -18614,7 +18582,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Leech Seed"
       ],
-      "index": 1021
+      "index": 1017
     }
   },
   "Arcanine-Hisui": {
@@ -18664,7 +18632,7 @@ var SETDEX_SV = {
         "Crunch",
         "Wild Charge"
       ],
-      "index": 1116
+      "index": 1112
     },
     "Elite Four Jasmine Elite Four": {
       "level": null,
@@ -18680,7 +18648,7 @@ var SETDEX_SV = {
         "Wild Charge",
         "Extreme Speed"
       ],
-      "index": 1693
+      "index": 1689
     }
   },
   "Metagross": {
@@ -18730,7 +18698,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Bullet Punch"
       ],
-      "index": 1080
+      "index": 1076
     },
     "Psychic M Phil": {
       "level": "81",
@@ -18746,7 +18714,7 @@ var SETDEX_SV = {
         "Body Press",
         "Knock Off"
       ],
-      "index": 1135
+      "index": 1131
     }
   },
   "Luxray": {
@@ -18780,7 +18748,7 @@ var SETDEX_SV = {
         "Crunch",
         "Ice Fang"
       ],
-      "index": 881
+      "index": 877
     },
     "Hiker Noland": {
       "level": "75",
@@ -18796,7 +18764,7 @@ var SETDEX_SV = {
         "Trailblaze",
         "Play Rough"
       ],
-      "index": 1019
+      "index": 1015
     }
   },
   "Decidueye": {
@@ -18848,7 +18816,7 @@ var SETDEX_SV = {
         "Quiver Dance",
         "Conversion 2"
       ],
-      "index": 1264
+      "index": 1260
     },
     "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
@@ -18864,7 +18832,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Nasty Plot"
       ],
-      "index": 1643
+      "index": 1639
     },
     "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
@@ -18880,7 +18848,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Nasty Plot"
       ],
-      "index": 1649
+      "index": 1645
     },
     "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
@@ -18896,7 +18864,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Nasty Plot"
       ],
-      "index": 1655
+      "index": 1651
     }
   },
   "Veluza": {
@@ -18930,7 +18898,7 @@ var SETDEX_SV = {
         "Psycho Cut",
         "Night Slash"
       ],
-      "index": 1026
+      "index": 1022
     }
   },
   "Pyukumuku": {
@@ -18978,7 +18946,7 @@ var SETDEX_SV = {
         "Reflect",
         "Light Screen"
       ],
-      "index": 1202
+      "index": 1198
     }
   },
   "Blaziken": {
@@ -19028,7 +18996,7 @@ var SETDEX_SV = {
         "Overheat",
         "Thunder Punch"
       ],
-      "index": 1039
+      "index": 1035
     },
     "Team Rocket Grunt Radio Tower #9": {
       "level": "81",
@@ -19044,7 +19012,7 @@ var SETDEX_SV = {
         "Rolling Kick",
         "Fling"
       ],
-      "index": 1242
+      "index": 1238
     },
     "Cooltrainer Jose": {
       "level": "91",
@@ -19060,7 +19028,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Stone Edge"
       ],
-      "index": 1552
+      "index": 1548
     }
   },
   "Empoleon": {
@@ -19110,7 +19078,7 @@ var SETDEX_SV = {
         "Waterfall",
         "Stealth Rock"
       ],
-      "index": 991
+      "index": 987
     },
     "Bird Keeper Vance": {
       "level": "82",
@@ -19126,7 +19094,7 @@ var SETDEX_SV = {
         "Power Trip",
         "Scald"
       ],
-      "index": 1147
+      "index": 1143
     }
   },
   "Diggersby": {
@@ -19176,7 +19144,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "U-turn"
       ],
-      "index": 1513
+      "index": 1509
     }
   },
   "Floette-Eternal": {
@@ -19210,7 +19178,7 @@ var SETDEX_SV = {
         "Light Screen",
         "Reflect"
       ],
-      "index": 1456
+      "index": 1452
     }
   },
   "Rhydon": {
@@ -19260,7 +19228,7 @@ var SETDEX_SV = {
         "Submission",
         "Roar"
       ],
-      "index": 1384
+      "index": 1380
     },
     "Pokemaniac ETHAN": {
       "level": "61",
@@ -19278,7 +19246,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1768
+      "index": 1764
     },
     "Leader BLUE": {
       "level": "67",
@@ -19301,7 +19269,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Crunch"
       ],
-      "index": 1982
+      "index": 1978
     }
   },
   "Raichu": {
@@ -19337,7 +19305,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1891
+      "index": 1887
     }
   },
   "Perrserker": {
@@ -19371,7 +19339,7 @@ var SETDEX_SV = {
         "Protect",
         "Fake Out"
       ],
-      "index": 1509
+      "index": 1505
     }
   },
   "Zangoose": {
@@ -19405,7 +19373,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Double-Edge"
       ],
-      "index": 972
+      "index": 968
     }
   },
   "Seviper": {
@@ -19439,7 +19407,7 @@ var SETDEX_SV = {
         "Psychic Fangs",
         "Iron Tail"
       ],
-      "index": 1020
+      "index": 1016
     },
     "Pike Queen Lucy": {
       "level": "85",
@@ -19455,7 +19423,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Tera Blast"
       ],
-      "index": 1288
+      "index": 1284
     }
   },
   "Noivern": {
@@ -19505,7 +19473,7 @@ var SETDEX_SV = {
         "Dark Pulse",
         "Protect"
       ],
-      "index": 864
+      "index": 860
     },
     "Hiker Fidel & Psychic Seth": {
       "level": "74",
@@ -19521,7 +19489,7 @@ var SETDEX_SV = {
         "Charge Beam",
         "Nasty Plot"
       ],
-      "index": 910
+      "index": 906
     },
     "Rival Silver Rival Goldenrod Underground Totodile": {
       "level": "82",
@@ -19537,7 +19505,7 @@ var SETDEX_SV = {
         "Flatter",
         "Double Team"
       ],
-      "index": 1292
+      "index": 1288
     },
     "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "82",
@@ -19553,7 +19521,7 @@ var SETDEX_SV = {
         "Flatter",
         "Double Team"
       ],
-      "index": 1298
+      "index": 1294
     },
     "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "82",
@@ -19569,7 +19537,7 @@ var SETDEX_SV = {
         "Flatter",
         "Double Team"
       ],
-      "index": 1304
+      "index": 1300
     }
   },
   "Heracross": {
@@ -19619,7 +19587,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Knock Off"
       ],
-      "index": 1566
+      "index": 1562
     },
     "Elite Four BRUNO": {
       "level": "67",
@@ -19642,7 +19610,7 @@ var SETDEX_SV = {
         "Reversal",
         "Earthquake"
       ],
-      "index": 1994
+      "index": 1990
     }
   },
   "Rapidash": {
@@ -19708,7 +19676,7 @@ var SETDEX_SV = {
         "High Horsepower",
         "High Jump Kick"
       ],
-      "index": 1009
+      "index": 1005
     },
     "Picnicker ERIN": {
       "level": "40",
@@ -19726,7 +19694,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1892
+      "index": 1888
     }
   },
   "Dugtrio-Alola": {
@@ -19794,7 +19762,7 @@ var SETDEX_SV = {
         "Calm Mind",
         "Rest"
       ],
-      "index": 875
+      "index": 871
     },
     "Team Rocket Grunt Radio Tower #16": {
       "level": "81",
@@ -19810,7 +19778,7 @@ var SETDEX_SV = {
         "Scald",
         "Blizzard"
       ],
-      "index": 1311
+      "index": 1307
     },
     "Cooltrainer GWEN": {
       "level": "24",
@@ -19828,7 +19796,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1741
+      "index": 1737
     },
     "Hex Maniac KOJI": {
       "level": "40",
@@ -19846,7 +19814,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1931
+      "index": 1927
     }
   },
   "Jolteon": {
@@ -19903,7 +19871,7 @@ var SETDEX_SV = {
         "Signal Beam",
         "Baton Pass"
       ],
-      "index": 1088
+      "index": 1084
     },
     "Gentleman Gregory": {
       "level": "93",
@@ -19919,7 +19887,7 @@ var SETDEX_SV = {
         "Alluring Voice",
         "Thunder Wave"
       ],
-      "index": 1625
+      "index": 1621
     },
     "Cooltrainer GWEN": {
       "level": "25",
@@ -19937,7 +19905,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1742
+      "index": 1738
     },
     "Sage MASA": {
       "level": "40",
@@ -19955,7 +19923,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1928
+      "index": 1924
     }
   },
   "Beartic": {
@@ -20005,7 +19973,7 @@ var SETDEX_SV = {
         "Headlong Rush",
         "Bulk Up"
       ],
-      "index": 950
+      "index": 946
     }
   },
   "Sandslash": {
@@ -20039,7 +20007,7 @@ var SETDEX_SV = {
         "Accelerock",
         "Swagger"
       ],
-      "index": 1069
+      "index": 1065
     },
     "Team Rocket Grunt Radio Tower #18": {
       "level": "80",
@@ -20055,7 +20023,7 @@ var SETDEX_SV = {
         "Super Fang",
         "Swords Dance"
       ],
-      "index": 1322
+      "index": 1318
     },
     "Camper JERRY": {
       "level": "58",
@@ -20073,7 +20041,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1917
+      "index": 1913
     }
   },
   "Comfey": {
@@ -20107,7 +20075,7 @@ var SETDEX_SV = {
         "Cotton Guard",
         "Calm Mind"
       ],
-      "index": 1244
+      "index": 1240
     }
   },
   "Pikachu": {
@@ -20141,7 +20109,7 @@ var SETDEX_SV = {
         "Grass Knot",
         "Alluring Voice"
       ],
-      "index": 1121
+      "index": 1117
     },
     "Cooltrainer Aimi": {
       "level": "90",
@@ -20157,7 +20125,7 @@ var SETDEX_SV = {
         "Grass Knot",
         "Extreme Speed"
       ],
-      "index": 1512
+      "index": 1508
     },
     "Pkmn Trainer 1 RED": {
       "level": "93",
@@ -20180,7 +20148,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Double Team"
       ],
-      "index": 2055
+      "index": 2051
     }
   },
   "Dewgong": {
@@ -20232,7 +20200,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1806
+      "index": 1802
     },
     "Swimmer F JILL": {
       "level": "28",
@@ -20250,7 +20218,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1832
+      "index": 1828
     },
     "Swimmer F KATIE": {
       "level": "33",
@@ -20268,7 +20236,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1833
+      "index": 1829
     }
   },
   "Gastrodon": {
@@ -20302,7 +20270,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Weather Ball"
       ],
-      "index": 1163
+      "index": 1159
     }
   },
   "Talonflame": {
@@ -20336,7 +20304,7 @@ var SETDEX_SV = {
         "Overheat",
         "U-turn"
       ],
-      "index": 1171
+      "index": 1167
     },
     "Cooltrainer Blake": {
       "level": "93",
@@ -20352,7 +20320,7 @@ var SETDEX_SV = {
         "Fire Spin",
         "Reversal"
       ],
-      "index": 1569
+      "index": 1565
     },
     "Juggler Horton": {
       "level": "94",
@@ -20368,7 +20336,7 @@ var SETDEX_SV = {
         "Steel Wing",
         "Swords Dance"
       ],
-      "index": 1633
+      "index": 1629
     }
   },
   "Bastiodon": {
@@ -20402,7 +20370,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Roar"
       ],
-      "index": 1142
+      "index": 1138
     },
     "Team Rocket Grunt Radio Tower #8": {
       "level": "85",
@@ -20418,7 +20386,7 @@ var SETDEX_SV = {
         "Roar",
         "Body Press"
       ],
-      "index": 1234
+      "index": 1230
     }
   },
   "Drampa": {
@@ -20491,7 +20459,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Thunder"
       ],
-      "index": 1257
+      "index": 1253
     },
     "Cooltrainer Kim P": {
       "level": "90",
@@ -20507,7 +20475,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Calm Mind"
       ],
-      "index": 1504
+      "index": 1500
     }
   },
   "Swoobat": {
@@ -20557,7 +20525,7 @@ var SETDEX_SV = {
         "Psychic Fangs",
         "Heat Wave"
       ],
-      "index": 1131
+      "index": 1127
     }
   },
   "Muk-Alola": {
@@ -20607,7 +20575,7 @@ var SETDEX_SV = {
         "Pursuit",
         "Thunder Punch"
       ],
-      "index": 1113
+      "index": 1109
     }
   },
   "Electabuzz": {
@@ -20648,7 +20616,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Hidden Power Ground"
       ],
-      "index": 1248
+      "index": 1244
     },
     "Guitarist CLYDE": {
       "level": "61",
@@ -20666,7 +20634,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1868
+      "index": 1864
     }
   },
   "Toxicroak": {
@@ -20700,7 +20668,7 @@ var SETDEX_SV = {
         "Cross Chop",
         "Sucker Punch"
       ],
-      "index": 1178
+      "index": 1174
     }
   },
   "Steelix": {
@@ -20741,7 +20709,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Iron Tail"
       ],
-      "index": 1955
+      "index": 1951
     },
     "Elite Four BRUNO": {
       "level": "67",
@@ -20764,7 +20732,7 @@ var SETDEX_SV = {
         "Explosion",
         "Iron Tail"
       ],
-      "index": 1992
+      "index": 1988
     }
   },
   "Meganium": {
@@ -20814,7 +20782,7 @@ var SETDEX_SV = {
         "Terrain Pulse",
         "Bulldoze"
       ],
-      "index": 1140
+      "index": 1136
     },
     "Rival Silver": {
       "level": "68",
@@ -20837,7 +20805,7 @@ var SETDEX_SV = {
         "Solar Beam",
         "Body Slam"
       ],
-      "index": 2027
+      "index": 2023
     }
   },
   "Mismagius": {
@@ -20871,7 +20839,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Will-O-Wisp"
       ],
-      "index": 1016
+      "index": 1012
     },
     "Potter Potter": {
       "level": "85",
@@ -20887,7 +20855,7 @@ var SETDEX_SV = {
         "Mystical Fire",
         "Destiny Bond"
       ],
-      "index": 1201
+      "index": 1197
     }
   },
   "Kricketune": {
@@ -20955,7 +20923,7 @@ var SETDEX_SV = {
         "Stomping Tantrum",
         "Swords Dance"
       ],
-      "index": 871
+      "index": 867
     }
   },
   "Blastoise": {
@@ -20989,7 +20957,7 @@ var SETDEX_SV = {
         "Weather Ball",
         "Dragon Pulse"
       ],
-      "index": 1126
+      "index": 1122
     },
     "Cooltrainer Kim P": {
       "level": "90",
@@ -21005,7 +20973,7 @@ var SETDEX_SV = {
         "Aura Sphere",
         "Shell Smash"
       ],
-      "index": 1501
+      "index": 1497
     },
     "Cooltrainer Richard": {
       "level": "92",
@@ -21021,7 +20989,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Shell Smash"
       ],
-      "index": 1592
+      "index": 1588
     },
     "Pkmn Trainer 1 RED": {
       "level": "77",
@@ -21044,7 +21012,7 @@ var SETDEX_SV = {
         "Body Slam",
         "Earthquake"
       ],
-      "index": 2059
+      "index": 2055
     }
   },
   "Grafaiai": {
@@ -21133,7 +21101,7 @@ var SETDEX_SV = {
         "Temper Flare",
         "Parting Shot"
       ],
-      "index": 1381
+      "index": 1377
     }
   },
   "Tyranitar": {
@@ -21231,7 +21199,7 @@ var SETDEX_SV = {
         "Heavy Slam",
         "Dragon Dance"
       ],
-      "index": 1081
+      "index": 1077
     },
     "Hiker Erik": {
       "level": "81",
@@ -21247,7 +21215,7 @@ var SETDEX_SV = {
         "Dragon Tail",
         "Spiky Shield"
       ],
-      "index": 1160
+      "index": 1156
     },
     "Team Rocket Grunt Radio Tower #6": {
       "level": "78",
@@ -21263,7 +21231,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Earthquake"
       ],
-      "index": 1228
+      "index": 1224
     },
     "Fisherman Scott": {
       "level": "92",
@@ -21279,7 +21247,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Dragon Dance"
       ],
-      "index": 1573
+      "index": 1569
     },
     "Leader BLUE": {
       "level": "68",
@@ -21302,7 +21270,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Hyper Beam"
       ],
-      "index": 1978
+      "index": 1974
     },
     "Rival Silver": {
       "level": "68",
@@ -21325,7 +21293,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Fire Blast"
       ],
-      "index": 2054
+      "index": 2050
     }
   },
   "Armarouge": {
@@ -21391,7 +21359,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Acid Spray"
       ],
-      "index": 1146
+      "index": 1142
     }
   },
   "Zapdos": {
@@ -21509,7 +21477,7 @@ var SETDEX_SV = {
         "Moonblast",
         "Chilling Water"
       ],
-      "index": 1367
+      "index": 1363
     }
   },
   "Slowking-Galar": {
@@ -21593,7 +21561,7 @@ var SETDEX_SV = {
         "High Horsepower",
         "Ice Beam"
       ],
-      "index": 916
+      "index": 912
     },
     "Team Rocket Grunt Radio Tower #20": {
       "level": "80",
@@ -21609,7 +21577,7 @@ var SETDEX_SV = {
         "Liquidation",
         "Earthquake"
       ],
-      "index": 1334
+      "index": 1330
     },
     "Cooltrainer Mike": {
       "level": "93",
@@ -21625,7 +21593,7 @@ var SETDEX_SV = {
         "Counter",
         "Mirror Coat"
       ],
-      "index": 1587
+      "index": 1583
     }
   },
   "Tatsugiri": {
@@ -21675,7 +21643,7 @@ var SETDEX_SV = {
         "Freeze-Dry",
         "Nasty Plot"
       ],
-      "index": 1496
+      "index": 1492
     }
   },
   "Maractus": {
@@ -21727,7 +21695,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Mirror Coat"
       ],
-      "index": 936
+      "index": 932
     },
     "Cooltrainer Gaven": {
       "level": "94",
@@ -21743,7 +21711,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Flip Turn"
       ],
-      "index": 1607
+      "index": 1603
     },
     "Camper BARRY": {
       "level": "57",
@@ -21761,7 +21729,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1893
+      "index": 1889
     },
     "Elite Four KOGA": {
       "level": "67",
@@ -21784,7 +21752,7 @@ var SETDEX_SV = {
         "Giga Drain",
         "Rest"
       ],
-      "index": 2004
+      "index": 2000
     }
   },
   "Walrein": {
@@ -21852,7 +21820,7 @@ var SETDEX_SV = {
         "Leech Seed",
         "Recover"
       ],
-      "index": 1260
+      "index": 1256
     }
   },
   "Basculegion": {
@@ -21885,7 +21853,7 @@ var SETDEX_SV = {
         "Flip Turn",
         "Liquidation"
       ],
-      "index": 1041
+      "index": 1037
     },
     "Team Rocket Grunt Radio Tower #1": {
       "level": "81",
@@ -21901,7 +21869,7 @@ var SETDEX_SV = {
         "Flip Turn",
         "Head Smash"
       ],
-      "index": 1205
+      "index": 1201
     },
     "Elite Four Morty 2 Elite Four": {
       "level": null,
@@ -21917,7 +21885,7 @@ var SETDEX_SV = {
         "Liquidation",
         "Last Respects"
       ],
-      "index": 1707
+      "index": 1703
     }
   },
   "Impidimp": {
@@ -21985,7 +21953,7 @@ var SETDEX_SV = {
         "Stomping Tantrum",
         "Stealth Rock"
       ],
-      "index": 1609
+      "index": 1605
     }
   },
   "Sharpedo": {
@@ -22019,7 +21987,7 @@ var SETDEX_SV = {
         "Poison Jab",
         "Zen Headbutt"
       ],
-      "index": 1056
+      "index": 1052
     },
     "Team Rocket Grunt Radio Tower #2": {
       "level": "80",
@@ -22035,7 +22003,7 @@ var SETDEX_SV = {
         "Crunch",
         "Pursuit"
       ],
-      "index": 1213
+      "index": 1209
     }
   },
   "Wishiwashi": {
@@ -22087,7 +22055,7 @@ var SETDEX_SV = {
         "Muddy Water",
         "Poison Jab"
       ],
-      "index": 1347
+      "index": 1343
     }
   },
   "Araquanid": {
@@ -22135,7 +22103,7 @@ var SETDEX_SV = {
         "Flip Turn",
         "Leech Life"
       ],
-      "index": 1239
+      "index": 1235
     },
     "Psychic M Gilbert": {
       "level": "94",
@@ -22151,7 +22119,7 @@ var SETDEX_SV = {
         "Skitter Smack",
         "Infestation"
       ],
-      "index": 1559
+      "index": 1555
     }
   },
   "Wugtrio": {
@@ -22185,7 +22153,7 @@ var SETDEX_SV = {
         "Stomping Tantrum",
         "Final Gambit"
       ],
-      "index": 1323
+      "index": 1319
     },
     "Elite Four Bruno Elite Four": {
       "level": null,
@@ -22201,7 +22169,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Final Gambit"
       ],
-      "index": 1685
+      "index": 1681
     }
   },
   "Clawitzer": {
@@ -22301,7 +22269,7 @@ var SETDEX_SV = {
         "Flail",
         "Endure"
       ],
-      "index": 1424
+      "index": 1420
     },
     "Leader Clair": {
       "level": "90",
@@ -22317,7 +22285,7 @@ var SETDEX_SV = {
         "Hurricane",
         "Blizzard"
       ],
-      "index": 1446
+      "index": 1442
     },
     "Cooltrainer Jared": {
       "level": "94",
@@ -22333,7 +22301,7 @@ var SETDEX_SV = {
         "Scale Shot",
         "Iron Head"
       ],
-      "index": 1637
+      "index": 1633
     },
     "Leader CLAIR": {
       "level": "65",
@@ -22356,7 +22324,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Dragon Breath"
       ],
-      "index": 1961
+      "index": 1957
     }
   },
   "Alomomola": {
@@ -22390,7 +22358,7 @@ var SETDEX_SV = {
         "Chilling Water",
         "Flip Turn"
       ],
-      "index": 1520
+      "index": 1516
     }
   },
   "Ludicolo": {
@@ -22424,7 +22392,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Nature Power"
       ],
-      "index": 1111
+      "index": 1107
     },
     "Leader Wake": {
       "level": "95",
@@ -22440,7 +22408,7 @@ var SETDEX_SV = {
         "Leech Seed",
         "Protect"
       ],
-      "index": 1539
+      "index": 1535
     },
     "Psychic M Gilbert": {
       "level": "94",
@@ -22456,7 +22424,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Focus Blast"
       ],
-      "index": 1556
+      "index": 1552
     }
   },
   "Dubwool": {
@@ -22508,7 +22476,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Crunch"
       ],
-      "index": 1263
+      "index": 1259
     },
     "Twins Lea&Pia": {
       "level": "90",
@@ -22524,7 +22492,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Baton Pass"
       ],
-      "index": 1508
+      "index": 1504
     },
     "Fisherman Scott": {
       "level": "91",
@@ -22540,7 +22508,7 @@ var SETDEX_SV = {
         "Stomping Tantrum",
         "Agility"
       ],
-      "index": 1572
+      "index": 1568
     }
   },
   "Arboliva": {
@@ -22574,7 +22542,7 @@ var SETDEX_SV = {
         "Hyper Voice",
         "Reflect"
       ],
-      "index": 952
+      "index": 948
     },
     "Firebreather Josh": {
       "level": "78",
@@ -22590,7 +22558,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Aromatherapy"
       ],
-      "index": 1094
+      "index": 1090
     }
   },
   "Inteleon": {
@@ -22640,7 +22608,7 @@ var SETDEX_SV = {
         "Shadow Ball",
         "Dark Pulse"
       ],
-      "index": 1233
+      "index": 1229
     },
     "Rival Silver Rival Goldenrod Underground Totodile": {
       "level": "85",
@@ -22656,7 +22624,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Substitute"
       ],
-      "index": 1293
+      "index": 1289
     }
   },
   "Gyarados": {
@@ -22690,7 +22658,7 @@ var SETDEX_SV = {
         "Dragon Ascent",
         "Outrage"
       ],
-      "index": 1034
+      "index": 1030
     },
     "Gentleman Drayden": {
       "level": "90",
@@ -22706,7 +22674,7 @@ var SETDEX_SV = {
         "Dragon Ascent",
         "Earthquake"
       ],
-      "index": 1440
+      "index": 1436
     },
     "Twins Lea&Pia": {
       "level": "90",
@@ -22722,7 +22690,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Thunder Wave"
       ],
-      "index": 1510
+      "index": 1506
     },
     "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
@@ -22738,7 +22706,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Dragon Dance"
       ],
-      "index": 1658
+      "index": 1654
     },
     "Elite Four Jasmine Elite Four": {
       "level": null,
@@ -22754,7 +22722,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Dragon Dance"
       ],
-      "index": 1694
+      "index": 1690
     },
     "Fisherman ANDRE": {
       "level": "27",
@@ -22772,7 +22740,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1796
+      "index": 1792
     },
     "Fisherman BARNEY": {
       "level": "58",
@@ -22790,7 +22758,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1799
+      "index": 1795
     },
     "Leader CLAIR": {
       "level": "63",
@@ -22813,7 +22781,7 @@ var SETDEX_SV = {
         "Fly",
         "Twister"
       ],
-      "index": 1957
+      "index": 1953
     },
     "Leader BLUE": {
       "level": "68",
@@ -22836,7 +22804,7 @@ var SETDEX_SV = {
         "Body Slam",
         "Reversal"
       ],
-      "index": 1984
+      "index": 1980
     },
     "Champion LANCE": {
       "level": "69",
@@ -22859,7 +22827,7 @@ var SETDEX_SV = {
         "Hydro Pump",
         "Fire Blast"
       ],
-      "index": 2012
+      "index": 2008
     }
   },
   "Seismitoad": {
@@ -22909,7 +22877,7 @@ var SETDEX_SV = {
         "Gunk Shot",
         "Ice Punch"
       ],
-      "index": 937
+      "index": 933
     },
     "Hiker Vincent": {
       "level": "93",
@@ -22925,7 +22893,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Ice Punch"
       ],
-      "index": 1628
+      "index": 1624
     }
   },
   "Vileplume": {
@@ -22959,7 +22927,7 @@ var SETDEX_SV = {
         "Sappy Seed",
         "Gunk Shot"
       ],
-      "index": 1406
+      "index": 1402
     },
     "Beauty CASSIE": {
       "level": "60",
@@ -22977,7 +22945,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1754
+      "index": 1750
     }
   },
   "Huntail": {
@@ -23084,7 +23052,7 @@ var SETDEX_SV = {
         "Thunder Cage",
         "Explosion"
       ],
-      "index": 905
+      "index": 901
     },
     "Hiker Jim": {
       "level": "76",
@@ -23100,7 +23068,7 @@ var SETDEX_SV = {
         "Mirror Coat",
         "Metal Sound"
       ],
-      "index": 1023
+      "index": 1019
     },
     "Team Rocket Grunt Radio Tower #20": {
       "level": "81",
@@ -23116,7 +23084,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Flash Cannon"
       ],
-      "index": 1335
+      "index": 1331
     },
     "Leader Wake": {
       "level": "95",
@@ -23132,7 +23100,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Metal Sound"
       ],
-      "index": 1541
+      "index": 1537
     },
     "Cooltrainer Megan": {
       "level": "93",
@@ -23148,7 +23116,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Body Press"
       ],
-      "index": 1546
+      "index": 1542
     },
     "Leader JASMINE": {
       "level": "37",
@@ -23171,7 +23139,7 @@ var SETDEX_SV = {
         "Rain Dance",
         "Thunder"
       ],
-      "index": 1953
+      "index": 1949
     }
   },
   "Gorebyss": {
@@ -23205,7 +23173,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Moonblast"
       ],
-      "index": 1420
+      "index": 1416
     }
   },
   "Galvantula": {
@@ -23239,7 +23207,7 @@ var SETDEX_SV = {
         "Bug Buzz",
         "Energy Ball"
       ],
-      "index": 1001
+      "index": 997
     }
   },
   "Swanna": {
@@ -23309,7 +23277,7 @@ var SETDEX_SV = {
         "Electro Shot",
         "Aura Sphere"
       ],
-      "index": 1425
+      "index": 1421
     },
     "Picnicker Debra": {
       "level": "90",
@@ -23325,7 +23293,7 @@ var SETDEX_SV = {
         "Tera Blast",
         "Metal Sound"
       ],
-      "index": 1499
+      "index": 1495
     }
   },
   "Ambipom": {
@@ -23359,7 +23327,7 @@ var SETDEX_SV = {
         "Bullet Seed",
         "Quick Attack"
       ],
-      "index": 1119
+      "index": 1115
     }
   },
   "Arcanine": {
@@ -23393,7 +23361,7 @@ var SETDEX_SV = {
         "Extreme Speed",
         "Will-O-Wisp"
       ],
-      "index": 1274
+      "index": 1270
     },
     "Pokemaniac Miller": {
       "level": "90",
@@ -23409,7 +23377,7 @@ var SETDEX_SV = {
         "Submission",
         "Morning Sun"
       ],
-      "index": 1474
+      "index": 1470
     },
     "Super Nerd SHAWN": {
       "level": "57",
@@ -23427,7 +23395,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1858
+      "index": 1854
     },
     "Leader BLUE": {
       "level": "69",
@@ -23450,7 +23418,7 @@ var SETDEX_SV = {
         "Crunch",
         "Extreme Speed"
       ],
-      "index": 1985
+      "index": 1981
     }
   },
   "Jumpluff": {
@@ -23498,7 +23466,7 @@ var SETDEX_SV = {
         "Rage Powder",
         "Memento"
       ],
-      "index": 1169
+      "index": 1165
     }
   },
   "Suicune": {
@@ -23552,7 +23520,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1882
+      "index": 1878
     }
   },
   "Crabominable": {
@@ -23586,7 +23554,7 @@ var SETDEX_SV = {
         "Jet Punch",
         "Ice Shard"
       ],
-      "index": 1068
+      "index": 1064
     },
     "Black Belt Kenji": {
       "level": "80",
@@ -23602,7 +23570,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Ice Shard"
       ],
-      "index": 1181
+      "index": 1177
     }
   },
   "Kangaskhan": {
@@ -23636,7 +23604,7 @@ var SETDEX_SV = {
         "Hammer Arm",
         "Earthquake"
       ],
-      "index": 1180
+      "index": 1176
     },
     "Team Rocket Grunt Radio Tower #18": {
       "level": "80",
@@ -23652,7 +23620,7 @@ var SETDEX_SV = {
         "Whirlpool",
         "Sandstorm"
       ],
-      "index": 1321
+      "index": 1317
     },
     "Pokemaniac CALVIN": {
       "level": "26",
@@ -23670,7 +23638,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1766
+      "index": 1762
     },
     "Pokefan ROBERT": {
       "level": "60",
@@ -23688,7 +23656,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1936
+      "index": 1932
     }
   },
   "Sneasler": {
@@ -23722,7 +23690,7 @@ var SETDEX_SV = {
         "Throat Chop",
         "Psycho Cut"
       ],
-      "index": 1583
+      "index": 1579
     },
     "Elite Four Bruno Elite Four": {
       "level": null,
@@ -23738,7 +23706,7 @@ var SETDEX_SV = {
         "Night Slash",
         "Psycho Cut"
       ],
-      "index": 1689
+      "index": 1685
     }
   },
   "Weavile": {
@@ -23788,7 +23756,7 @@ var SETDEX_SV = {
         "Feint Attack",
         "Double Kick"
       ],
-      "index": 1396
+      "index": 1392
     },
     "Elite Four KAREN": {
       "level": "67",
@@ -23811,7 +23779,7 @@ var SETDEX_SV = {
         "Beat Up",
         "Blizzard"
       ],
-      "index": 1999
+      "index": 1995
     }
   },
   "Quaquaval": {
@@ -23845,7 +23813,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Triple Axel"
       ],
-      "index": 1616
+      "index": 1612
     }
   },
   "Pawmot": {
@@ -23879,7 +23847,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Revival Blessing"
       ],
-      "index": 1043
+      "index": 1039
     },
     "Cooltrainer Brian": {
       "level": "93",
@@ -23895,7 +23863,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Ice Punch"
       ],
-      "index": 1579
+      "index": 1575
     }
   },
   "Lopunny": {
@@ -23928,7 +23896,7 @@ var SETDEX_SV = {
         "High Jump Kick",
         "U-turn"
       ],
-      "index": 1125
+      "index": 1121
     },
     "Elite Four Morty 2 Elite Four": {
       "level": null,
@@ -23944,7 +23912,7 @@ var SETDEX_SV = {
         "High Jump Kick",
         "Teeter Dance"
       ],
-      "index": 1703
+      "index": 1699
     }
   },
   "Flamigo": {
@@ -23996,7 +23964,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Poison Jab"
       ],
-      "index": 1312
+      "index": 1308
     },
     "Rocket Admin Proton 2 Radio Tower": {
       "level": "85",
@@ -24012,7 +23980,7 @@ var SETDEX_SV = {
         "Poison Jab",
         "Bullet Punch"
       ],
-      "index": 1399
+      "index": 1395
     },
     "Sailor KENNETH": {
       "level": "58",
@@ -24030,7 +23998,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1847
+      "index": 1843
     },
     "Black Belt WAI": {
       "level": "60",
@@ -24048,7 +24016,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1885
+      "index": 1881
     },
     "Leader BLUE": {
       "level": "67",
@@ -24071,7 +24039,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Body Slam"
       ],
-      "index": 1976
+      "index": 1972
     },
     "Elite Four BRUNO": {
       "level": "68",
@@ -24094,7 +24062,7 @@ var SETDEX_SV = {
         "Body Slam",
         "Cross Chop"
       ],
-      "index": 1997
+      "index": 1993
     }
   },
   "Hitmontop": {
@@ -24128,7 +24096,7 @@ var SETDEX_SV = {
         "Thief",
         "Aerial Ace"
       ],
-      "index": 888
+      "index": 884
     },
     "Psychic M Boris": {
       "level": "75",
@@ -24144,7 +24112,7 @@ var SETDEX_SV = {
         "Mach Punch",
         "Quick Attack"
       ],
-      "index": 1047
+      "index": 1043
     },
     "Elite Four BRUNO": {
       "level": "67",
@@ -24167,7 +24135,7 @@ var SETDEX_SV = {
         "Dig",
         "Pursuit"
       ],
-      "index": 1996
+      "index": 1992
     }
   },
   "Samurott": {
@@ -24201,7 +24169,7 @@ var SETDEX_SV = {
         "Revenge",
         "Retaliate"
       ],
-      "index": 1382
+      "index": 1378
     }
   },
   "Sirfetch\u2019d": {
@@ -24235,7 +24203,7 @@ var SETDEX_SV = {
         "Night Slash",
         "U-turn"
       ],
-      "index": 1002
+      "index": 998
     },
     "Team Rocket Grunt Radio Tower #11": {
       "level": "81",
@@ -24251,7 +24219,7 @@ var SETDEX_SV = {
         "First Impression",
         "Knock Off"
       ],
-      "index": 1247
+      "index": 1243
     }
   },
   "Emboar": {
@@ -24335,7 +24303,7 @@ var SETDEX_SV = {
         "Plasma Fists",
         "Headlong Rush"
       ],
-      "index": 1109
+      "index": 1105
     },
     "Team Rocket Grunt Radio Tower #18": {
       "level": "82",
@@ -24351,7 +24319,7 @@ var SETDEX_SV = {
         "Fire Punch",
         "Endeavor"
       ],
-      "index": 1319
+      "index": 1315
     }
   },
   "Great Tusk": {
@@ -24403,7 +24371,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Thunder Punch"
       ],
-      "index": 1007
+      "index": 1003
     },
     "Team Rocket Grunt Radio Tower #5": {
       "level": "79",
@@ -24419,7 +24387,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Dynamic Punch"
       ],
-      "index": 1220
+      "index": 1216
     },
     "Cooltrainer Blake": {
       "level": "92",
@@ -24435,7 +24403,7 @@ var SETDEX_SV = {
         "Thunder Punch",
         "Ice Punch"
       ],
-      "index": 1568
+      "index": 1564
     }
   },
   "Scizor": {
@@ -24469,7 +24437,7 @@ var SETDEX_SV = {
         "Tailwind",
         "Substitute"
       ],
-      "index": 1271
+      "index": 1267
     },
     "Hiker Vincent": {
       "level": "92",
@@ -24485,7 +24453,7 @@ var SETDEX_SV = {
         "Bullet Punch",
         "Rock Tomb"
       ],
-      "index": 1630
+      "index": 1626
     },
     "Leader JASMINE": {
       "level": "38",
@@ -24508,7 +24476,7 @@ var SETDEX_SV = {
         "Agility",
         "Swords Dance"
       ],
-      "index": 1954
+      "index": 1950
     }
   },
   "Electivire": {
@@ -24542,7 +24510,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Trailblaze"
       ],
-      "index": 1027
+      "index": 1023
     }
   },
   "Duraludon": {
@@ -24576,7 +24544,7 @@ var SETDEX_SV = {
         "Stealth Rock",
         "Thunder Wave"
       ],
-      "index": 1006
+      "index": 1002
     },
     "Leader Clair": {
       "level": "90",
@@ -24592,7 +24560,7 @@ var SETDEX_SV = {
         "Flash Cannon",
         "Snarl"
       ],
-      "index": 1444
+      "index": 1440
     }
   },
   "Persian-Alola": {
@@ -24660,7 +24628,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Earthquake"
       ],
-      "index": 1389
+      "index": 1385
     },
     "Camper TED": {
       "level": "40",
@@ -24678,7 +24646,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1897
+      "index": 1893
     },
     "Twins MEG&PEG": {
       "level": "54",
@@ -24696,7 +24664,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1942
+      "index": 1938
     }
   },
   "Polteageist": {
@@ -24748,7 +24716,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Ice Beam"
       ],
-      "index": 1025
+      "index": 1021
     },
     "Cooltrainer Brian": {
       "level": "94",
@@ -24764,7 +24732,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Ice Beam"
       ],
-      "index": 1577
+      "index": 1573
     },
     "Camper BARRY": {
       "level": "60",
@@ -24782,7 +24750,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1894
+      "index": 1890
     },
     "Camper TED": {
       "level": "40",
@@ -24800,7 +24768,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1899
+      "index": 1895
     },
     "Battle Girl ALEX": {
       "level": "56",
@@ -24818,7 +24786,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1937
+      "index": 1933
     },
     "Elite Four KOGA": {
       "level": "67",
@@ -24841,7 +24809,7 @@ var SETDEX_SV = {
         "Surf",
         "Earthquake"
       ],
-      "index": 2007
+      "index": 2003
     }
   },
   "Persian": {
@@ -24877,7 +24845,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1783
+      "index": 1779
     },
     "Elite Four KAREN": {
       "level": "68",
@@ -24900,7 +24868,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Hypnosis"
       ],
-      "index": 2000
+      "index": 1996
     }
   },
   "Bombirdier": {
@@ -24952,7 +24920,7 @@ var SETDEX_SV = {
         "Double Kick",
         "Aerial Ace"
       ],
-      "index": 1291
+      "index": 1287
     }
   },
   "Dusclops": {
@@ -24986,7 +24954,7 @@ var SETDEX_SV = {
         "Pain Split",
         "Confuse Ray"
       ],
-      "index": 1518
+      "index": 1514
     }
   },
   "Type: Null": {
@@ -25072,7 +25040,7 @@ var SETDEX_SV = {
         "Twin Flame",
         "Ember"
       ],
-      "index": 1055
+      "index": 1051
     },
     "Elite Four Will Elite Four": {
       "level": null,
@@ -25095,7 +25063,7 @@ var SETDEX_SV = {
         "Infernal Parade",
         "Hidden Power Fighting"
       ],
-      "index": 1663
+      "index": 1659
     }
   },
   "Garchomp": {
@@ -25129,7 +25097,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Triple Dive"
       ],
-      "index": 1348
+      "index": 1344
     },
     "Dragon Tamer Paul": {
       "level": "85",
@@ -25145,7 +25113,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Iron Head"
       ],
-      "index": 1429
+      "index": 1425
     },
     "Cooltrainer Wanda": {
       "level": "90",
@@ -25161,7 +25129,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Swords Dance"
       ],
-      "index": 1463
+      "index": 1459
     }
   },
   "Calyrex": {
@@ -25195,7 +25163,7 @@ var SETDEX_SV = {
         "Mud Shot",
         "Substitute"
       ],
-      "index": 1057
+      "index": 1053
     }
   },
   "Ceruledge": {
@@ -25229,7 +25197,7 @@ var SETDEX_SV = {
         "Swagger",
         "Endure"
       ],
-      "index": 918
+      "index": 914
     },
     "Factory Head Thorton Version B": {
       "level": "75",
@@ -25245,7 +25213,7 @@ var SETDEX_SV = {
         "Swagger",
         "Endure"
       ],
-      "index": 924
+      "index": 920
     },
     "Factory Head Thorton Version C": {
       "level": "75",
@@ -25261,7 +25229,7 @@ var SETDEX_SV = {
         "Swagger",
         "Endure"
       ],
-      "index": 930
+      "index": 926
     },
     "Hiker Timothy": {
       "level": "77",
@@ -25277,7 +25245,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Confuse Ray"
       ],
-      "index": 981
+      "index": 977
     }
   },
   "Tauros-Paldea-Combat": {
@@ -25331,7 +25299,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1859
+      "index": 1855
     },
     "Elite Four KOGA": {
       "level": "67",
@@ -25354,7 +25322,7 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "Toxic"
       ],
-      "index": 2005
+      "index": 2001
     }
   },
   "Seadra": {
@@ -25388,7 +25356,7 @@ var SETDEX_SV = {
         "Electro Shot",
         "Meteor Beam"
       ],
-      "index": 1393
+      "index": 1389
     },
     "Swimmer M WALTER": {
       "level": "20",
@@ -25406,7 +25374,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1815
+      "index": 1811
     },
     "Swimmer F WENDY": {
       "level": "27",
@@ -25424,7 +25392,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1830
+      "index": 1826
     }
   },
   "Pyroar": {
@@ -25494,7 +25462,7 @@ var SETDEX_SV = {
         "Facade",
         "Throat Chop"
       ],
-      "index": 946
+      "index": 942
     },
     "Leader Kanto Blaine": {
       "level": "80",
@@ -25510,7 +25478,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Bite"
       ],
-      "index": 1128
+      "index": 1124
     },
     "Potter Potter": {
       "level": "85",
@@ -25526,7 +25494,7 @@ var SETDEX_SV = {
         "Needle Arm",
         "Bulldoze"
       ],
-      "index": 1197
+      "index": 1193
     }
   },
   "Umbreon": {
@@ -25583,7 +25551,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Power Trip"
       ],
-      "index": 1622
+      "index": 1618
     },
     "Elite Four KAREN": {
       "level": "68",
@@ -25606,7 +25574,7 @@ var SETDEX_SV = {
         "Hidden Power",
         "Baton Pass"
       ],
-      "index": 1998
+      "index": 1994
     }
   },
   "Deoxys-Defense": {
@@ -25726,7 +25694,7 @@ var SETDEX_SV = {
         "Superpower",
         "Fire Fang"
       ],
-      "index": 1093
+      "index": 1089
     },
     "Dragon Tamer Darin & Cooltrainer Cara": {
       "level": "90",
@@ -25742,7 +25710,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Glaive Rush"
       ],
-      "index": 1488
+      "index": 1484
     }
   },
   "Magmortar": {
@@ -25776,7 +25744,7 @@ var SETDEX_SV = {
         "Solar Beam",
         "Focus Blast"
       ],
-      "index": 1129
+      "index": 1125
     },
     "Team Rocket Grunt Radio Tower #29": {
       "level": "81",
@@ -25790,7 +25758,7 @@ var SETDEX_SV = {
         "Armor Cannon",
         "Dark Pulse"
       ],
-      "index": 1377
+      "index": 1373
     },
     "Cooltrainer Ed": {
       "level": "90",
@@ -25806,7 +25774,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Scary Face"
       ],
-      "index": 1457
+      "index": 1453
     }
   },
   "Drapion": {
@@ -25840,7 +25808,7 @@ var SETDEX_SV = {
         "Poison Jab",
         "Aqua Tail"
       ],
-      "index": 1428
+      "index": 1424
     },
     "Elite Four Karen Elite Four": {
       "level": null,
@@ -25856,7 +25824,7 @@ var SETDEX_SV = {
         "Cross Poison",
         "Earthquake"
       ],
-      "index": 1700
+      "index": 1696
     }
   },
   "Indeedee": {
@@ -25897,7 +25865,7 @@ var SETDEX_SV = {
         "Hyper Voice",
         "Dazzling Gleam"
       ],
-      "index": 963
+      "index": 959
     },
     "Elite Four Will Elite Four": {
       "level": null,
@@ -25920,7 +25888,7 @@ var SETDEX_SV = {
         "Alluring Voice",
         "Hidden Power Fire"
       ],
-      "index": 1661
+      "index": 1657
     }
   },
   "Spiritomb": {
@@ -25958,7 +25926,7 @@ var SETDEX_SV = {
       "moves": [
         "Pursuit"
       ],
-      "index": 1048
+      "index": 1044
     },
     "Team Rocket Grunt Radio Tower #12": {
       "level": "80",
@@ -25974,7 +25942,7 @@ var SETDEX_SV = {
         "Psychic",
         "Temper Flare"
       ],
-      "index": 1255
+      "index": 1251
     },
     "Cooltrainer Dubu": {
       "level": "90",
@@ -25990,7 +25958,7 @@ var SETDEX_SV = {
         "Night Shade",
         "Destiny Bond"
       ],
-      "index": 1522
+      "index": 1518
     },
     "Cooltrainer Reena": {
       "level": "93",
@@ -26006,7 +25974,7 @@ var SETDEX_SV = {
         "Payback",
         "Dazzling Gleam"
       ],
-      "index": 1563
+      "index": 1559
     }
   },
   "Toucannon": {
@@ -26065,7 +26033,7 @@ var SETDEX_SV = {
         "Spikes",
         "Toxic Spikes"
       ],
-      "index": 955
+      "index": 951
     }
   },
   "Seaking": {
@@ -26099,7 +26067,7 @@ var SETDEX_SV = {
         "Megahorn",
         "Double Team"
       ],
-      "index": 1101
+      "index": 1097
     },
     "Cooltrainer IRENE": {
       "level": "24",
@@ -26117,7 +26085,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1746
+      "index": 1742
     },
     "Fisherman KYLE": {
       "level": "59",
@@ -26135,7 +26103,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1795
+      "index": 1791
     },
     "Swimmer F DAWN": {
       "level": "60",
@@ -26153,7 +26121,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1834
+      "index": 1830
     },
     "Swimmer F TARA": {
       "level": "20",
@@ -26171,7 +26139,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1835
+      "index": 1831
     },
     "Swimmer F JODY": {
       "level": "20",
@@ -26189,7 +26157,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1840
+      "index": 1836
     },
     "Battle Girl ALEX": {
       "level": "58",
@@ -26207,7 +26175,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1939
+      "index": 1935
     }
   },
   "Gallade": {
@@ -26241,7 +26209,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Leaf Blade"
       ],
-      "index": 1139
+      "index": 1135
     }
   },
   "Granbull": {
@@ -26275,7 +26243,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Crunch"
       ],
-      "index": 885
+      "index": 881
     },
     "Team Rocket Grunt Radio Tower #26": {
       "level": "81",
@@ -26291,7 +26259,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Thunder Wave"
       ],
-      "index": 1361
+      "index": 1357
     },
     "Cooltrainer Cybil": {
       "level": "90",
@@ -26307,7 +26275,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Stone Edge"
       ],
-      "index": 1495
+      "index": 1491
     }
   },
   "Pelipper": {
@@ -26341,7 +26309,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Flip Turn"
       ],
-      "index": 935
+      "index": 931
     },
     "Hiker Vincent": {
       "level": "94",
@@ -26357,7 +26325,7 @@ var SETDEX_SV = {
         "Hurricane",
         "Hydro Pump"
       ],
-      "index": 1627
+      "index": 1623
     }
   },
   "Bruxish": {
@@ -26391,7 +26359,7 @@ var SETDEX_SV = {
         "Liquidation",
         "Super Fang"
       ],
-      "index": 1339
+      "index": 1335
     }
   },
   "Camerupt": {
@@ -26425,7 +26393,7 @@ var SETDEX_SV = {
         "Mud Shot",
         "Stone Edge"
       ],
-      "index": 874
+      "index": 870
     },
     "Gentleman Alfred": {
       "level": "74",
@@ -26441,7 +26409,7 @@ var SETDEX_SV = {
         "Endure",
         "Explosion"
       ],
-      "index": 944
+      "index": 940
     },
     "Cooltrainer Joyce": {
       "level": "94",
@@ -26457,7 +26425,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Roar"
       ],
-      "index": 1612
+      "index": 1608
     }
   },
   "Raticate": {
@@ -26493,7 +26461,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1841
+      "index": 1837
     }
   },
   "Corsola": {
@@ -26534,7 +26502,7 @@ var SETDEX_SV = {
         "Recover",
         "Ancient Power"
       ],
-      "index": 1952
+      "index": 1948
     }
   },
   "Swellow": {
@@ -26568,7 +26536,7 @@ var SETDEX_SV = {
         "U-turn",
         "Steel Wing"
       ],
-      "index": 1461
+      "index": 1457
     }
   },
   "Oricorio-Pa'u": {
@@ -26620,7 +26588,7 @@ var SETDEX_SV = {
         "Quick Attack",
         "Stomping Tantrum"
       ],
-      "index": 1326
+      "index": 1322
     }
   },
   "Rhyperior": {
@@ -26661,7 +26629,7 @@ var SETDEX_SV = {
         "Heat Crash",
         "Hammer Arm"
       ],
-      "index": 1084
+      "index": 1080
     },
     "Cooltrainer Megan": {
       "level": "93",
@@ -26677,7 +26645,7 @@ var SETDEX_SV = {
         "Megahorn",
         "Focus Punch"
       ],
-      "index": 1547
+      "index": 1543
     },
     "Elite Four Giovanni Elite Four": {
       "level": null,
@@ -26693,7 +26661,7 @@ var SETDEX_SV = {
         "Heat Crash",
         "Counter"
       ],
-      "index": 1684
+      "index": 1680
     },
     "Leader BLUE": {
       "level": "69",
@@ -26716,7 +26684,7 @@ var SETDEX_SV = {
         "Rest",
         "Toxic"
       ],
-      "index": 1974
+      "index": 1970
     }
   },
   "Eelektrik": {
@@ -26856,7 +26824,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Final Gambit"
       ],
-      "index": 1217
+      "index": 1213
     },
     "Team Rocket Grunt Radio Tower #11": {
       "level": "79",
@@ -26872,7 +26840,7 @@ var SETDEX_SV = {
         "Thunder Punch",
         "Swagger"
       ],
-      "index": 1250
+      "index": 1246
     }
   },
   "Unfezant": {
@@ -26924,7 +26892,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Play Rough"
       ],
-      "index": 904
+      "index": 900
     },
     "Team Rocket Grunt Radio Tower #12": {
       "level": "80",
@@ -26940,7 +26908,7 @@ var SETDEX_SV = {
         "Zen Headbutt",
         "Body Slam"
       ],
-      "index": 1254
+      "index": 1250
     }
   },
   "Dedenne": {
@@ -27008,7 +26976,7 @@ var SETDEX_SV = {
         "Infestation",
         "Rest"
       ],
-      "index": 1258
+      "index": 1254
     }
   },
   "Eldegoss": {
@@ -27060,7 +27028,7 @@ var SETDEX_SV = {
         "Dragon Pulse",
         "Substitute"
       ],
-      "index": 1123
+      "index": 1119
     },
     "Cooltrainer Kim P": {
       "level": "90",
@@ -27076,7 +27044,7 @@ var SETDEX_SV = {
         "Hyper Beam",
         "Thunder Wave"
       ],
-      "index": 1502
+      "index": 1498
     }
   },
   "Lurantis": {
@@ -27110,7 +27078,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Substitute"
       ],
-      "index": 869
+      "index": 865
     }
   },
   "Klawf": {
@@ -27144,7 +27112,7 @@ var SETDEX_SV = {
         "Rock Slide",
         "Flail"
       ],
-      "index": 1324
+      "index": 1320
     }
   },
   "Togepi": {
@@ -27196,7 +27164,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Superpower"
       ],
-      "index": 1237
+      "index": 1233
     },
     "Team Rocket Grunt dd": {
       "level": "58",
@@ -27214,7 +27182,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1775
+      "index": 1771
     }
   },
   "Sneasel-Hisui": {
@@ -27284,7 +27252,7 @@ var SETDEX_SV = {
         "Double Team",
         "Calm Mind"
       ],
-      "index": 1215
+      "index": 1211
     }
   },
   "Golem-Alola": {
@@ -27318,7 +27286,7 @@ var SETDEX_SV = {
         "Heat Crash",
         "Stealth Rock"
       ],
-      "index": 1118
+      "index": 1114
     },
     "Cooltrainer Brian": {
       "level": "94",
@@ -27334,7 +27302,7 @@ var SETDEX_SV = {
         "Fire Punch",
         "Explosion"
       ],
-      "index": 1581
+      "index": 1577
     }
   },
   "Sealeo": {
@@ -27386,7 +27354,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Explosion"
       ],
-      "index": 1226
+      "index": 1222
     }
   },
   "Wobbuffet": {
@@ -27420,7 +27388,7 @@ var SETDEX_SV = {
         "Counter",
         "Mirror Coat"
       ],
-      "index": 1221
+      "index": 1217
     },
     "Leader SABRINA": {
       "level": "64",
@@ -27443,7 +27411,7 @@ var SETDEX_SV = {
         "Safeguard",
         "Destiny Bond"
       ],
-      "index": 1971
+      "index": 1967
     }
   },
   "Absol": {
@@ -27477,7 +27445,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Sucker Punch"
       ],
-      "index": 1003
+      "index": 999
     },
     "Team Rocket Grunt Radio Tower #27": {
       "level": "83",
@@ -27493,7 +27461,7 @@ var SETDEX_SV = {
         "Mean Look",
         "Baton Pass"
       ],
-      "index": 1365
+      "index": 1361
     },
     "Elite Four KAREN": {
       "level": "67",
@@ -27516,7 +27484,7 @@ var SETDEX_SV = {
         "Perish Song",
         "Slash"
       ],
-      "index": 2002
+      "index": 1998
     }
   },
   "Dracozolt": {
@@ -27550,7 +27518,7 @@ var SETDEX_SV = {
         "Fire Blast",
         "Stomping Tantrum"
       ],
-      "index": 1431
+      "index": 1427
     },
     "Elite Four Giovanni Elite Four": {
       "level": null,
@@ -27566,7 +27534,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Fire Fang"
       ],
-      "index": 1682
+      "index": 1678
     }
   },
   "Oinkologne": {
@@ -27618,7 +27586,7 @@ var SETDEX_SV = {
         "Foul Play",
         "Draining Kiss"
       ],
-      "index": 1238
+      "index": 1234
     }
   },
   "Slurpuff": {
@@ -27652,7 +27620,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Sticky Web"
       ],
-      "index": 1108
+      "index": 1104
     }
   },
   "Volcarona": {
@@ -27686,7 +27654,7 @@ var SETDEX_SV = {
         "Signal Beam",
         "Air Slash"
       ],
-      "index": 1024
+      "index": 1020
     },
     "Team Rocket Grunt Radio Tower #13": {
       "level": "82",
@@ -27702,7 +27670,7 @@ var SETDEX_SV = {
         "Seed Flare",
         "U-turn"
       ],
-      "index": 1259
+      "index": 1255
     },
     "Super Nerd Markus": {
       "level": "90",
@@ -27718,7 +27686,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Hurricane"
       ],
-      "index": 1484
+      "index": 1480
     }
   },
   "Fearow": {
@@ -27754,7 +27722,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1720
+      "index": 1716
     }
   },
   "Beheeyem": {
@@ -27788,7 +27756,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Shadow Ball"
       ],
-      "index": 1065
+      "index": 1061
     }
   },
   "Volbeat": {
@@ -27822,7 +27790,7 @@ var SETDEX_SV = {
         "Brick Break",
         "Thunder Punch"
       ],
-      "index": 872
+      "index": 868
     }
   },
   "Dusknoir": {
@@ -27916,7 +27884,7 @@ var SETDEX_SV = {
         "Comeuppance",
         "Pain Split"
       ],
-      "index": 1229
+      "index": 1225
     }
   },
   "Landorus": {
@@ -28090,7 +28058,7 @@ var SETDEX_SV = {
         "Dark Pulse",
         "Body Press"
       ],
-      "index": 967
+      "index": 963
     }
   },
   "Enamorus-Therian": {
@@ -28131,7 +28099,7 @@ var SETDEX_SV = {
         "Psychic",
         "Calm Mind"
       ],
-      "index": 1595
+      "index": 1591
     }
   },
   "Skeledirge": {
@@ -28172,7 +28140,7 @@ var SETDEX_SV = {
         "Dazzling Gleam",
         "Sing"
       ],
-      "index": 887
+      "index": 883
     },
     "Team Rocket Grunt Radio Tower #7": {
       "level": "79",
@@ -28188,7 +28156,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Alluring Voice"
       ],
-      "index": 1231
+      "index": 1227
     }
   },
   "Regice": {
@@ -28265,7 +28233,7 @@ var SETDEX_SV = {
         "Superpower",
         "Knock Off"
       ],
-      "index": 1412
+      "index": 1408
     }
   },
   "Nidoqueen": {
@@ -28299,7 +28267,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Toxic Spikes"
       ],
-      "index": 1507
+      "index": 1503
     },
     "Picnicker ERIN": {
       "level": "38",
@@ -28317,7 +28285,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1890
+      "index": 1886
     }
   },
   "Jirachi": {
@@ -28351,7 +28319,7 @@ var SETDEX_SV = {
         "Mystical Fire",
         "Protect"
       ],
-      "index": 1405
+      "index": 1401
     }
   },
   "Goodra-Hisui": {
@@ -28385,7 +28353,7 @@ var SETDEX_SV = {
         "Calm Mind",
         "Acid Armor"
       ],
-      "index": 1122
+      "index": 1118
     },
     "Cooltrainer Fran": {
       "level": "86",
@@ -28401,7 +28369,7 @@ var SETDEX_SV = {
         "Heavy Slam",
         "Earthquake"
       ],
-      "index": 1419
+      "index": 1415
     },
     "Juggler Horton": {
       "level": "94",
@@ -28417,7 +28385,7 @@ var SETDEX_SV = {
         "Dragon Claw",
         "Heavy Slam"
       ],
-      "index": 1634
+      "index": 1630
     }
   },
   "Iron Treads": {
@@ -28487,7 +28455,7 @@ var SETDEX_SV = {
         "Night Shade",
         "Confuse Ray"
       ],
-      "index": 909
+      "index": 905
     }
   },
   "Entei": {
@@ -28562,7 +28530,7 @@ var SETDEX_SV = {
         "Dazzling Gleam",
         "Shadow Ball"
       ],
-      "index": 1157
+      "index": 1153
     }
   },
   "Wo-Chien": {
@@ -28632,7 +28600,7 @@ var SETDEX_SV = {
         "Icicle Crash",
         "Ice Shard"
       ],
-      "index": 1203
+      "index": 1199
     },
     "Cooltrainer Jose": {
       "level": "92",
@@ -28648,7 +28616,7 @@ var SETDEX_SV = {
         "Icicle Crash",
         "Trailblaze"
       ],
-      "index": 1550
+      "index": 1546
     }
   },
   "Vanilluxe": {
@@ -28689,7 +28657,7 @@ var SETDEX_SV = {
         "Hidden Power Ground",
         "Endure"
       ],
-      "index": 1224
+      "index": 1220
     },
     "Cooltrainer Jose": {
       "level": "93",
@@ -28705,7 +28673,7 @@ var SETDEX_SV = {
         "Ice Shard",
         "Explosion"
       ],
-      "index": 1549
+      "index": 1545
     }
   },
   "Mr. Rime": {
@@ -28775,7 +28743,7 @@ var SETDEX_SV = {
         "Icicle Spear",
         "Metal Burst"
       ],
-      "index": 988
+      "index": 984
     },
     "Hiker Parry": {
       "level": "81",
@@ -28791,7 +28759,7 @@ var SETDEX_SV = {
         "Ice Shard",
         "Earthquake"
       ],
-      "index": 1185
+      "index": 1181
     }
   },
   "Iron Thorns": {
@@ -28825,7 +28793,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Ice Fang"
       ],
-      "index": 1650
+      "index": 1646
     }
   },
   "Baxcalibur": {
@@ -28859,7 +28827,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Swords Dance"
       ],
-      "index": 1451
+      "index": 1447
     }
   },
   "Eiscue": {
@@ -28893,7 +28861,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Head Smash"
       ],
-      "index": 882
+      "index": 878
     }
   },
   "Mandibuzz": {
@@ -28927,7 +28895,7 @@ var SETDEX_SV = {
         "Infestation",
         "Dark Pulse"
       ],
-      "index": 1310
+      "index": 1306
     }
   },
   "Darmanitan-Galar": {
@@ -28960,7 +28928,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "U-turn"
       ],
-      "index": 1103
+      "index": 1099
     },
     "Rocket Admin Archer 2 Radio Tower": {
       "level": "85",
@@ -28976,7 +28944,7 @@ var SETDEX_SV = {
         "U-turn",
         "Flare Blitz"
       ],
-      "index": 1411
+      "index": 1407
     }
   },
   "Glastrier": {
@@ -29028,7 +28996,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Shell Smash"
       ],
-      "index": 1091
+      "index": 1087
     },
     "Black Belt Kenji": {
       "level": "82",
@@ -29044,7 +29012,7 @@ var SETDEX_SV = {
         "Liquidation",
         "Rock Blast"
       ],
-      "index": 1183
+      "index": 1179
     },
     "Cooltrainer KATE": {
       "level": "28",
@@ -29062,7 +29030,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1744
+      "index": 1740
     },
     "Team Rocket Grunt dd": {
       "level": "58",
@@ -29080,7 +29048,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1777
+      "index": 1773
     },
     "Swimmer M DARYL": {
       "level": "25",
@@ -29098,7 +29066,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1811
+      "index": 1807
     },
     "Young Couple Graves&TF": {
       "level": "26",
@@ -29116,7 +29084,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1945
+      "index": 1941
     }
   },
   "Cetitan": {
@@ -29184,7 +29152,7 @@ var SETDEX_SV = {
         "Freeze-Dry",
         "Substitute"
       ],
-      "index": 1553
+      "index": 1549
     }
   },
   "Chien-Pao": {
@@ -29254,7 +29222,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Poison Jab"
       ],
-      "index": 1372
+      "index": 1368
     }
   },
   "Exploud": {
@@ -29286,7 +29254,7 @@ var SETDEX_SV = {
         "Fire Blast",
         "Fake Tears"
       ],
-      "index": 889
+      "index": 885
     },
     "Gentleman Preston": {
       "level": "79",
@@ -29302,7 +29270,7 @@ var SETDEX_SV = {
         "Roar",
         "Substitute"
       ],
-      "index": 996
+      "index": 992
     }
   },
   "Slaking": {
@@ -29333,7 +29301,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Earthquake"
       ],
-      "index": 997
+      "index": 993
     },
     "Palace Maven Spenser 6": {
       "level": "87",
@@ -29349,7 +29317,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Knock Off"
       ],
-      "index": 1531
+      "index": 1527
     },
     "Cooltrainer Mike": {
       "level": "90",
@@ -29365,7 +29333,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Pursuit"
       ],
-      "index": 1589
+      "index": 1585
     },
     "Palace Maven Spenser 1": {
       "level": "87",
@@ -29381,7 +29349,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Knock Off"
       ],
-      "index": 2069
+      "index": 2065
     },
     "Palace Maven Spenser 2": {
       "level": "87",
@@ -29397,7 +29365,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Knock Off"
       ],
-      "index": 2075
+      "index": 2071
     },
     "Palace Maven Spenser 3": {
       "level": "87",
@@ -29413,7 +29381,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Knock Off"
       ],
-      "index": 2081
+      "index": 2077
     },
     "Palace Maven Spenser 4": {
       "level": "87",
@@ -29429,7 +29397,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Knock Off"
       ],
-      "index": 2087
+      "index": 2083
     },
     "Palace Maven Spenser 5": {
       "level": "87",
@@ -29445,7 +29413,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Knock Off"
       ],
-      "index": 2093
+      "index": 2089
     }
   },
   "Krookodile": {
@@ -29497,145 +29465,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Crunch"
       ],
-      "index": 1262
-    }
-  },
-  "Kilowattrel": {
-    "Hiker Devin": {
-      "level": "71",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 30,
-        "sd": 30,
-        "sp": 31
-      },
-      "item": "Focus Sash",
-      "ability": "Wind Power",
-      "nature": "Modest",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Electro Ball",
-        "Bleakwind Storm",
-        "Hidden Power Ground",
-        "Endeavor"
-      ],
-      "index": 859
-    },
-    "Black Belt Kenji": {
-      "level": "81",
-      "ivs": {
-        "hp": 31,
-        "at": 30,
-        "df": 30,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "item": "Magnet",
-      "ability": "Volt Absorb",
-      "nature": "Timid",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Thunderbolt",
-        "Volt Switch",
-        "Hidden Power Ice",
-        "Air Slash"
-      ],
-      "index": 1182
-    }
-  },
-  "Haunter": {
-    "Hiker Devin": {
-      "level": "73",
-      "ivs": null,
-      "item": "Life Orb",
-      "ability": "Levitate",
-      "nature": "Modest",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Dazzling Gleam",
-        "Shadow Ball",
-        "Energy Ball",
-        "Mystical Fire"
-      ],
-      "index": 861
-    },
-    "Pokemaniac ETHAN": {
-      "level": "61",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "teraType": null,
-      "status": null,
-      "moves": [],
-      "index": 1767
-    },
-    "Hex Maniac BETHANY": {
-      "level": "25",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "teraType": null,
-      "status": null,
-      "moves": [],
-      "index": 1933
-    },
-    "Hex Maniac MARGRET": {
-      "level": "25",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "teraType": null,
-      "status": null,
-      "moves": [],
-      "index": 1934
-    },
-    "Hex Maniac ETHEL": {
-      "level": "25",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "teraType": null,
-      "status": null,
-      "moves": [],
-      "index": 1935
+      "index": 1258
     }
   },
   "Oranguru": {
@@ -29653,7 +29483,7 @@ var SETDEX_SV = {
         "Psychic",
         "Thunder"
       ],
-      "index": 863
+      "index": 859
     }
   },
   "Rabsca": {
@@ -29671,7 +29501,7 @@ var SETDEX_SV = {
         "Psychic",
         "Earth Power"
       ],
-      "index": 865
+      "index": 861
     },
     "Fisherman Arnold": {
       "level": "75",
@@ -29687,7 +29517,7 @@ var SETDEX_SV = {
         "Bug Buzz",
         "Revival Blessing"
       ],
-      "index": 1042
+      "index": 1038
     }
   },
   "Plusle": {
@@ -29712,7 +29542,7 @@ var SETDEX_SV = {
         "Grass Knot",
         "Hidden Power Ice"
       ],
-      "index": 877
+      "index": 873
     }
   },
   "Chimecho": {
@@ -29730,7 +29560,7 @@ var SETDEX_SV = {
         "Reflect",
         "Light Screen"
       ],
-      "index": 878
+      "index": 874
     }
   },
   "Dragonair": {
@@ -29748,7 +29578,7 @@ var SETDEX_SV = {
         "Whirlpool",
         "Rest"
       ],
-      "index": 879
+      "index": 875
     },
     "Leader CLAIR": {
       "level": "64",
@@ -29771,7 +29601,7 @@ var SETDEX_SV = {
         "Flamethrower",
         "Iron Tail"
       ],
-      "index": 1956
+      "index": 1952
     }
   },
   "Drilbur": {
@@ -29789,7 +29619,7 @@ var SETDEX_SV = {
         "Megahorn",
         "Sky Uppercut"
       ],
-      "index": 880
+      "index": 876
     }
   },
   "Komala": {
@@ -29807,7 +29637,7 @@ var SETDEX_SV = {
         "Knock Off",
         "U-turn"
       ],
-      "index": 883
+      "index": 879
     }
   },
   "Mothim": {
@@ -29825,7 +29655,7 @@ var SETDEX_SV = {
         "Shadow Ball",
         "Energy Ball"
       ],
-      "index": 890
+      "index": 886
     }
   },
   "Watchog": {
@@ -29843,7 +29673,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Hypnosis"
       ],
-      "index": 897
+      "index": 893
     }
   },
   "Hariyama": {
@@ -29861,7 +29691,7 @@ var SETDEX_SV = {
         "Heat Crash",
         "Heavy Slam"
       ],
-      "index": 901
+      "index": 897
     },
     "School Kid Kipp": {
       "level": "76",
@@ -29877,7 +29707,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Stone Edge"
       ],
-      "index": 1035
+      "index": 1031
     },
     "Elite Four BRUNO": {
       "level": "68",
@@ -29900,7 +29730,7 @@ var SETDEX_SV = {
         "Focus Punch",
         "Seismic Toss"
       ],
-      "index": 1995
+      "index": 1991
     }
   },
   "Orbeetle": {
@@ -29918,7 +29748,7 @@ var SETDEX_SV = {
         "Helping Hand",
         "Hypnosis"
       ],
-      "index": 908
+      "index": 904
     },
     "Psychic M Zach": {
       "level": "83",
@@ -29934,7 +29764,7 @@ var SETDEX_SV = {
         "Reflect",
         "Bug Buzz"
       ],
-      "index": 1137
+      "index": 1133
     }
   },
   "Mew": {
@@ -29952,7 +29782,7 @@ var SETDEX_SV = {
         "Work Up",
         "Baton Pass"
       ],
-      "index": 917
+      "index": 913
     },
     "Factory Head Thorton Version B": {
       "level": "75",
@@ -29968,7 +29798,7 @@ var SETDEX_SV = {
         "Roar",
         "Misty Explosion"
       ],
-      "index": 923
+      "index": 919
     },
     "Factory Head Thorton Version C": {
       "level": "75",
@@ -29984,7 +29814,7 @@ var SETDEX_SV = {
         "Hydro Cannon",
         "Frenzy Plant"
       ],
-      "index": 929
+      "index": 925
     }
   },
   "Virizion": {
@@ -30002,7 +29832,7 @@ var SETDEX_SV = {
         "Zen Headbutt",
         "Smart Strike"
       ],
-      "index": 920
+      "index": 916
     }
   },
   "Feraligatr": {
@@ -30020,7 +29850,7 @@ var SETDEX_SV = {
         "Ice Hammer",
         "Jet Punch"
       ],
-      "index": 921
+      "index": 917
     },
     "Factory Head Thorton Version B": {
       "level": "75",
@@ -30036,7 +29866,7 @@ var SETDEX_SV = {
         "Ice Hammer",
         "Jet Punch"
       ],
-      "index": 927
+      "index": 923
     },
     "Factory Head Thorton Version C": {
       "level": "75",
@@ -30052,7 +29882,7 @@ var SETDEX_SV = {
         "Ice Hammer",
         "Jet Punch"
       ],
-      "index": 933
+      "index": 929
     },
     "Team Rocket Grunt Radio Tower #21": {
       "level": "81",
@@ -30068,7 +29898,7 @@ var SETDEX_SV = {
         "Crunch",
         "Dragon Dance"
       ],
-      "index": 1337
+      "index": 1333
     },
     "Rival Silver": {
       "level": "68",
@@ -30091,7 +29921,7 @@ var SETDEX_SV = {
         "Slash",
         "Earthquake"
       ],
-      "index": 2053
+      "index": 2049
     }
   },
   "Stakataka": {
@@ -30116,7 +29946,7 @@ var SETDEX_SV = {
         "Body Press",
         "Rock Slide"
       ],
-      "index": 922
+      "index": 918
     },
     "Factory Head Thorton Version B": {
       "level": "75",
@@ -30139,7 +29969,7 @@ var SETDEX_SV = {
         "Body Press",
         "Rock Slide"
       ],
-      "index": 928
+      "index": 924
     },
     "Factory Head Thorton Version C": {
       "level": "75",
@@ -30162,7 +29992,7 @@ var SETDEX_SV = {
         "Body Press",
         "Rock Slide"
       ],
-      "index": 934
+      "index": 930
     }
   },
   "Terrakion": {
@@ -30180,7 +30010,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Poison Jab"
       ],
-      "index": 926
+      "index": 922
     }
   },
   "Cobalion": {
@@ -30198,7 +30028,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Zen Headbutt"
       ],
-      "index": 932
+      "index": 928
     }
   },
   "Boltund": {
@@ -30216,7 +30046,7 @@ var SETDEX_SV = {
         "Psychic Fangs",
         "Volt Switch"
       ],
-      "index": 956
+      "index": 952
     },
     "Gentleman Al": {
       "level": "79",
@@ -30232,7 +30062,7 @@ var SETDEX_SV = {
         "Crunch",
         "Psychic Fangs"
       ],
-      "index": 1100
+      "index": 1096
     }
   },
   "Dachsbun": {
@@ -30250,7 +30080,7 @@ var SETDEX_SV = {
         "Trailblaze",
         "Baton Pass"
       ],
-      "index": 964
+      "index": 960
     }
   },
   "Drednaw": {
@@ -30268,7 +30098,7 @@ var SETDEX_SV = {
         "Wave Crash",
         "Ice Fang"
       ],
-      "index": 980
+      "index": 976
     }
   },
   "Lickilicky": {
@@ -30286,7 +30116,7 @@ var SETDEX_SV = {
         "Focus Punch",
         "Fling"
       ],
-      "index": 982
+      "index": 978
     },
     "Team Rocket Grunt Radio Tower #28": {
       "level": "79",
@@ -30302,7 +30132,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Lick"
       ],
-      "index": 1369
+      "index": 1365
     }
   },
   "Drifblim": {
@@ -30320,7 +30150,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Destiny Bond"
       ],
-      "index": 986
+      "index": 982
     },
     "Team Rocket Grunt Radio Tower #22": {
       "level": "81",
@@ -30336,7 +30166,7 @@ var SETDEX_SV = {
         "Hex",
         "Thunder"
       ],
-      "index": 1345
+      "index": 1341
     },
     "Hiker Vincent": {
       "level": "93",
@@ -30352,7 +30182,7 @@ var SETDEX_SV = {
         "Weather Ball",
         "Thunder"
       ],
-      "index": 1629
+      "index": 1625
     }
   },
   "Audino": {
@@ -30370,7 +30200,7 @@ var SETDEX_SV = {
         "Fire Blast",
         "Thunder Wave"
       ],
-      "index": 989
+      "index": 985
     }
   },
   "Garganacl": {
@@ -30388,7 +30218,7 @@ var SETDEX_SV = {
         "Body Press",
         "Recover"
       ],
-      "index": 999
+      "index": 995
     }
   },
   "Zygarde-10": {
@@ -30406,7 +30236,7 @@ var SETDEX_SV = {
         "Iron Head",
         "Glare"
       ],
-      "index": 1013
+      "index": 1009
     }
   },
   "Machoke": {
@@ -30424,7 +30254,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Counter"
       ],
-      "index": 1014
+      "index": 1010
     },
     "Sailor KENNETH": {
       "level": "58",
@@ -30442,7 +30272,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1845
+      "index": 1841
     },
     "Sailor STANLY": {
       "level": "53",
@@ -30460,7 +30290,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1849
+      "index": 1845
     },
     "Juggler FRITZ": {
       "level": "56",
@@ -30478,7 +30308,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1880
+      "index": 1876
     },
     "Black Belt WAI": {
       "level": "58",
@@ -30496,7 +30326,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1884
+      "index": 1880
     }
   },
   "Houndoom": {
@@ -30521,7 +30351,7 @@ var SETDEX_SV = {
         "Hidden Power Grass",
         "Endure"
       ],
-      "index": 1022
+      "index": 1018
     },
     "Team Rocket Grunt Radio Tower #26": {
       "level": "81",
@@ -30537,7 +30367,7 @@ var SETDEX_SV = {
         "Flame Charge",
         "Nasty Plot"
       ],
-      "index": 1360
+      "index": 1356
     },
     "Rocket Admin Archer 2 Radio Tower": {
       "level": "85",
@@ -30553,7 +30383,7 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "Dark Void"
       ],
-      "index": 1410
+      "index": 1406
     },
     "Gentleman Gregory": {
       "level": "93",
@@ -30569,7 +30399,7 @@ var SETDEX_SV = {
         "Solar Beam",
         "Foul Play"
       ],
-      "index": 1626
+      "index": 1622
     },
     "Elite Four KAREN": {
       "level": "69",
@@ -30592,7 +30422,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Hidden Power"
       ],
-      "index": 2003
+      "index": 1999
     },
     "Rival Silver": {
       "level": "68",
@@ -30615,7 +30445,7 @@ var SETDEX_SV = {
         "Crunch",
         "Double Team"
       ],
-      "index": 2052
+      "index": 2048
     },
     "Rocket Admin ARCHER": {
       "level": "38",
@@ -30638,7 +30468,7 @@ var SETDEX_SV = {
         "Roar",
         "Flamethrower"
       ],
-      "index": 2063
+      "index": 2059
     }
   },
   "Tauros": {
@@ -30656,7 +30486,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Slack Off"
       ],
-      "index": 1045
+      "index": 1041
     },
     "Team Rocket Grunt Radio Tower #26": {
       "level": "81",
@@ -30672,7 +30502,7 @@ var SETDEX_SV = {
         "Throat Chop",
         "Pursuit"
       ],
-      "index": 1362
+      "index": 1358
     },
     "Cooltrainer SEAN": {
       "level": "60",
@@ -30690,7 +30520,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1735
+      "index": 1731
     },
     "Rocket Admin ARCHER": {
       "level": "38",
@@ -30713,7 +30543,7 @@ var SETDEX_SV = {
         "Pursuit",
         "Frustration"
       ],
-      "index": 2062
+      "index": 2058
     }
   },
   "Maushold": {
@@ -30731,7 +30561,7 @@ var SETDEX_SV = {
         "Thunder Wave",
         "Baton Pass"
       ],
-      "index": 1051
+      "index": 1047
     }
   },
   "Scolipede": {
@@ -30749,7 +30579,7 @@ var SETDEX_SV = {
         "Endure",
         "Baton Pass"
       ],
-      "index": 1052
+      "index": 1048
     },
     "Team Rocket Grunt Radio Tower #6": {
       "level": "80",
@@ -30765,7 +30595,7 @@ var SETDEX_SV = {
         "Lunge",
         "Skitter Smack"
       ],
-      "index": 1227
+      "index": 1223
     }
   },
   "Thievul": {
@@ -30783,7 +30613,7 @@ var SETDEX_SV = {
         "U-turn",
         "Parting Shot"
       ],
-      "index": 1067
+      "index": 1063
     },
     "Cooltrainer Kelly": {
       "level": "85",
@@ -30799,7 +30629,7 @@ var SETDEX_SV = {
         "Sucker Punch",
         "Parting Shot"
       ],
-      "index": 1174
+      "index": 1170
     }
   },
   "Delcatty": {
@@ -30817,7 +30647,7 @@ var SETDEX_SV = {
         "Giga Impact",
         "Play Rough"
       ],
-      "index": 1070
+      "index": 1066
     }
   },
   "Kadabra": {
@@ -30835,7 +30665,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Thunderbolt"
       ],
-      "index": 1071
+      "index": 1067
     }
   },
   "Beautifly": {
@@ -30853,7 +30683,7 @@ var SETDEX_SV = {
         "Psychic",
         "Energy Ball"
       ],
-      "index": 1072
+      "index": 1068
     }
   },
   "Squawkabilly": {
@@ -30871,7 +30701,7 @@ var SETDEX_SV = {
         "Quick Attack",
         "Lash Out"
       ],
-      "index": 1077
+      "index": 1073
     }
   },
   "Corsola-Galar": {
@@ -30889,7 +30719,7 @@ var SETDEX_SV = {
         "Strength Sap",
         "Giga Drain"
       ],
-      "index": 1078
+      "index": 1074
     }
   },
   "Venusaur": {
@@ -30907,7 +30737,7 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "Earth Power"
       ],
-      "index": 1082
+      "index": 1078
     },
     "Dragon Tamer Cody": {
       "level": "88",
@@ -30923,7 +30753,7 @@ var SETDEX_SV = {
         "Weather Ball",
         "Sleep Powder"
       ],
-      "index": 1423
+      "index": 1419
     },
     "Elite Four Giovanni Elite Four": {
       "level": null,
@@ -30939,7 +30769,7 @@ var SETDEX_SV = {
         "Weather Ball",
         "Sleep Powder"
       ],
-      "index": 1680
+      "index": 1676
     },
     "Pkmn Trainer 1 RED": {
       "level": "77",
@@ -30962,7 +30792,7 @@ var SETDEX_SV = {
         "Sleep Powder",
         "Leech Seed"
       ],
-      "index": 2058
+      "index": 2054
     }
   },
   "Lilligant": {
@@ -30980,7 +30810,7 @@ var SETDEX_SV = {
         "Reflect",
         "Light Screen"
       ],
-      "index": 1089
+      "index": 1085
     }
   },
   "Toedscruel": {
@@ -30998,7 +30828,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Nature Power"
       ],
-      "index": 1102
+      "index": 1098
     },
     "Team Rocket Grunt Radio Tower #11": {
       "level": "83",
@@ -31014,7 +30844,7 @@ var SETDEX_SV = {
         "Protect",
         "Earth Power"
       ],
-      "index": 1251
+      "index": 1247
     }
   },
   "Obstagoon": {
@@ -31032,7 +30862,7 @@ var SETDEX_SV = {
         "Cross Chop",
         "Knock Off"
       ],
-      "index": 1132
+      "index": 1128
     }
   },
   "Sawk": {
@@ -31050,7 +30880,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Earthquake"
       ],
-      "index": 1152
+      "index": 1148
     }
   },
   "Avalugg-Hisui": {
@@ -31068,7 +30898,7 @@ var SETDEX_SV = {
         "Stealth Rock",
         "Mirror Coat"
       ],
-      "index": 1154
+      "index": 1150
     },
     "Cooltrainer Cosmo": {
       "level": "90",
@@ -31084,7 +30914,7 @@ var SETDEX_SV = {
         "Ice Shard",
         "Accelerock"
       ],
-      "index": 1466
+      "index": 1462
     }
   },
   "Hawlucha": {
@@ -31102,7 +30932,7 @@ var SETDEX_SV = {
         "Zen Headbutt",
         "Swords Dance"
       ],
-      "index": 1155
+      "index": 1151
     },
     "Team Rocket Grunt Radio Tower #14": {
       "level": "83",
@@ -31116,7 +30946,7 @@ var SETDEX_SV = {
         "Jump Kick",
         "Rolling Kick"
       ],
-      "index": 1269
+      "index": 1265
     }
   },
   "Archeops": {
@@ -31134,7 +30964,7 @@ var SETDEX_SV = {
         "U-turn",
         "Rock Slide"
       ],
-      "index": 1161
+      "index": 1157
     },
     "Team Rocket Grunt Radio Tower #14": {
       "level": "81",
@@ -31148,7 +30978,7 @@ var SETDEX_SV = {
         "Thousand Arrows",
         "Rock Slide"
       ],
-      "index": 1267
+      "index": 1263
     },
     "Lass Iris": {
       "level": "90",
@@ -31164,7 +30994,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Stealth Rock"
       ],
-      "index": 1433
+      "index": 1429
     }
   },
   "Stoutland": {
@@ -31182,7 +31012,7 @@ var SETDEX_SV = {
         "Crunch",
         "Swords Dance"
       ],
-      "index": 1164
+      "index": 1160
     }
   },
   "Enamorus": {
@@ -31200,7 +31030,7 @@ var SETDEX_SV = {
         "Power Trip",
         "Taunt"
       ],
-      "index": 1166
+      "index": 1162
     }
   },
   "Slowbro": {
@@ -31218,7 +31048,7 @@ var SETDEX_SV = {
         "Scald",
         "Body Press"
       ],
-      "index": 1168
+      "index": 1164
     },
     "Leader SABRINA": {
       "level": "64",
@@ -31241,7 +31071,7 @@ var SETDEX_SV = {
         "Submission",
         "Surf"
       ],
-      "index": 1970
+      "index": 1966
     },
     "Elite Four WILL": {
       "level": "66",
@@ -31264,7 +31094,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Rock Smash"
       ],
-      "index": 1990
+      "index": 1986
     }
   },
   "Garbodor": {
@@ -31282,7 +31112,7 @@ var SETDEX_SV = {
         "Infestation",
         "Screech"
       ],
-      "index": 1173
+      "index": 1169
     },
     "Team Rocket Grunt Radio Tower #17": {
       "level": "83",
@@ -31298,7 +31128,7 @@ var SETDEX_SV = {
         "Giga Drain",
         "Trick Room"
       ],
-      "index": 1316
+      "index": 1312
     }
   },
   "Rapidash-Galar": {
@@ -31316,7 +31146,7 @@ var SETDEX_SV = {
         "Megahorn",
         "High Jump Kick"
       ],
-      "index": 1176
+      "index": 1172
     },
     "Team Rocket Grunt Radio Tower #18": {
       "level": "83",
@@ -31332,7 +31162,32 @@ var SETDEX_SV = {
         "Flare Blitz",
         "Head Smash"
       ],
-      "index": 1320
+      "index": 1316
+    }
+  },
+  "Kilowattrel": {
+    "Black Belt Kenji": {
+      "level": "81",
+      "ivs": {
+        "hp": 31,
+        "at": 30,
+        "df": 30,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "item": "Magnet",
+      "ability": "Volt Absorb",
+      "nature": "Timid",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Thunderbolt",
+        "Volt Switch",
+        "Hidden Power Ice",
+        "Air Slash"
+      ],
+      "index": 1178
     }
   },
   "Haxorus": {
@@ -31350,7 +31205,7 @@ var SETDEX_SV = {
         "Iron Head",
         "Dragon Dance"
       ],
-      "index": 1189
+      "index": 1185
     },
     "Gentleman Drayden": {
       "level": "90",
@@ -31366,7 +31221,7 @@ var SETDEX_SV = {
         "Iron Tail",
         "Earthquake"
       ],
-      "index": 1441
+      "index": 1437
     },
     "Twins Lea&Pia": {
       "level": "90",
@@ -31382,7 +31237,7 @@ var SETDEX_SV = {
         "Scale Shot",
         "Close Combat"
       ],
-      "index": 1511
+      "index": 1507
     }
   },
   "Aegislash-Shield": {
@@ -31400,7 +31255,7 @@ var SETDEX_SV = {
         "Flash Cannon",
         "Solar Blade"
       ],
-      "index": 1196
+      "index": 1192
     },
     "Team Rocket Grunt Radio Tower #11": {
       "level": "78",
@@ -31416,7 +31271,7 @@ var SETDEX_SV = {
         "Bitter Malice",
         "Reversal"
       ],
-      "index": 1252
+      "index": 1248
     },
     "Elite Four Morty 2 Elite Four": {
       "level": null,
@@ -31432,7 +31287,7 @@ var SETDEX_SV = {
         "Shift Gear",
         "King's Shield"
       ],
-      "index": 1706
+      "index": 1702
     }
   },
   "Ho-Oh": {
@@ -31450,7 +31305,7 @@ var SETDEX_SV = {
         "Earthquake",
         "Recover"
       ],
-      "index": 1199
+      "index": 1195
     }
   },
   "Oricorio-Pom-Pom": {
@@ -31468,7 +31323,7 @@ var SETDEX_SV = {
         "Revelation Dance",
         "Air Slash"
       ],
-      "index": 1206
+      "index": 1202
     }
   },
   "Braviary": {
@@ -31493,7 +31348,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Substitute"
       ],
-      "index": 1219
+      "index": 1215
     },
     "Dragon Tamer Darin & Cooltrainer Cara": {
       "level": "90",
@@ -31509,7 +31364,7 @@ var SETDEX_SV = {
         "Close Combat",
         "U-turn"
       ],
-      "index": 1486
+      "index": 1482
     },
     "Cooltrainer Joyce": {
       "level": "92",
@@ -31525,7 +31380,7 @@ var SETDEX_SV = {
         "Iron Head",
         "Tailwind"
       ],
-      "index": 1610
+      "index": 1606
     }
   },
   "Rotom": {
@@ -31543,7 +31398,7 @@ var SETDEX_SV = {
         "Reflect",
         "Light Screen"
       ],
-      "index": 1223
+      "index": 1219
     }
   },
   "Breloom": {
@@ -31561,7 +31416,7 @@ var SETDEX_SV = {
         "Trailblaze",
         "Swords Dance"
       ],
-      "index": 1232
+      "index": 1228
     }
   },
   "Wormadam-Sandy": {
@@ -31579,7 +31434,7 @@ var SETDEX_SV = {
         "Smack Down",
         "Endure"
       ],
-      "index": 1243
+      "index": 1239
     }
   },
   "Unown": {
@@ -31597,7 +31452,7 @@ var SETDEX_SV = {
         "MOVE_HIDDEN_POWER_PSYCHIC_2",
         "MOVE_HIDDEN_POWER_FIGHTING_2"
       ],
-      "index": 1245
+      "index": 1241
     }
   },
   "Gourgeist": {
@@ -31615,7 +31470,7 @@ var SETDEX_SV = {
         "Shadow Ball",
         "Focus Blast"
       ],
-      "index": 1253
+      "index": 1249
     }
   },
   "Clefairy": {
@@ -31633,7 +31488,7 @@ var SETDEX_SV = {
         "Stealth Rock",
         "Dazzling Gleam"
       ],
-      "index": 1265
+      "index": 1261
     },
     "Twins ANN&ANNE": {
       "level": "18",
@@ -31651,7 +31506,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1940
+      "index": 1936
     }
   },
   "Klefki": {
@@ -31669,7 +31524,7 @@ var SETDEX_SV = {
         "Flash Cannon",
         "Play Rough"
       ],
-      "index": 1273
+      "index": 1269
     }
   },
   "Regirock": {
@@ -31687,7 +31542,7 @@ var SETDEX_SV = {
         "Drain Punch",
         "Thunder Wave"
       ],
-      "index": 1278
+      "index": 1274
     }
   },
   "Azelf": {
@@ -31705,7 +31560,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Drain Punch"
       ],
-      "index": 1279
+      "index": 1275
     }
   },
   "Magearna": {
@@ -31723,7 +31578,7 @@ var SETDEX_SV = {
         "Thunder",
         "Blizzard"
       ],
-      "index": 1284
+      "index": 1280
     }
   },
   "Zoroark-Hisui": {
@@ -31741,7 +31596,7 @@ var SETDEX_SV = {
         "Temper Flare",
         "Nasty Plot"
       ],
-      "index": 1285
+      "index": 1281
     },
     "Team Rocket Grunt Radio Tower #21": {
       "level": "82",
@@ -31757,7 +31612,7 @@ var SETDEX_SV = {
         "Flamethrower",
         "Dark Pulse"
       ],
-      "index": 1340
+      "index": 1336
     }
   },
   "Landorus-Therian": {
@@ -31775,7 +31630,7 @@ var SETDEX_SV = {
         "Rock Tomb",
         "U-turn"
       ],
-      "index": 1290
+      "index": 1286
     }
   },
   "Fezandipiti": {
@@ -31800,7 +31655,7 @@ var SETDEX_SV = {
         "Draining Kiss",
         "Hidden Power Ground"
       ],
-      "index": 1294
+      "index": 1290
     }
   },
   "Thundurus-Therian": {
@@ -31818,7 +31673,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "U-turn"
       ],
-      "index": 1296
+      "index": 1292
     }
   },
   "Okidogi": {
@@ -31836,7 +31691,7 @@ var SETDEX_SV = {
         "Gunk Shot",
         "Bulk Up"
       ],
-      "index": 1300
+      "index": 1296
     }
   },
   "Tornadus-Therian": {
@@ -31854,7 +31709,7 @@ var SETDEX_SV = {
         "Grass Knot",
         "U-turn"
       ],
-      "index": 1302
+      "index": 1298
     }
   },
   "Munkidori": {
@@ -31872,7 +31727,7 @@ var SETDEX_SV = {
         "Venoshock",
         "Hex"
       ],
-      "index": 1306
+      "index": 1302
     }
   },
   "Gholdengo": {
@@ -31890,7 +31745,7 @@ var SETDEX_SV = {
         "Dazzling Gleam",
         "Recover"
       ],
-      "index": 1309
+      "index": 1305
     },
     "Leader Clair": {
       "level": "90",
@@ -31906,7 +31761,7 @@ var SETDEX_SV = {
         "Dazzling Gleam",
         "Protect"
       ],
-      "index": 1443
+      "index": 1439
     },
     "Cooltrainer Ed": {
       "level": "90",
@@ -31922,7 +31777,7 @@ var SETDEX_SV = {
         "Focus Blast",
         "Memento"
       ],
-      "index": 1458
+      "index": 1454
     }
   },
   "Bouffalant": {
@@ -31940,7 +31795,7 @@ var SETDEX_SV = {
         "Wild Charge",
         "Submission"
       ],
-      "index": 1313
+      "index": 1309
     },
     "Cooltrainer Reena": {
       "level": "92",
@@ -31956,7 +31811,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Foul Play"
       ],
-      "index": 1564
+      "index": 1560
     }
   },
   "Runerigus": {
@@ -31974,7 +31829,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Ember"
       ],
-      "index": 1329
+      "index": 1325
     }
   },
   "Greedent": {
@@ -31992,7 +31847,7 @@ var SETDEX_SV = {
         "Crunch",
         "Body Press"
       ],
-      "index": 1338
+      "index": 1334
     }
   },
   "Minior-Meteor": {
@@ -32010,7 +31865,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Earth Power"
       ],
-      "index": 1373
+      "index": 1369
     }
   },
   "Tangela": {
@@ -32028,7 +31883,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Sleep Powder"
       ],
-      "index": 1385
+      "index": 1381
     },
     "Cooltrainer SEAN": {
       "level": "60",
@@ -32046,7 +31901,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1734
+      "index": 1730
     }
   },
   "Magneton": {
@@ -32064,7 +31919,7 @@ var SETDEX_SV = {
         "Volt Switch",
         "Explosion"
       ],
-      "index": 1392
+      "index": 1388
     },
     "Cooltrainer Dubu": {
       "level": "90",
@@ -32080,7 +31935,7 @@ var SETDEX_SV = {
         "Tera Blast",
         "Explosion"
       ],
-      "index": 1523
+      "index": 1519
     },
     "Super Nerd SHAWN": {
       "level": "59",
@@ -32098,7 +31953,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1860
+      "index": 1856
     },
     "Leader JASMINE": {
       "level": "35",
@@ -32121,7 +31976,7 @@ var SETDEX_SV = {
         "Rain Dance",
         "Thunder"
       ],
-      "index": 1948
+      "index": 1944
     }
   },
   "Weezing": {
@@ -32139,7 +31994,7 @@ var SETDEX_SV = {
         "Dark Pulse",
         "Toxic Spikes"
       ],
-      "index": 1398
+      "index": 1394
     },
     "Cooltrainer Atlas": {
       "level": "90",
@@ -32155,7 +32010,7 @@ var SETDEX_SV = {
         "Fire Blast",
         "Foul Play"
       ],
-      "index": 1517
+      "index": 1513
     },
     "Team Rocket Grunt dd": {
       "level": "58",
@@ -32173,7 +32028,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1774
+      "index": 1770
     },
     "Rocket Admin ARCHER": {
       "level": "39",
@@ -32196,7 +32051,7 @@ var SETDEX_SV = {
         "Smokescreen",
         "Sludge Bomb"
       ],
-      "index": 2061
+      "index": 2057
     }
   },
   "Heatran": {
@@ -32214,7 +32069,7 @@ var SETDEX_SV = {
         "Metal Sound",
         "Substitute"
       ],
-      "index": 1400
+      "index": 1396
     }
   },
   "Raging Bolt": {
@@ -32232,7 +32087,7 @@ var SETDEX_SV = {
         "Draco Meteor",
         "Ancient Power"
       ],
-      "index": 1401
+      "index": 1397
     }
   },
   "Pheromosa": {
@@ -32250,7 +32105,7 @@ var SETDEX_SV = {
         "Poison Jab",
         "Ice Beam"
       ],
-      "index": 1407
+      "index": 1403
     }
   },
   "Regieleki": {
@@ -32268,7 +32123,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Volt Switch"
       ],
-      "index": 1408
+      "index": 1404
     }
   },
   "Lunala": {
@@ -32286,7 +32141,7 @@ var SETDEX_SV = {
         "Moongeist Beam",
         "Future Sight"
       ],
-      "index": 1409
+      "index": 1405
     }
   },
   "Zacian-Crowned": {
@@ -32304,7 +32159,7 @@ var SETDEX_SV = {
         "Wild Charge",
         "Crunch"
       ],
-      "index": 1413
+      "index": 1409
     }
   },
   "Genesect": {
@@ -32322,7 +32177,7 @@ var SETDEX_SV = {
         "Bug Buzz",
         "Flash Cannon"
       ],
-      "index": 1438
+      "index": 1434
     }
   },
   "Naganadel": {
@@ -32340,7 +32195,7 @@ var SETDEX_SV = {
         "Flamethrower",
         "Thunderbolt"
       ],
-      "index": 1439
+      "index": 1435
     }
   },
   "Regidrago": {
@@ -32357,7 +32212,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Explosion"
       ],
-      "index": 1442
+      "index": 1438
     }
   },
   "Zekrom": {
@@ -32375,7 +32230,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Tailwind"
       ],
-      "index": 1445
+      "index": 1441
     }
   },
   "Terapagos-Terastal": {
@@ -32393,7 +32248,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Ice Beam"
       ],
-      "index": 1447
+      "index": 1443
     }
   },
   "Dipplin": {
@@ -32411,7 +32266,7 @@ var SETDEX_SV = {
         "Breaking Swipe",
         "Recover"
       ],
-      "index": 1465
+      "index": 1461
     }
   },
   "Mesprit": {
@@ -32429,7 +32284,7 @@ var SETDEX_SV = {
         "Agility",
         "Baton Pass"
       ],
-      "index": 1470
+      "index": 1466
     }
   },
   "Hydrapple": {
@@ -32447,7 +32302,7 @@ var SETDEX_SV = {
         "Hydro Pump",
         "Nasty Plot"
       ],
-      "index": 1475
+      "index": 1471
     }
   },
   "Meloetta": {
@@ -32465,7 +32320,7 @@ var SETDEX_SV = {
         "Close Combat",
         "U-turn"
       ],
-      "index": 1476
+      "index": 1472
     }
   },
   "Iron Jugulis": {
@@ -32483,7 +32338,7 @@ var SETDEX_SV = {
         "Heat Wave",
         "Tailwind"
       ],
-      "index": 1477
+      "index": 1473
     },
     "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
@@ -32499,7 +32354,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Fire Blast"
       ],
-      "index": 1644
+      "index": 1640
     }
   },
   "Barbaracle": {
@@ -32517,7 +32372,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Earthquake"
       ],
-      "index": 1478
+      "index": 1474
     }
   },
   "Iron Crown": {
@@ -32535,7 +32390,7 @@ var SETDEX_SV = {
         "Volt Switch",
         "Focus Blast"
       ],
-      "index": 1483
+      "index": 1479
     }
   },
   "Passimian": {
@@ -32553,7 +32408,7 @@ var SETDEX_SV = {
         "Gunk Shot",
         "Acrobatics"
       ],
-      "index": 1487
+      "index": 1483
     }
   },
   "SPECIES_NECROZMA_DUSK_MANE": {
@@ -32571,7 +32426,7 @@ var SETDEX_SV = {
         "Sunsteel Strike",
         "Stealth Rock"
       ],
-      "index": 1526
+      "index": 1522
     }
   },
   "Xatu": {
@@ -32589,7 +32444,7 @@ var SETDEX_SV = {
         "Ominous Wind",
         "Geomancy"
       ],
-      "index": 1530
+      "index": 1526
     },
     "Elite Four WILL": {
       "level": "68",
@@ -32612,7 +32467,7 @@ var SETDEX_SV = {
         "Confuse Ray",
         "Protect"
       ],
-      "index": 1991
+      "index": 1987
     },
     "Palace Maven Spenser 1": {
       "level": "91",
@@ -32628,7 +32483,7 @@ var SETDEX_SV = {
         "Ominous Wind",
         "Geomancy"
       ],
-      "index": 2068
+      "index": 2064
     },
     "Palace Maven Spenser 2": {
       "level": "91",
@@ -32644,7 +32499,7 @@ var SETDEX_SV = {
         "Ominous Wind",
         "Geomancy"
       ],
-      "index": 2074
+      "index": 2070
     },
     "Palace Maven Spenser 3": {
       "level": "91",
@@ -32660,7 +32515,7 @@ var SETDEX_SV = {
         "Ominous Wind",
         "Geomancy"
       ],
-      "index": 2080
+      "index": 2076
     },
     "Palace Maven Spenser 4": {
       "level": "91",
@@ -32676,7 +32531,7 @@ var SETDEX_SV = {
         "Ominous Wind",
         "Geomancy"
       ],
-      "index": 2086
+      "index": 2082
     },
     "Palace Maven Spenser 5": {
       "level": "91",
@@ -32692,7 +32547,7 @@ var SETDEX_SV = {
         "Ominous Wind",
         "Geomancy"
       ],
-      "index": 2092
+      "index": 2088
     }
   },
   "Miraidon": {
@@ -32710,7 +32565,7 @@ var SETDEX_SV = {
         "Overheat",
         "Solar Beam"
       ],
-      "index": 1532
+      "index": 1528
     }
   },
   "Moltres": {
@@ -32728,7 +32583,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Scorching Sands"
       ],
-      "index": 1533
+      "index": 1529
     }
   },
   "Kyogre": {
@@ -32746,7 +32601,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Calm Mind"
       ],
-      "index": 1534
+      "index": 1530
     }
   },
   "Darkrai": {
@@ -32764,7 +32619,7 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "Blizzard"
       ],
-      "index": 1535
+      "index": 1531
     }
   },
   "Deoxys-Speed": {
@@ -32782,7 +32637,7 @@ var SETDEX_SV = {
         "Thunder",
         "Shadow Ball"
       ],
-      "index": 1536
+      "index": 1532
     }
   },
   "Palafin": {
@@ -32800,7 +32655,7 @@ var SETDEX_SV = {
         "Drain Punch",
         "Ice Punch"
       ],
-      "index": 1537
+      "index": 1533
     }
   },
   "Walking Wake": {
@@ -32818,7 +32673,7 @@ var SETDEX_SV = {
         "Hurricane",
         "Haze"
       ],
-      "index": 1542
+      "index": 1538
     }
   },
   "Shaymin-Sky": {
@@ -32836,7 +32691,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Psychic"
       ],
-      "index": 1548
+      "index": 1544
     }
   },
   "Sigilyph": {
@@ -32854,7 +32709,7 @@ var SETDEX_SV = {
         "Tailwind",
         "Thunder Wave"
       ],
-      "index": 1551
+      "index": 1547
     }
   },
   "Articuno": {
@@ -32879,7 +32734,7 @@ var SETDEX_SV = {
         "Hidden Power Ground",
         "Roost"
       ],
-      "index": 1554
+      "index": 1550
     },
     "Leader BLUE": {
       "level": "69",
@@ -32902,7 +32757,7 @@ var SETDEX_SV = {
         "Rest",
         "Toxic"
       ],
-      "index": 1980
+      "index": 1976
     }
   },
   "Tapu Koko": {
@@ -32920,7 +32775,7 @@ var SETDEX_SV = {
         "Acrobatics",
         "Grass Knot"
       ],
-      "index": 1555
+      "index": 1551
     }
   },
   "Tapu Fini": {
@@ -32938,7 +32793,7 @@ var SETDEX_SV = {
         "Double Team",
         "Calm Mind"
       ],
-      "index": 1560
+      "index": 1556
     }
   },
   "Conkeldurr": {
@@ -32956,7 +32811,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Thunder Punch"
       ],
-      "index": 1561
+      "index": 1557
     }
   },
   "Tapu Lele": {
@@ -32974,7 +32829,7 @@ var SETDEX_SV = {
         "Reflect",
         "Light Screen"
       ],
-      "index": 1565
+      "index": 1561
     }
   },
   "Uxie": {
@@ -32992,7 +32847,7 @@ var SETDEX_SV = {
         "Drain Punch",
         "Giga Drain"
       ],
-      "index": 1574
+      "index": 1570
     }
   },
   "Iron Valiant": {
@@ -33010,7 +32865,7 @@ var SETDEX_SV = {
         "Psychic",
         "Vacuum Wave"
       ],
-      "index": 1575
+      "index": 1571
     }
   },
   "Iron Bundle": {
@@ -33028,7 +32883,7 @@ var SETDEX_SV = {
         "Hydro Pump",
         "Ice Beam"
       ],
-      "index": 1576
+      "index": 1572
     }
   },
   "Pecharunt": {
@@ -33046,7 +32901,7 @@ var SETDEX_SV = {
         "Foul Play",
         "Night Shade"
       ],
-      "index": 1580
+      "index": 1576
     }
   },
   "Latias": {
@@ -33064,7 +32919,7 @@ var SETDEX_SV = {
         "Mist Ball",
         "Mystical Fire"
       ],
-      "index": 1582
+      "index": 1578
     }
   },
   "Blacephalon": {
@@ -33082,7 +32937,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Hypnosis"
       ],
-      "index": 1584
+      "index": 1580
     }
   },
   "Regigigas": {
@@ -33100,7 +32955,7 @@ var SETDEX_SV = {
         "Drain Punch",
         "Knock Off"
       ],
-      "index": 1586
+      "index": 1582
     }
   },
   "Zeraora": {
@@ -33118,7 +32973,7 @@ var SETDEX_SV = {
         "Dual Chop",
         "Play Rough"
       ],
-      "index": 1590
+      "index": 1586
     }
   },
   "Registeel": {
@@ -33136,7 +32991,7 @@ var SETDEX_SV = {
         "Iron Head",
         "Explosion"
       ],
-      "index": 1596
+      "index": 1592
     }
   },
   "Cresselia": {
@@ -33154,7 +33009,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Ice Beam"
       ],
-      "index": 1600
+      "index": 1596
     }
   },
   "Latios": {
@@ -33172,7 +33027,7 @@ var SETDEX_SV = {
         "Signal Beam",
         "Grass Knot"
       ],
-      "index": 1602
+      "index": 1598
     }
   },
   "Melmetal": {
@@ -33190,7 +33045,7 @@ var SETDEX_SV = {
         "Thunder Punch",
         "Explosion"
       ],
-      "index": 1605
+      "index": 1601
     }
   },
   "Diancie": {
@@ -33208,7 +33063,7 @@ var SETDEX_SV = {
         "Play Rough",
         "Earth Power"
       ],
-      "index": 1606
+      "index": 1602
     }
   },
   "Manaphy": {
@@ -33226,7 +33081,7 @@ var SETDEX_SV = {
         "Energy Ball",
         "Tail Glow"
       ],
-      "index": 1613
+      "index": 1609
     }
   },
   "Victini": {
@@ -33244,7 +33099,7 @@ var SETDEX_SV = {
         "Thunderbolt",
         "Future Sight"
       ],
-      "index": 1614
+      "index": 1610
     }
   },
   "Xurkitree": {
@@ -33269,7 +33124,7 @@ var SETDEX_SV = {
         "Dazzling Gleam",
         "Hidden Power Ice"
       ],
-      "index": 1617
+      "index": 1613
     }
   },
   "Nihilego": {
@@ -33287,7 +33142,7 @@ var SETDEX_SV = {
         "Grass Knot",
         "Earth Power"
       ],
-      "index": 1619
+      "index": 1615
     }
   },
   "Groudon": {
@@ -33305,7 +33160,7 @@ var SETDEX_SV = {
         "Eruption",
         "Solar Beam"
       ],
-      "index": 1621
+      "index": 1617
     }
   },
   "Palkia": {
@@ -33323,7 +33178,7 @@ var SETDEX_SV = {
         "Thunder",
         "Ice Beam"
       ],
-      "index": 1632
+      "index": 1628
     }
   },
   "Reshiram": {
@@ -33341,7 +33196,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Solar Beam"
       ],
-      "index": 1635
+      "index": 1631
     }
   },
   "Rayquaza": {
@@ -33359,7 +33214,7 @@ var SETDEX_SV = {
         "Wild Charge",
         "Earthquake"
       ],
-      "index": 1638
+      "index": 1634
     }
   },
   "Kyurem": {
@@ -33377,7 +33232,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Dragon Pulse"
       ],
-      "index": 1641
+      "index": 1637
     }
   },
   "Mewtwo": {
@@ -33395,7 +33250,7 @@ var SETDEX_SV = {
         "Blizzard",
         "Signal Beam"
       ],
-      "index": 1642
+      "index": 1638
     }
   },
   "Gouging Fire": {
@@ -33413,7 +33268,7 @@ var SETDEX_SV = {
         "Dragon Rush",
         "Thunder Fang"
       ],
-      "index": 1647
+      "index": 1643
     }
   },
   "Giratina": {
@@ -33431,7 +33286,7 @@ var SETDEX_SV = {
         "Flying Press",
         "Destiny Bond"
       ],
-      "index": 1648
+      "index": 1644
     },
     "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
@@ -33447,7 +33302,7 @@ var SETDEX_SV = {
         "Flying Press",
         "Destiny Bond"
       ],
-      "index": 1654
+      "index": 1650
     },
     "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
@@ -33463,7 +33318,7 @@ var SETDEX_SV = {
         "Flying Press",
         "Destiny Bond"
       ],
-      "index": 1660
+      "index": 1656
     }
   },
   "Keldeo": {
@@ -33481,7 +33336,7 @@ var SETDEX_SV = {
         "Ice Beam",
         "Icy Wind"
       ],
-      "index": 1653
+      "index": 1649
     }
   },
   "Iron Hands": {
@@ -33499,7 +33354,7 @@ var SETDEX_SV = {
         "Ice Punch",
         "Heavy Slam"
       ],
-      "index": 1656
+      "index": 1652
     }
   },
   "Zarude": {
@@ -33517,7 +33372,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Stomping Tantrum"
       ],
-      "index": 1659
+      "index": 1655
     }
   },
   "Guzzlord": {
@@ -33535,7 +33390,7 @@ var SETDEX_SV = {
         "Heavy Slam",
         "Bulk Up"
       ],
-      "index": 1664
+      "index": 1660
     }
   },
   "Scream Tail": {
@@ -33553,7 +33408,7 @@ var SETDEX_SV = {
         "Crunch",
         "Drain Punch"
       ],
-      "index": 1665
+      "index": 1661
     }
   },
   "Solgaleo": {
@@ -33571,7 +33426,7 @@ var SETDEX_SV = {
         "Cosmic Power",
         "Rest"
       ],
-      "index": 1666
+      "index": 1662
     }
   },
   "Buzzwole": {
@@ -33589,7 +33444,7 @@ var SETDEX_SV = {
         "Darkest Lariat",
         "Counter"
       ],
-      "index": 1669
+      "index": 1665
     }
   },
   "Zygarde": {
@@ -33607,7 +33462,7 @@ var SETDEX_SV = {
         "Breaking Swipe",
         "Skitter Smack"
       ],
-      "index": 1672
+      "index": 1668
     }
   },
   "Iron Moth": {
@@ -33625,7 +33480,7 @@ var SETDEX_SV = {
         "Venoshock",
         "Confuse Ray"
       ],
-      "index": 1677
+      "index": 1673
     }
   },
   "Eternatus": {
@@ -33643,7 +33498,7 @@ var SETDEX_SV = {
         "Meteor Beam",
         "Flamethrower"
       ],
-      "index": 1678
+      "index": 1674
     }
   },
   "Ting-Lu": {
@@ -33661,7 +33516,7 @@ var SETDEX_SV = {
         "Sand Tomb",
         "Protect"
       ],
-      "index": 1681
+      "index": 1677
     }
   },
   "Celesteela": {
@@ -33679,7 +33534,7 @@ var SETDEX_SV = {
         "Leech Seed",
         "Protect"
       ],
-      "index": 1683
+      "index": 1679
     }
   },
   "Urshifu": {
@@ -33697,7 +33552,7 @@ var SETDEX_SV = {
         "Close Combat",
         "Poison Jab"
       ],
-      "index": 1687
+      "index": 1683
     }
   },
   "Raikou": {
@@ -33715,7 +33570,7 @@ var SETDEX_SV = {
         "Aurora Beam",
         "Calm Mind"
       ],
-      "index": 1688
+      "index": 1684
     }
   },
   "Zamazenta-Crowned": {
@@ -33733,7 +33588,7 @@ var SETDEX_SV = {
         "Light Screen",
         "Iron Defense"
       ],
-      "index": 1690
+      "index": 1686
     }
   },
   "Sandy Shocks": {
@@ -33758,7 +33613,7 @@ var SETDEX_SV = {
         "Hidden Power Fire",
         "Earth Power"
       ],
-      "index": 1692
+      "index": 1688
     }
   },
   "Kartana": {
@@ -33776,7 +33631,7 @@ var SETDEX_SV = {
         "Knock Off",
         "Aqua Cutter"
       ],
-      "index": 1695
+      "index": 1691
     }
   },
   "Dialga": {
@@ -33794,7 +33649,7 @@ var SETDEX_SV = {
         "Flash Cannon",
         "Earth Power"
       ],
-      "index": 1696
+      "index": 1692
     }
   },
   "Yveltal": {
@@ -33812,7 +33667,7 @@ var SETDEX_SV = {
         "Heat Wave",
         "Tailwind"
       ],
-      "index": 1699
+      "index": 1695
     }
   },
   "Flutter Mane": {
@@ -33830,7 +33685,7 @@ var SETDEX_SV = {
         "Nasty Plot",
         "Confuse Ray"
       ],
-      "index": 1704
+      "index": 1700
     }
   },
   "Lugia": {
@@ -33848,7 +33703,7 @@ var SETDEX_SV = {
         "Calm Mind",
         "Recover"
       ],
-      "index": 1708
+      "index": 1704
     }
   },
   "Koraidon": {
@@ -33866,7 +33721,7 @@ var SETDEX_SV = {
         "Flare Blitz",
         "Iron Head"
       ],
-      "index": 1709
+      "index": 1705
     }
   },
   "Volcanion": {
@@ -33884,7 +33739,7 @@ var SETDEX_SV = {
         "Flame Charge",
         "Core Enforcer"
       ],
-      "index": 1710
+      "index": 1706
     }
   },
   "Roaring Moon": {
@@ -33902,7 +33757,7 @@ var SETDEX_SV = {
         "Stone Edge",
         "Zen Headbutt"
       ],
-      "index": 1712
+      "index": 1708
     }
   },
   "Arceus-Poison": {
@@ -33920,7 +33775,7 @@ var SETDEX_SV = {
         "Earth Power",
         "Solar Beam"
       ],
-      "index": 1713
+      "index": 1709
     }
   },
   "Aipom": {
@@ -33940,7 +33795,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1717
+      "index": 1713
     }
   },
   "Charmander": {
@@ -33960,7 +33815,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1721
+      "index": 1717
     },
     "Cooltrainer ERICK": {
       "level": "10",
@@ -33978,7 +33833,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1725
+      "index": 1721
     },
     "Cooltrainer ANDY": {
       "level": "10",
@@ -33996,7 +33851,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1728
+      "index": 1724
     },
     "Cooltrainer TYLER": {
       "level": "10",
@@ -34014,7 +33869,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1731
+      "index": 1727
     },
     "Cooltrainer STEVE": {
       "level": "14",
@@ -34032,7 +33887,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1737
+      "index": 1733
     },
     "Palace Maven Spenser 5": {
       "level": "5",
@@ -34050,7 +33905,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 2095
+      "index": 2091
     }
   },
   "Squirtle": {
@@ -34070,7 +33925,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1722
+      "index": 1718
     },
     "Cooltrainer ERICK": {
       "level": "10",
@@ -34088,7 +33943,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1726
+      "index": 1722
     },
     "Cooltrainer ANDY": {
       "level": "10",
@@ -34106,7 +33961,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1729
+      "index": 1725
     },
     "Cooltrainer TYLER": {
       "level": "10",
@@ -34124,7 +33979,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1732
+      "index": 1728
     },
     "Cooltrainer STEVE": {
       "level": "14",
@@ -34142,7 +33997,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1738
+      "index": 1734
     }
   },
   "Bulbasaur": {
@@ -34162,7 +34017,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1723
+      "index": 1719
     },
     "Cooltrainer ERICK": {
       "level": "10",
@@ -34180,7 +34035,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1724
+      "index": 1720
     },
     "Cooltrainer ANDY": {
       "level": "10",
@@ -34198,7 +34053,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1727
+      "index": 1723
     },
     "Cooltrainer TYLER": {
       "level": "10",
@@ -34216,7 +34071,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1730
+      "index": 1726
     },
     "Cooltrainer STEVE": {
       "level": "14",
@@ -34234,7 +34089,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1736
+      "index": 1732
     }
   },
   "Eevee": {
@@ -34254,7 +34109,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1739
+      "index": 1735
     }
   },
   "Shellder": {
@@ -34274,7 +34129,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1743
+      "index": 1739
     },
     "Swimmer M DARYL": {
       "level": "24",
@@ -34292,7 +34147,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1812
+      "index": 1808
     }
   },
   "Goldeen": {
@@ -34312,7 +34167,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1745
+      "index": 1741
     }
   },
   "Poliwhirl": {
@@ -34332,7 +34187,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1750
+      "index": 1746
     },
     "Fisherman KYLE": {
       "level": "58",
@@ -34350,7 +34205,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1794
+      "index": 1790
     }
   },
   "Sentret": {
@@ -34370,7 +34225,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1751
+      "index": 1747
     },
     "Beauty JACLYN": {
       "level": "15",
@@ -34388,7 +34243,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1752
+      "index": 1748
     },
     "Beauty CARLENE": {
       "level": "15",
@@ -34406,7 +34261,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1759
+      "index": 1755
     },
     "Beauty JESSICA": {
       "level": "15",
@@ -34424,7 +34279,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1760
+      "index": 1756
     },
     "Beauty RACHAEL": {
       "level": "15",
@@ -34442,7 +34297,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1761
+      "index": 1757
     },
     "Beauty ANGELICA": {
       "level": "15",
@@ -34460,7 +34315,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1762
+      "index": 1758
     },
     "Beauty KENDRA": {
       "level": "15",
@@ -34478,7 +34333,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1763
+      "index": 1759
     },
     "Beauty VERONICA": {
       "level": "15",
@@ -34496,7 +34351,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1764
+      "index": 1760
     },
     "Beauty THERESA": {
       "level": "15",
@@ -34514,7 +34369,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1765
+      "index": 1761
     }
   },
   "Marill": {
@@ -34534,7 +34389,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1758
+      "index": 1754
     }
   },
   "Seel": {
@@ -34554,7 +34409,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1757
+      "index": 1753
     },
     "Swimmer M HAL": {
       "level": "24",
@@ -34572,7 +34427,81 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1807
+      "index": 1803
+    }
+  },
+  "Haunter": {
+    "Pokemaniac ETHAN": {
+      "level": "61",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "teraType": null,
+      "status": null,
+      "moves": [],
+      "index": 1763
+    },
+    "Hex Maniac BETHANY": {
+      "level": "25",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "teraType": null,
+      "status": null,
+      "moves": [],
+      "index": 1929
+    },
+    "Hex Maniac MARGRET": {
+      "level": "25",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "teraType": null,
+      "status": null,
+      "moves": [],
+      "index": 1930
+    },
+    "Hex Maniac ETHEL": {
+      "level": "25",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "teraType": null,
+      "status": null,
+      "moves": [],
+      "index": 1931
     }
   },
   "Lickitung": {
@@ -34592,7 +34521,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1769
+      "index": 1765
     }
   },
   "Koffing": {
@@ -34612,7 +34541,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1770
+      "index": 1766
     },
     "Team Rocket Grunt ss": {
       "level": "30",
@@ -34630,7 +34559,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1781
+      "index": 1777
     },
     "Super Nerd JAY": {
       "level": "22",
@@ -34648,7 +34577,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1856
+      "index": 1852
     },
     "Firebreather NED": {
       "level": "15",
@@ -34666,7 +34595,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1877
+      "index": 1873
     }
   },
   "Slowpoke": {
@@ -34686,7 +34615,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1771
+      "index": 1767
     }
   },
   "Houndour": {
@@ -34706,7 +34635,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1772
+      "index": 1768
     }
   },
   "Zubat": {
@@ -34726,7 +34655,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1778
+      "index": 1774
     },
     "Team Rocket Grunt sss": {
       "level": "22",
@@ -34744,7 +34673,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1782
+      "index": 1778
     }
   },
   "Ekans": {
@@ -34764,7 +34693,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1779
+      "index": 1775
     }
   },
   "Golbat": {
@@ -34784,7 +34713,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1780
+      "index": 1776
     },
     "Camper THOMAS": {
       "level": "40",
@@ -34802,7 +34731,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1902
+      "index": 1898
     },
     "Camper LEROY": {
       "level": "40",
@@ -34820,7 +34749,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1906
+      "index": 1902
     },
     "Camper DAVID": {
       "level": "40",
@@ -34838,7 +34767,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1910
+      "index": 1906
     },
     "Camper JOHN": {
       "level": "40",
@@ -34856,7 +34785,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1914
+      "index": 1910
     }
   },
   "Ponyta": {
@@ -34876,7 +34805,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1784
+      "index": 1780
     }
   },
   "Paras": {
@@ -34896,7 +34825,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1791
+      "index": 1787
     }
   },
   "Oddish": {
@@ -34916,7 +34845,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1792
+      "index": 1788
     }
   },
   "Tentacool": {
@@ -34936,7 +34865,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1800
+      "index": 1796
     }
   },
   "Remoraid": {
@@ -34956,7 +34885,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1801
+      "index": 1797
     }
   },
   "Staryu": {
@@ -34976,7 +34905,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1802
+      "index": 1798
     },
     "Swimmer M TONY": {
       "level": "13",
@@ -34994,7 +34923,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1816
+      "index": 1812
     },
     "Swimmer M RICK": {
       "level": "13",
@@ -35012,7 +34941,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1819
+      "index": 1815
     },
     "Swimmer M JAMES": {
       "level": "13",
@@ -35030,7 +34959,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1823
+      "index": 1819
     },
     "Swimmer M LEWIS": {
       "level": "13",
@@ -35048,7 +34977,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1826
+      "index": 1822
     }
   },
   "Machop": {
@@ -35068,7 +34997,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1844
+      "index": 1840
     },
     "Hiker LEONARD": {
       "level": "25",
@@ -35086,7 +35015,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1873
+      "index": 1869
     }
   },
   "Grimer": {
@@ -35106,7 +35035,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1851
+      "index": 1847
     }
   },
   "Magnemite": {
@@ -35126,7 +35055,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1854
+      "index": 1850
     },
     "Super Nerd TERU": {
       "level": "14",
@@ -35144,7 +35073,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1862
+      "index": 1858
     },
     "Super Nerd RUSS": {
       "level": "27",
@@ -35162,7 +35091,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1866
+      "index": 1862
     }
   },
   "Graveler": {
@@ -35182,7 +35111,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1871
+      "index": 1867
     },
     "Camper THOMAS": {
       "level": "36",
@@ -35200,7 +35129,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1901
+      "index": 1897
     },
     "Camper LEROY": {
       "level": "36",
@@ -35218,7 +35147,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1905
+      "index": 1901
     },
     "Camper DAVID": {
       "level": "36",
@@ -35236,7 +35165,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1909
+      "index": 1905
     },
     "Camper JOHN": {
       "level": "36",
@@ -35254,7 +35183,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1913
+      "index": 1909
     }
   },
   "Growlithe": {
@@ -35274,7 +35203,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1876
+      "index": 1872
     }
   },
   "Mr Mime": {
@@ -35294,7 +35223,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1878
+      "index": 1874
     },
     "Leader SABRINA": {
       "level": "65",
@@ -35317,7 +35246,7 @@ var SETDEX_SV = {
         "Encore",
         "Ice Punch"
       ],
-      "index": 1968
+      "index": 1964
     }
   },
   "Nidorino": {
@@ -35337,7 +35266,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1895
+      "index": 1891
     },
     "Camper DALE": {
       "level": "15",
@@ -35355,7 +35284,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1896
+      "index": 1892
     }
   },
   "Hoppip": {
@@ -35375,7 +35304,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1919
+      "index": 1915
     }
   },
   "Bellsprout": {
@@ -35395,7 +35324,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1920
+      "index": 1916
     },
     "Sage EDMOND": {
       "level": "3",
@@ -35413,7 +35342,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 1923
+      "index": 1919
     }
   },
   "Chespin": {
@@ -35433,7 +35362,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 2016
+      "index": 2012
     }
   },
   "Ursaluna Bloodmoon": {
@@ -35458,7 +35387,7 @@ var SETDEX_SV = {
         "Ancient Power",
         "Rest"
       ],
-      "index": 2049
+      "index": 2045
     }
   },
   "Fennekin": {
@@ -35478,7 +35407,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 2029
+      "index": 2025
     }
   },
   "Froakie": {
@@ -35498,7 +35427,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 2042
+      "index": 2038
     }
   },
   "Necrozma-Dusk-Mane": {
@@ -35516,7 +35445,7 @@ var SETDEX_SV = {
         "Sunsteel Strike",
         "Stealth Rock"
       ],
-      "index": 2064
+      "index": 2060
     },
     "Palace Maven Spenser 2": {
       "level": "88",
@@ -35532,7 +35461,7 @@ var SETDEX_SV = {
         "Sunsteel Strike",
         "Stealth Rock"
       ],
-      "index": 2070
+      "index": 2066
     },
     "Palace Maven Spenser 3": {
       "level": "88",
@@ -35548,7 +35477,7 @@ var SETDEX_SV = {
         "Sunsteel Strike",
         "Stealth Rock"
       ],
-      "index": 2076
+      "index": 2072
     },
     "Palace Maven Spenser 4": {
       "level": "88",
@@ -35564,7 +35493,7 @@ var SETDEX_SV = {
         "Sunsteel Strike",
         "Stealth Rock"
       ],
-      "index": 2082
+      "index": 2078
     },
     "Palace Maven Spenser 5": {
       "level": "88",
@@ -35580,7 +35509,7 @@ var SETDEX_SV = {
         "Sunsteel Strike",
         "Stealth Rock"
       ],
-      "index": 2088
+      "index": 2084
     }
   },
   "/*TEST SYSTEM TRAINERS*/": {
@@ -35593,7 +35522,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [],
-      "index": 2094
+      "index": 2090
     }
   }
 }
