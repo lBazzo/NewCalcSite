@@ -3325,7 +3325,7 @@ var DPP_PATCH = {
     },
     Lopunny: {
         types: ['Normal'],
-        bs: { hp: 65, at: 96, df: 84, sa: 54, sd: 96, sp: 120 },
+        bs: { hp: 65, at: 96, df: 84, sa: 54, sd: 91, sp: 120 },
         weightkg: 33.3,
         abilities: { 0: 'Cute Charm' }
     },
