@@ -19,7 +19,7 @@ var GAUNTLET_LIST = [
 	{ name: "B2B", trainers: ["Camper Spencer", "Pokemaniac Ron"] },
 	{ name: "B2B", trainers: ["Cooltrainer Lois", "Officer Raymond"] },
 	{ name: "Gauntlet", trainers: ["Pokemaniac Hank", "Pokefan Rex"] },
-	{ name: "Gauntlet", trainers: ["Pokefan Allan", "Supernerd Tom"] },
+	{ name: "Gauntlet", trainers: ["Pokefan Allan", "Super Nerd Tom"] },
 	{ name: "B2B", trainers: ["Cooltrainer Sam", "Cooltrainer Sid"] },
 	{ name: "B2B", trainers: ["Team Rocket Grunt Rocket Hideout #3", "Team Rocket Grunt Rocket Hideout #4"] },
 	{ name: "B2B", trainers: ["Team Rocket Grunt Rocket Hideout #5", "Team Rocket Grunt Rocket Hideout #6"] },

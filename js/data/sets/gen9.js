@@ -5048,6 +5048,22 @@ var SETDEX_SV = {
       ],
       "index": 133
     },
+    "Picnicker Heidi": {
+      "level": "72",
+      "ivs": null,
+      "item": "Throat Spray",
+      "ability": "Punk Rock",
+      "nature": "Modest",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Torch Song",
+        "Overdrive",
+        "Psychic",
+        "Magnet Rise"
+      ],
+      "index": 887
+    },
     "Twins Amy&May": {
       "level": "78",
       "ivs": null,
@@ -5460,7 +5476,7 @@ var SETDEX_SV = {
       ],
       "index": 1046
     },
-    "Rival Silver Rival Goldenrod Underground Chikorita": {
+    "Rival Silver Rival Goldenrod Underground Totodile": {
       "level": "85",
       "ivs": null,
       "item": "Toxic Orb",
@@ -5639,7 +5655,7 @@ var SETDEX_SV = {
     }
   },
   "Espeon": {
-    "Rival Silver Rival Goldenrod Totodile": {
+    "Rival Silver Rival Goldenrod Cyndaquil": {
       "level": "35",
       "ivs": null,
       "item": "Weakness Policy",
@@ -5655,7 +5671,7 @@ var SETDEX_SV = {
       ],
       "index": 143
     },
-    "Rival Silver Rival Goldenrod Chikorita": {
+    "Rival Silver Rival Goldenrod Totodile": {
       "level": "35",
       "ivs": null,
       "item": "Weakness Policy",
@@ -5671,7 +5687,7 @@ var SETDEX_SV = {
       ],
       "index": 149
     },
-    "Rival Silver Rival Goldenrod Cyndaquil": {
+    "Rival Silver Rival Goldenrod Chikorita": {
       "level": "35",
       "ivs": null,
       "item": "Weakness Policy",
@@ -5799,7 +5815,7 @@ var SETDEX_SV = {
     }
   },
   "Greninja": {
-    "Rival Silver Rival Goldenrod Totodile": {
+    "Rival Silver Rival Goldenrod Cyndaquil": {
       "level": "36",
       "ivs": null,
       "item": "Scope Lens",
@@ -5863,7 +5879,7 @@ var SETDEX_SV = {
       ],
       "index": 453
     },
-    "Rival Silver Rival Rocket Hideout Totodile": {
+    "Rival Silver Rival Rocket Hideout Cyndaquil": {
       "level": "65",
       "ivs": null,
       "item": "Black Glasses",
@@ -5927,7 +5943,7 @@ var SETDEX_SV = {
       ],
       "index": 1620
     },
-    "Rival Silver Rival Victory Road Totodile": {
+    "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
       "ivs": null,
       "item": "Expert Belt",
@@ -5961,7 +5977,7 @@ var SETDEX_SV = {
     }
   },
   "Rotom-Mow": {
-    "Rival Silver Rival Goldenrod Totodile": {
+    "Rival Silver Rival Goldenrod Cyndaquil": {
       "level": "35",
       "ivs": null,
       "item": "Sitrus Berry",
@@ -6018,7 +6034,7 @@ var SETDEX_SV = {
     }
   },
   "Marowak-Alola": {
-    "Rival Silver Rival Goldenrod Totodile": {
+    "Rival Silver Rival Goldenrod Cyndaquil": {
       "level": "35",
       "ivs": null,
       "item": "Assault Vest",
@@ -6091,7 +6107,7 @@ var SETDEX_SV = {
     }
   },
   "Crobat": {
-    "Rival Silver Rival Goldenrod Totodile": {
+    "Rival Silver Rival Goldenrod Cyndaquil": {
       "level": "35",
       "ivs": null,
       "item": "Cell Battery",
@@ -6283,7 +6299,7 @@ var SETDEX_SV = {
     }
   },
   "Lycanroc-Midnight": {
-    "Rival Silver Rival Goldenrod Totodile": {
+    "Rival Silver Rival Goldenrod Cyndaquil": {
       "level": "35",
       "ivs": null,
       "item": "Blunder Policy",
@@ -6299,7 +6315,7 @@ var SETDEX_SV = {
       ],
       "index": 148
     },
-    "Rival Silver Rival Goldenrod Chikorita": {
+    "Rival Silver Rival Goldenrod Totodile": {
       "level": "35",
       "ivs": null,
       "item": "Blunder Policy",
@@ -6315,7 +6331,7 @@ var SETDEX_SV = {
       ],
       "index": 154
     },
-    "Rival Silver Rival Goldenrod Cyndaquil": {
+    "Rival Silver Rival Goldenrod Chikorita": {
       "level": "35",
       "ivs": null,
       "item": "Blunder Policy",
@@ -6349,7 +6365,7 @@ var SETDEX_SV = {
     }
   },
   "Chesnaught": {
-    "Rival Silver Rival Goldenrod Chikorita": {
+    "Rival Silver Rival Goldenrod Totodile": {
       "level": "36",
       "ivs": null,
       "item": "Coba Berry",
@@ -6381,7 +6397,7 @@ var SETDEX_SV = {
       ],
       "index": 320
     },
-    "Rival Silver Rival Rocket Hideout Chikorita": {
+    "Rival Silver Rival Rocket Hideout Totodile": {
       "level": "65",
       "ivs": null,
       "item": "Coba Berry",
@@ -6413,7 +6429,7 @@ var SETDEX_SV = {
       ],
       "index": 1599
     },
-    "Rival Silver Rival Victory Road Chikorita": {
+    "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
       "ivs": null,
       "item": "Coba Berry",
@@ -6431,7 +6447,7 @@ var SETDEX_SV = {
     }
   },
   "Rotom-Heat": {
-    "Rival Silver Rival Goldenrod Chikorita": {
+    "Rival Silver Rival Goldenrod Totodile": {
       "level": "35",
       "ivs": null,
       "item": "Sitrus Berry",
@@ -6488,7 +6504,7 @@ var SETDEX_SV = {
     }
   },
   "Jellicent": {
-    "Rival Silver Rival Goldenrod Chikorita": {
+    "Rival Silver Rival Goldenrod Totodile": {
       "level": "35",
       "ivs": null,
       "item": "Iapapa Berry",
@@ -6522,7 +6538,7 @@ var SETDEX_SV = {
     }
   },
   "Braviary-Hisui": {
-    "Rival Silver Rival Goldenrod Chikorita": {
+    "Rival Silver Rival Goldenrod Totodile": {
       "level": "35",
       "ivs": null,
       "item": "Twisted Spoon",
@@ -6556,7 +6572,7 @@ var SETDEX_SV = {
     }
   },
   "Delphox": {
-    "Rival Silver Rival Goldenrod Cyndaquil": {
+    "Rival Silver Rival Goldenrod Chikorita": {
       "level": "36",
       "ivs": null,
       "item": "Psychic Gem",
@@ -6572,7 +6588,7 @@ var SETDEX_SV = {
       ],
       "index": 156
     },
-    "Rival Silver Rival Rocket Hideout Cyndaquil": {
+    "Rival Silver Rival Rocket Hideout Chikorita": {
       "level": "65",
       "ivs": null,
       "item": "Eject Pack",
@@ -6620,7 +6636,7 @@ var SETDEX_SV = {
       ],
       "index": 1557
     },
-    "Rival Silver Rival Victory Road Cyndaquil": {
+    "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
       "ivs": null,
       "item": "Blunder Policy",
@@ -6638,7 +6654,7 @@ var SETDEX_SV = {
     }
   },
   "Rotom-Wash": {
-    "Rival Silver Rival Goldenrod Cyndaquil": {
+    "Rival Silver Rival Goldenrod Chikorita": {
       "level": "35",
       "ivs": null,
       "item": "Sitrus Berry",
@@ -6688,7 +6704,7 @@ var SETDEX_SV = {
     }
   },
   "Trevenant": {
-    "Rival Silver Rival Goldenrod Cyndaquil": {
+    "Rival Silver Rival Goldenrod Chikorita": {
       "level": "35",
       "ivs": null,
       "item": "Blunder Policy",
@@ -6706,7 +6722,7 @@ var SETDEX_SV = {
     }
   },
   "Honchkrow": {
-    "Rival Silver Rival Goldenrod Cyndaquil": {
+    "Rival Silver Rival Goldenrod Chikorita": {
       "level": "35",
       "ivs": {
         "hp": 31,
@@ -10359,7 +10375,7 @@ var SETDEX_SV = {
       ],
       "index": 1028
     },
-    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
+    "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "85",
       "ivs": null,
       "item": "Rocky Helmet",
@@ -11760,22 +11776,6 @@ var SETDEX_SV = {
         "Metal Burst"
       ],
       "index": 245
-    },
-    "Picnicker Heidi": {
-      "level": "71",
-      "ivs": null,
-      "item": "Eviolite",
-      "ability": "Defiant",
-      "nature": "Adamant",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Smart Strike",
-        "Throat Chop",
-        "Headbutt",
-        "Stealth Rock"
-      ],
-      "index": 884
     }
   },
   "Flygon": {
@@ -11972,22 +11972,6 @@ var SETDEX_SV = {
         "Hypnosis"
       ],
       "index": 336
-    },
-    "Expert Douglas": {
-      "level": "67",
-      "ivs": null,
-      "item": "Babiri Berry",
-      "ability": "Snow Cloak",
-      "nature": "Timid",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Freezy Frost",
-        "Aurora Veil",
-        "Hypnosis",
-        "Nasty Plot"
-      ],
-      "index": 811
     },
     "Policeman Warren": {
       "level": "76",
@@ -12768,6 +12752,22 @@ var SETDEX_SV = {
         "Confuse Ray"
       ],
       "index": 708
+    },
+    "Expert Douglas": {
+      "level": "67",
+      "ivs": null,
+      "item": "Babiri Berry",
+      "ability": "Snow Cloak",
+      "nature": "Timid",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Freezy Frost",
+        "Aurora Veil",
+        "Hypnosis",
+        "Nasty Plot"
+      ],
+      "index": 811
     },
     "Hiker Corey": {
       "level": "77",
@@ -13589,7 +13589,7 @@ var SETDEX_SV = {
       ],
       "index": 1194
     },
-    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
+    "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "85",
       "ivs": null,
       "item": "Fire Gem",
@@ -14553,7 +14553,7 @@ var SETDEX_SV = {
       "index": 497
     },
     "Picnicker Heidi": {
-      "level": "73",
+      "level": "74",
       "ivs": null,
       "item": "Wise Glasses",
       "ability": "Earth Eater",
@@ -14561,7 +14561,7 @@ var SETDEX_SV = {
       "teraType": null,
       "status": null,
       "moves": [
-        "Surf",
+        "Scald",
         "Earth Power",
         "Thunderbolt",
         "Future Sight"
@@ -14697,7 +14697,7 @@ var SETDEX_SV = {
       ],
       "index": 1030
     },
-    "Rival Silver Rival Victory Road Chikorita": {
+    "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
       "ivs": null,
       "item": "Life Orb",
@@ -14811,7 +14811,7 @@ var SETDEX_SV = {
       ],
       "index": 1066
     },
-    "Rival Silver Rival Victory Road Totodile": {
+    "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
       "ivs": null,
       "item": "Life Orb",
@@ -14887,22 +14887,6 @@ var SETDEX_SV = {
         "Sleep Powder"
       ],
       "index": 294
-    },
-    "Picnicker Edna": {
-      "level": "73",
-      "ivs": null,
-      "item": "Focus Sash",
-      "ability": "Shield Dust",
-      "nature": "Modest",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Signal Beam",
-        "Air Slash",
-        "Giga Drain",
-        "Sleep Powder"
-      ],
-      "index": 873
     },
     "Bug Catcher ROB": {
       "level": "62",
@@ -15048,9 +15032,9 @@ var SETDEX_SV = {
       "index": 648
     },
     "Picnicker Edna": {
-      "level": "70",
+      "level": "72",
       "ivs": null,
-      "item": "Muscle Band",
+      "item": "Focus Sash",
       "ability": "Wind Rider",
       "nature": "Adamant",
       "teraType": null,
@@ -15058,7 +15042,7 @@ var SETDEX_SV = {
       "moves": [
         "Leaf Blade",
         "Pursuit",
-        "X-Scissor",
+        "Body Slam",
         "Knock Off"
       ],
       "index": 876
@@ -15131,7 +15115,7 @@ var SETDEX_SV = {
       ],
       "index": 299
     },
-    "Rival Silver Rival Rocket Hideout Chikorita": {
+    "Rival Silver Rival Rocket Hideout Totodile": {
       "level": "65",
       "ivs": null,
       "item": "Covert Cloak",
@@ -15741,7 +15725,7 @@ var SETDEX_SV = {
       ],
       "index": 310
     },
-    "Rival Silver Rival Rocket Hideout Chikorita": {
+    "Rival Silver Rival Rocket Hideout Totodile": {
       "level": "65",
       "ivs": null,
       "item": "Assault Vest",
@@ -15807,7 +15791,7 @@ var SETDEX_SV = {
       ],
       "index": 1195
     },
-    "Rival Silver Rival Goldenrod Underground Chikorita": {
+    "Rival Silver Rival Goldenrod Underground Totodile": {
       "level": "85",
       "ivs": null,
       "item": "Expert Belt",
@@ -18397,7 +18381,7 @@ var SETDEX_SV = {
       ],
       "index": 523
     },
-    "Rival Silver Rival Goldenrod Underground Totodile": {
+    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "85",
       "ivs": null,
       "item": "Focus Sash",
@@ -18413,7 +18397,7 @@ var SETDEX_SV = {
       ],
       "index": 1289
     },
-    "Rival Silver Rival Goldenrod Underground Chikorita": {
+    "Rival Silver Rival Goldenrod Underground Totodile": {
       "level": "85",
       "ivs": null,
       "item": "Focus Sash",
@@ -18429,7 +18413,7 @@ var SETDEX_SV = {
       ],
       "index": 1295
     },
-    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
+    "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "85",
       "ivs": null,
       "item": "Focus Sash",
@@ -18481,7 +18465,7 @@ var SETDEX_SV = {
       ],
       "index": 383
     },
-    "Rival Silver Rival Rocket Hideout Cyndaquil": {
+    "Rival Silver Rival Rocket Hideout Chikorita": {
       "level": "65",
       "ivs": null,
       "item": "Focus Sash",
@@ -18795,22 +18779,6 @@ var SETDEX_SV = {
       ],
       "index": 389
     },
-    "Hiker Tim": {
-      "level": "70",
-      "ivs": null,
-      "item": "Expert Belt",
-      "ability": "Intimidate",
-      "nature": "Adamant",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Wild Charge",
-        "Play Rough",
-        "Crunch",
-        "Ice Fang"
-      ],
-      "index": 881
-    },
     "Hiker Noland": {
       "level": "75",
       "ivs": null,
@@ -18879,7 +18847,7 @@ var SETDEX_SV = {
       ],
       "index": 1264
     },
-    "Rival Silver Rival Victory Road Totodile": {
+    "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
       "ivs": null,
       "item": "Focus Sash",
@@ -18895,7 +18863,7 @@ var SETDEX_SV = {
       ],
       "index": 1643
     },
-    "Rival Silver Rival Victory Road Chikorita": {
+    "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
       "ivs": null,
       "item": "Focus Sash",
@@ -18911,7 +18879,7 @@ var SETDEX_SV = {
       ],
       "index": 1649
     },
-    "Rival Silver Rival Victory Road Cyndaquil": {
+    "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
       "ivs": null,
       "item": "Focus Sash",
@@ -19536,7 +19504,7 @@ var SETDEX_SV = {
       ],
       "index": 910
     },
-    "Rival Silver Rival Goldenrod Underground Totodile": {
+    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "82",
       "ivs": null,
       "item": "Mirror Herb",
@@ -19552,7 +19520,7 @@ var SETDEX_SV = {
       ],
       "index": 1292
     },
-    "Rival Silver Rival Goldenrod Underground Chikorita": {
+    "Rival Silver Rival Goldenrod Underground Totodile": {
       "level": "82",
       "ivs": null,
       "item": "Mirror Herb",
@@ -19568,7 +19536,7 @@ var SETDEX_SV = {
       ],
       "index": 1298
     },
-    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
+    "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "82",
       "ivs": null,
       "item": "Mirror Herb",
@@ -22268,7 +22236,7 @@ var SETDEX_SV = {
       ],
       "index": 481
     },
-    "Rival Silver Rival Rocket Hideout Cyndaquil": {
+    "Rival Silver Rival Rocket Hideout Chikorita": {
       "level": "65",
       "ivs": null,
       "item": "Loaded Dice",
@@ -22655,7 +22623,7 @@ var SETDEX_SV = {
       ],
       "index": 1233
     },
-    "Rival Silver Rival Goldenrod Underground Totodile": {
+    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "85",
       "ivs": null,
       "item": "Scope Lens",
@@ -22737,7 +22705,7 @@ var SETDEX_SV = {
       ],
       "index": 1510
     },
-    "Rival Silver Rival Victory Road Cyndaquil": {
+    "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
       "ivs": null,
       "item": "Wacan Berry",
@@ -23067,7 +23035,7 @@ var SETDEX_SV = {
       ],
       "index": 697
     },
-    "Rival Silver Rival Rocket Hideout Totodile": {
+    "Rival Silver Rival Rocket Hideout Cyndaquil": {
       "level": "65",
       "ivs": null,
       "item": "Covert Cloak",
@@ -24250,6 +24218,22 @@ var SETDEX_SV = {
       ],
       "index": 539
     },
+    "Picnicker Heidi": {
+      "level": "72",
+      "ivs": null,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Jolly",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Substitute",
+        "Drain Punch",
+        "Drill Run",
+        "Cross Poison"
+      ],
+      "index": 884
+    },
     "Sailor Terrell": {
       "level": "75",
       "ivs": null,
@@ -24763,6 +24747,22 @@ var SETDEX_SV = {
       ],
       "index": 561
     },
+    "Hiker Tim": {
+      "level": "72",
+      "ivs": null,
+      "item": "Scope Lens",
+      "ability": "Super Luck",
+      "nature": "Adamant",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Poison Tail",
+        "Drill Run",
+        "Iron Tail",
+        "Captivate"
+      ],
+      "index": 881
+    },
     "Sailor Kazu": {
       "level": "76",
       "ivs": null,
@@ -24967,7 +24967,7 @@ var SETDEX_SV = {
       ],
       "index": 572
     },
-    "Rival Silver Rival Goldenrod Underground Totodile": {
+    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "85",
       "ivs": null,
       "item": "Assault Vest",
@@ -26291,7 +26291,7 @@ var SETDEX_SV = {
       "index": 645
     },
     "Picnicker Heidi": {
-      "level": "70",
+      "level": "73",
       "ivs": null,
       "item": "Choice Band",
       "ability": "Fluffy",
@@ -26441,17 +26441,17 @@ var SETDEX_SV = {
       "index": 650
     },
     "Picnicker Edna": {
-      "level": "72",
+      "level": "73",
       "ivs": null,
       "item": "Passho Berry",
       "ability": "Solid Rock",
-      "nature": "Naive",
+      "nature": "Jolly",
       "teraType": null,
       "status": null,
       "moves": [
         "Temper Flare",
         "Stomping Tantrum",
-        "Mud Shot",
+        "Bulldoze",
         "Stone Edge"
       ],
       "index": 874
@@ -27823,7 +27823,7 @@ var SETDEX_SV = {
     }
   },
   "Dusknoir": {
-    "Rival Silver Rival Rocket Hideout Totodile": {
+    "Rival Silver Rival Rocket Hideout Cyndaquil": {
       "level": "65",
       "ivs": {
         "hp": 31,
@@ -27846,7 +27846,7 @@ var SETDEX_SV = {
       ],
       "index": 745
     },
-    "Rival Silver Rival Rocket Hideout Chikorita": {
+    "Rival Silver Rival Rocket Hideout Totodile": {
       "level": "65",
       "ivs": {
         "hp": 31,
@@ -27869,7 +27869,7 @@ var SETDEX_SV = {
       ],
       "index": 751
     },
-    "Rival Silver Rival Rocket Hideout Cyndaquil": {
+    "Rival Silver Rival Rocket Hideout Chikorita": {
       "level": "65",
       "ivs": {
         "hp": 31,
@@ -27917,7 +27917,7 @@ var SETDEX_SV = {
     }
   },
   "Landorus": {
-    "Rival Silver Rival Rocket Hideout Totodile": {
+    "Rival Silver Rival Rocket Hideout Cyndaquil": {
       "level": "65",
       "ivs": null,
       "item": "Life Orb",
@@ -27935,7 +27935,7 @@ var SETDEX_SV = {
     }
   },
   "Exeggutor-Alola": {
-    "Rival Silver Rival Rocket Hideout Totodile": {
+    "Rival Silver Rival Rocket Hideout Cyndaquil": {
       "level": "65",
       "ivs": null,
       "item": "Custap Berry",
@@ -27953,7 +27953,7 @@ var SETDEX_SV = {
     }
   },
   "Silvally-Fire": {
-    "Rival Silver Rival Rocket Hideout Totodile": {
+    "Rival Silver Rival Rocket Hideout Cyndaquil": {
       "level": "65",
       "ivs": null,
       "item": "Fire Memory",
@@ -27971,7 +27971,7 @@ var SETDEX_SV = {
     }
   },
   "Thundurus": {
-    "Rival Silver Rival Rocket Hideout Chikorita": {
+    "Rival Silver Rival Rocket Hideout Totodile": {
       "level": "65",
       "ivs": null,
       "item": "Flying Gem",
@@ -27989,7 +27989,7 @@ var SETDEX_SV = {
     }
   },
   "Silvally-Water": {
-    "Rival Silver Rival Rocket Hideout Chikorita": {
+    "Rival Silver Rival Rocket Hideout Totodile": {
       "level": "65",
       "ivs": null,
       "item": "Water Memory",
@@ -28007,7 +28007,7 @@ var SETDEX_SV = {
     }
   },
   "Tornadus": {
-    "Rival Silver Rival Rocket Hideout Cyndaquil": {
+    "Rival Silver Rival Rocket Hideout Chikorita": {
       "level": "65",
       "ivs": null,
       "item": "Wacan Berry",
@@ -28025,7 +28025,7 @@ var SETDEX_SV = {
     }
   },
   "Silvally-Grass": {
-    "Rival Silver Rival Rocket Hideout Cyndaquil": {
+    "Rival Silver Rival Rocket Hideout Chikorita": {
       "level": "65",
       "ivs": null,
       "item": "Grass Memory",
@@ -28154,22 +28154,6 @@ var SETDEX_SV = {
         "Sing"
       ],
       "index": 767
-    },
-    "Picnicker Heidi": {
-      "level": "72",
-      "ivs": null,
-      "item": "Absorb Bulb",
-      "ability": "Blaze",
-      "nature": "Modest",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Torch Song",
-        "Shadow Ball",
-        "Dazzling Gleam",
-        "Sing"
-      ],
-      "index": 887
     },
     "Team Rocket Grunt Radio Tower #7": {
       "level": "79",
@@ -28808,7 +28792,7 @@ var SETDEX_SV = {
       ],
       "index": 803
     },
-    "Rival Silver Rival Victory Road Chikorita": {
+    "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
       "ivs": null,
       "item": "Booster Energy",
@@ -28877,9 +28861,9 @@ var SETDEX_SV = {
       "index": 809
     },
     "Hiker Tim": {
-      "level": "71",
+      "level": "72",
       "ivs": null,
-      "item": "Never-Melt Ice",
+      "item": "Sitrus Berry",
       "ability": "Ice Face",
       "nature": "Jolly",
       "teraType": null,
@@ -29665,9 +29649,59 @@ var SETDEX_SV = {
       "index": 2061
     }
   },
-  "Plusle": {
+  "Toedscruel": {
     "Picnicker Edna": {
       "level": "74",
+      "ivs": null,
+      "item": "Leftovers",
+      "ability": "Dazzling",
+      "nature": "Sassy",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Sappy Seed",
+        "Hex",
+        "Mud-Slap",
+        "Spore"
+      ],
+      "index": 873
+    },
+    "Gentleman Al": {
+      "level": "78",
+      "ivs": null,
+      "item": "Rocky Helmet",
+      "ability": "Mycelium Might",
+      "nature": "Modest",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Spore",
+        "Energy Ball",
+        "Earth Power",
+        "Nature Power"
+      ],
+      "index": 1102
+    },
+    "Team Rocket Grunt Radio Tower #11": {
+      "level": "83",
+      "ivs": null,
+      "item": "Binding Band",
+      "ability": "Mycelium Might",
+      "nature": "Bold",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Snap Trap",
+        "Spore",
+        "Protect",
+        "Earth Power"
+      ],
+      "index": 1251
+    }
+  },
+  "Plusle": {
+    "Picnicker Edna": {
+      "level": "75",
       "ivs": {
         "hp": 31,
         "at": 30,
@@ -29676,13 +29710,13 @@ var SETDEX_SV = {
         "sd": 31,
         "sp": 31
       },
-      "item": "Shuca Berry",
-      "ability": "Lightning Rod",
+      "item": "Air Balloon",
+      "ability": "Transistor",
       "nature": "Modest",
       "teraType": null,
       "status": null,
       "moves": [
-        "Nuzzle",
+        "Tail Glow",
         "Electro Ball",
         "Grass Knot",
         "Hidden Power Ice"
@@ -29692,11 +29726,11 @@ var SETDEX_SV = {
   },
   "Chimecho": {
     "Hiker Tim": {
-      "level": "73",
+      "level": "75",
       "ivs": null,
-      "item": "Light Clay",
+      "item": "Rocky Helmet",
       "ability": "Levitate",
-      "nature": "Modest",
+      "nature": "Timid",
       "teraType": null,
       "status": null,
       "moves": [
@@ -29706,6 +29740,24 @@ var SETDEX_SV = {
         "Light Screen"
       ],
       "index": 878
+    }
+  },
+  "Drilbur": {
+    "Hiker Tim": {
+      "level": "73",
+      "ivs": null,
+      "item": "Choice Band",
+      "ability": "Mold Breaker",
+      "nature": "Jolly",
+      "teraType": null,
+      "status": null,
+      "moves": [
+        "Earthquake",
+        "Stone Edge",
+        "Megahorn",
+        "Cross Chop"
+      ],
+      "index": 879
     }
   },
   "Dragonair": {
@@ -29723,7 +29775,7 @@ var SETDEX_SV = {
         "Whirlpool",
         "Rest"
       ],
-      "index": 879
+      "index": 880
     },
     "Leader CLAIR": {
       "level": "64",
@@ -29749,27 +29801,9 @@ var SETDEX_SV = {
       "index": 1956
     }
   },
-  "Drilbur": {
-    "Hiker Tim": {
-      "level": "73",
-      "ivs": null,
-      "item": "Choice Band",
-      "ability": "Mold Breaker",
-      "nature": "Jolly",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Earthquake",
-        "Stone Edge",
-        "Megahorn",
-        "Sky Uppercut"
-      ],
-      "index": 880
-    }
-  },
   "Komala": {
     "Picnicker Heidi": {
-      "level": "72",
+      "level": "74",
       "ivs": null,
       "item": "Flying Gem",
       "ability": "Comatose",
@@ -30976,40 +31010,6 @@ var SETDEX_SV = {
       "index": 1089
     }
   },
-  "Toedscruel": {
-    "Gentleman Al": {
-      "level": "78",
-      "ivs": null,
-      "item": "Rocky Helmet",
-      "ability": "Mycelium Might",
-      "nature": "Modest",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Spore",
-        "Energy Ball",
-        "Earth Power",
-        "Nature Power"
-      ],
-      "index": 1102
-    },
-    "Team Rocket Grunt Radio Tower #11": {
-      "level": "83",
-      "ivs": null,
-      "item": "Binding Band",
-      "ability": "Mycelium Might",
-      "nature": "Bold",
-      "teraType": null,
-      "status": null,
-      "moves": [
-        "Snap Trap",
-        "Spore",
-        "Protect",
-        "Earth Power"
-      ],
-      "index": 1251
-    }
-  },
   "Obstagoon": {
     "Psychic M Phil": {
       "level": "82",
@@ -31754,7 +31754,7 @@ var SETDEX_SV = {
     }
   },
   "Landorus-Therian": {
-    "Rival Silver Rival Goldenrod Underground Totodile": {
+    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "85",
       "ivs": null,
       "item": "Yache Berry",
@@ -31772,7 +31772,7 @@ var SETDEX_SV = {
     }
   },
   "Fezandipiti": {
-    "Rival Silver Rival Goldenrod Underground Totodile": {
+    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
       "level": "85",
       "ivs": {
         "hp": 31,
@@ -31797,7 +31797,7 @@ var SETDEX_SV = {
     }
   },
   "Thundurus-Therian": {
-    "Rival Silver Rival Goldenrod Underground Chikorita": {
+    "Rival Silver Rival Goldenrod Underground Totodile": {
       "level": "85",
       "ivs": null,
       "item": "Assault Vest",
@@ -31815,7 +31815,7 @@ var SETDEX_SV = {
     }
   },
   "Okidogi": {
-    "Rival Silver Rival Goldenrod Underground Chikorita": {
+    "Rival Silver Rival Goldenrod Underground Totodile": {
       "level": "85",
       "ivs": null,
       "item": "Payapa Berry",
@@ -31833,7 +31833,7 @@ var SETDEX_SV = {
     }
   },
   "Tornadus-Therian": {
-    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
+    "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "85",
       "ivs": null,
       "item": "Iapapa Berry",
@@ -31851,7 +31851,7 @@ var SETDEX_SV = {
     }
   },
   "Munkidori": {
-    "Rival Silver Rival Goldenrod Underground Cyndaquil": {
+    "Rival Silver Rival Goldenrod Underground Chikorita": {
       "level": "85",
       "ivs": null,
       "item": "Life Orb",
@@ -32403,7 +32403,7 @@ var SETDEX_SV = {
       ],
       "index": 1477
     },
-    "Rival Silver Rival Victory Road Totodile": {
+    "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
       "ivs": null,
       "item": "Booster Energy",
@@ -33317,7 +33317,7 @@ var SETDEX_SV = {
     }
   },
   "Gouging Fire": {
-    "Rival Silver Rival Victory Road Totodile": {
+    "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
       "ivs": null,
       "item": "Fire Gem",
@@ -33335,7 +33335,7 @@ var SETDEX_SV = {
     }
   },
   "Giratina": {
-    "Rival Silver Rival Victory Road Totodile": {
+    "Rival Silver Rival Victory Road Cyndaquil": {
       "level": "95",
       "ivs": null,
       "item": "Power Herb",
@@ -33351,7 +33351,7 @@ var SETDEX_SV = {
       ],
       "index": 1648
     },
-    "Rival Silver Rival Victory Road Chikorita": {
+    "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
       "ivs": null,
       "item": "Power Herb",
@@ -33367,7 +33367,7 @@ var SETDEX_SV = {
       ],
       "index": 1654
     },
-    "Rival Silver Rival Victory Road Cyndaquil": {
+    "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
       "ivs": null,
       "item": "Power Herb",
@@ -33385,7 +33385,7 @@ var SETDEX_SV = {
     }
   },
   "Keldeo": {
-    "Rival Silver Rival Victory Road Chikorita": {
+    "Rival Silver Rival Victory Road Totodile": {
       "level": "95",
       "ivs": null,
       "item": "Assault Vest",
@@ -33403,7 +33403,7 @@ var SETDEX_SV = {
     }
   },
   "Iron Hands": {
-    "Rival Silver Rival Victory Road Cyndaquil": {
+    "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
       "ivs": null,
       "item": "Booster Energy",
@@ -33421,7 +33421,7 @@ var SETDEX_SV = {
     }
   },
   "Zarude": {
-    "Rival Silver Rival Victory Road Cyndaquil": {
+    "Rival Silver Rival Victory Road Chikorita": {
       "level": "95",
       "ivs": null,
       "item": "Tanga Berry",
@@ -35409,7 +35409,7 @@ var SETDEX_SV = {
     }
   },
   "Chespin": {
-    "Rival ???": {
+    "Rival /*Rival Cherrygrove Totodile*/ ???": {
       "level": "8",
       "ivs": {
         "hp": 0,
@@ -35454,7 +35454,7 @@ var SETDEX_SV = {
     }
   },
   "Fennekin": {
-    "Rival ???": {
+    "Rival /*Rival Cherrygrove Chikorita*/ ???": {
       "level": "8",
       "ivs": {
         "hp": 0,
@@ -35474,7 +35474,7 @@ var SETDEX_SV = {
     }
   },
   "Froakie": {
-    "Rival ???": {
+    "Rival /*Rival Cherrygrove Cyndaquil*/ ???": {
       "level": "8",
       "ivs": {
         "hp": 0,
