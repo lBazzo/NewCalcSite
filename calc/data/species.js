@@ -4265,7 +4265,7 @@ var BW_PATCH = {
     },
     Golurk: {
         types: ['Ground', 'Ghost'],
-        bs: { hp: 89, at: 134, df: 90, sa: 55, sd: 90, sp: 55 },
+        bs: { hp: 89, at: 134, df: 105, sa: 55, sd: 105, sp: 55 },
         weightkg: 330,
         gender: 'N',
         abilities: { 0: 'Iron Fist' }
