@@ -12,6 +12,7 @@ var GAUNTLET_LIST = [
 	{ name: "B2B", trainers: ["Cooltrainer Victoria", "Cooltrainer Bridget"] }, 
 	{ name: "B2B", trainers: ["Mystery Man Eusine 1 Burned Tower", "Leader Morty 1 Burned Tower"] }, 
 	{ name: "Gauntlet", trainers: ["Beauty Valerie", "Bird Keeper Toby", "Sailor Harry", "Lass Dana", "Policeman Dirk", "School Kid Chad", "Cooltrainer Olivia", "Cooltrainer Tully"] },
+	{ name: "B2B", trainers: ["Sailor Eugene", "Lass Jenn"] },
 	{ name: "B2B", trainers: ["Bird Keeper Peter", "Gentleman Neville"] },
 	{ name: "B2B", trainers: ["Lass Linda", "Picnicker Cindy"] },
 	{ name: "B2B2B", trainers: ["Cooltrainer Lizzie", "Cooltrainer Miranda", "Cooltrainer Gordo"] },
